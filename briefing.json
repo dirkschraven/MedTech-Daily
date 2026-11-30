@@ -1,120 +1,120 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "feature": {
-    "title": "Surgical Robots Go Mainstream as AI Delivers Real-World Clinical Proof: November 2026's Medtech Watershed",
-    "summary": "November 2026 stands as one of the most consequential months in recent medtech history, defined by back-to-back surgical robotics milestones, a wave of FDA clearances with measurable deployment outcomes, and landmark clinical trial data validating AI in cancer screening and chronic disease management. Medtronic's Hugo and J&J's OTTAVA both made headline moves in general surgery within days of each other, signaling a genuine competitive market in soft-tissue robotics. Meanwhile, real-world deployments of AI documentation tools in the NHS are delivering documented efficiency gains, and the MASAI mammography RCT continues to set the gold standard for imaging AI evidence. The convergence of regulatory momentum, clinical validation, and hospital adoption marks a clear shift from medtech experimentation to measurable execution.",
+    "title": "Surgical Robotics Surges Into Hospitals as J&J's VARIPULSE Pro Wins FDA Approval Today With 100% Procedural Success Rate",
+    "summary": "November 2026 is shaping up as a landmark month for medtech implementation: two rival surgical robots—J&J's OTTAVA and Medtronic's Hugo—simultaneously entered U.S. hospitals, while today J&J's VARIPULSE Pro AFib ablation platform received FDA approval backed by real-world data from 225 patients across 19 centers. AI-driven clinical tools are equally dominant, with the Hopkins/Bayesian Health TREWS sepsis system now deployed across dozens of U.S. hospitals and demonstrating an 18.7% relative mortality reduction. Underpinning all of these stories is a broader industry pivot from pilots to measurable, deployed outcomes—from NHS ambient scribing pilots cutting documentation time by 55% to wearable-based deterioration models predicting ICU transfers up to 24 hours in advance.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "J&J's OTTAVA became the first table-integrated soft-tissue surgical robot installed in a U.S. hospital (Memorial Hermann, Houston) in the same week Medtronic's Hugo won expanded FDA clearance for general surgery — a historic one-two in surgical robotics commercialization."
+        "text": "J&J's VARIPULSE Pro PFA platform received FDA approval today, Nov. 30, backed by VARIPURE real-world data showing 100% acute procedural success and a 17.9-minute mean ablation time across 225 patients at 19 European centers."
       },
       {
         "label": "Key trend",
-        "text": "AI clinical documentation is graduating from pilot to scaled NHS procurement, with real pilots showing 55–80% reductions in documentation time and burnout metrics cut by more than half."
+        "text": "Surgical robotics hit a commercial inflection point in November 2026, with Medtronic's Hugo cleared for general surgery covering 3.5 million U.S. cases annually and J&J's OTTAVA installed at its first U.S. hospital—Memorial Hermann-Texas Medical Center."
       },
       {
         "label": "To watch",
-        "text": "Tandem Diabetes Care's newly FDA-cleared tubeless Mobi AID system — the world's first with 7-day wear — sets up a three-way commercial race with Insulet and MiniMed launching in 2027."
+        "text": "Bayesian Health's TREWS sepsis AI, now carrying FDA clearance and Medicare NTAP reimbursement, is expanding across U.S. health systems with an 18.7% relative mortality reduction on the line."
       }
     ]
   },
   "articles": [
     {
-      "title": "J&J's OTTAVA Robotic Surgical System Gets First U.S. Hospital Installation at Memorial Hermann",
-      "source": "MedTech Dive / Business Wire",
-      "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson announced on November 19, 2026 that Memorial Hermann-Texas Medical Center in Houston became the first U.S. hospital to install the OTTAVA Robotic Surgical System under the company's early access commercial program, following FDA De Novo authorization in July 2026 for ten general surgery procedures. Memorial Hermann had previously served as a clinical trial site under the Investigational Device Exemption program, connecting the commercial deployment directly to J&J's clinical development history.",
-      "result": "First U.S. commercial hospital installation of table-integrated soft-tissue robot",
-      "url": "https://www.mddionline.com/robotics/texas-medical-center-becomes-launch-site-for-j-j-s-new-surgical-robot"
+      "title": "J&J's VARIPULSE Pro Platform Receives FDA Approval for Atrial Fibrillation — 100% Acute Success in 225-Patient Real-World Study",
+      "source": "MedTech Dive / Johnson & Johnson (Business Wire)",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "Johnson & Johnson received FDA approval today, November 30, 2026, for its VARIPULSE Pro pulsed field ablation platform for atrial fibrillation. The VARIPURE real-world registry of 225 patients across 19 European centers showed 100% acute procedural success, a mean ablation time of 17.9 minutes, and a 0.4% primary adverse event rate with no strokes, coronary spasms, or deaths reported.",
+      "result": "100% procedural success; 17.9-min mean ablation in 225 patients",
+      "url": "https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/"
     },
     {
-      "title": "Medtronic Hugo Robot Wins Expanded FDA Clearance for General Surgery, Covering ~3.5 Million U.S. Procedures Annually",
-      "source": "MassDevice / Surgical Robotics Technology",
+      "title": "Medtronic Hugo Robot Wins FDA General Surgery Clearance — Covering 3.5 Million U.S. Procedures Annually",
+      "source": "MassDevice / Medtronic (PRNewswire)",
       "category": "Robotics & Surgery",
-      "snippet": "The FDA cleared Medtronic's Hugo RAS system on November 17, 2026 for all upper abdominal general surgical procedures — including cholecystectomy, Roux-en-Y gastric bypass, small bowel resection, ventral hernia repair, and appendectomy — less than a year after its initial U.S. urology clearance in December 2025. Worldwide, Hugo procedure volumes are expanding at more than double the pace of the broader robotic surgery sector, with total volume projected to exceed 50,000 cases before the close of Medtronic's fiscal year.",
-      "result": "Expanded to ~3.5M annual U.S. procedures; volumes growing 2x sector rate",
+      "snippet": "On November 17, 2026, the FDA granted expanded 510(k) clearance to Medtronic's Hugo robotic-assisted surgery system for all upper abdominal general surgery procedures including cholecystectomy, gastric bypass, hernia repair, and appendectomy. Worldwide Hugo RAS procedure volume is growing at more than twice the pace of the broader robotic surgery market, tracking to exceed 50,000 procedures by fiscal year-end.",
+      "result": "Covers 3.5M U.S. annual cases; 50,000+ procedures on track globally",
       "url": "https://www.massdevice.com/medtronic-hugo-robot-fda-general-surgery-clearance/"
     },
     {
-      "title": "MASAI RCT Final Results in The Lancet: AI Mammography Detects 29% More Cancers with 44% Less Radiologist Workload",
-      "source": "The Lancet / ASCO Post",
+      "title": "J&J OTTAVA Surgical Robot Installed at First U.S. Hospital — Memorial Hermann-Texas Medical Center",
+      "source": "Stockhouse / Johnson & Johnson (Business Wire)",
+      "category": "Robotics & Surgery",
+      "snippet": "Johnson & Johnson MedTech announced November 19, 2026, that Memorial Hermann-Texas Medical Center in Houston became the first U.S. hospital to commercially install the OTTAVA robotic surgical system, the world's first FDA-authorized table-integrated soft-tissue robotic platform. The hospital previously served as the primary IDE clinical trial site for OTTAVA and is now part of J&J's early access commercial program.",
+      "result": "First U.S. commercial installation; FDA-authorized for 10 general surgery procedures",
+      "url": "https://stockhouse.com/news/press-releases/2026/11/19/johnson-johnson-announces-first-commercial-installation-of-the-ottava-tm-robotic"
+    },
+    {
+      "title": "Bayesian Health TREWS Sepsis AI: 18.7% Relative Mortality Reduction Deployed Across Dozens of U.S. Hospitals",
+      "source": "JHU Hub / WorldHealth.ai",
       "category": "AI & Machine Learning",
-      "snippet": "The landmark MASAI trial — the first randomized controlled trial of AI in a live breast-screening program, involving over 105,000 women — published its final results in The Lancet in early 2026, showing AI-supported reading was non-inferior to standard double reading on interval cancers while raising sensitivity and cutting radiologist reading workload by 44%. Additional analysis showed a 29% increase in cancer detection rate without increasing false positives, and interval cancers detected in the AI arm were less likely to be invasive, large, or biologically aggressive — suggesting earlier, clinically meaningful detection.",
-      "result": "29% more cancers detected; 44% radiologist workload reduction; 12% fewer interval cancers",
-      "url": "https://ascopost.com/news/february-2026/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/"
+      "snippet": "The Targeted Real-Time Early Warning System (TREWS), developed at Johns Hopkins and commercialized by Bayesian Health, received FDA 510(k) clearance in April 2026 and Medicare New Technology Add-on Payment approval in August 2026. Deployed across dozens of U.S. hospitals including Cleveland Clinic, the system detects sepsis 2–48 hours earlier than conventional methods, with a prospective multi-site study showing an 18.7% relative reduction in in-hospital mortality and a 3.3-percentage-point absolute mortality reduction when alerts were confirmed within 3 hours.",
+      "result": "18.7% relative mortality reduction; sepsis detected 2–48 hrs earlier",
+      "url": "https://hub.jhu.edu/2026/05/12/fda-approves-early-warning-system-for-sepsis/"
     },
     {
-      "title": "NHS AI Clinical Documentation Pilots Show 55% Faster Assessments and Dramatic Burnout Reduction",
-      "source": "CNBC",
-      "category": "Digital Health",
-      "snippet": "A CNBC report published today (November 29, 2026) details results from NHS AI documentation pilots across the UK: Beam's eight-week pilot at NHS Hampshire and Isle of Wight had six clinicians complete 96 Continuing Healthcare assessments 55% faster, saving an average of 112 minutes per assessment. In a separate eight-week pilot with 28 clinicians at Your Healthcare focused on ADHD and autism assessments, the share of clinicians reporting that administration negatively affected their wellbeing fell from 65% to 19%.",
-      "result": "55% faster assessments; clinician burnout rate cut from 65% to 19%",
-      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+      "title": "Theraclion Sonovein Wins FDA De Novo Authorization for Varicose Veins — 96.8% Vein Closure at 12 Months",
+      "source": "News-Medical.net / RTT News",
+      "category": "Diagnostics & Imaging",
+      "snippet": "On November 4, 2026, the FDA granted De Novo marketing authorization to Theraclion's Sonovein, the first noninvasive focused ultrasound platform to treat varicose veins without incisions or catheters. The pivotal VEINRESET study (NCT05926830) enrolled 70 patients across four U.S. and European centers, achieving a 96.8% great saphenous vein occlusion rate at 12 months with zero serious adverse events.",
+      "result": "96.8% vein occlusion at 12 months in 70-patient pivotal trial",
+      "url": "https://www.news-medical.net/news/20261116/FDA-grants-De-Novo-authorization-for-noninvasive-device-to-treat-varicose-veins.aspx"
     },
     {
-      "title": "Tandem Mobi Becomes World's First Tubeless Automated Insulin Delivery System With 7-Day Wear After FDA Clearance",
-      "source": "MedTech Dive / Business Wire",
-      "category": "Drug Delivery & Therapeutics",
-      "snippet": "Tandem Diabetes Care received FDA 510(k) clearance on November 13, 2026 for a new tubeless cartridge and infusion set that converts its Mobi pump into the world's first and only tubeless automated insulin delivery system offering up to seven days of wear, with Control-IQ+ technology predicting glucose levels 30 minutes ahead. The Mobi is now the only insulin pump cleared for both tubed and tubeless wear, positioning Tandem directly against Insulet and MiniMed in the tubeless market ahead of a planned first-half 2027 commercial launch.",
-      "result": "World's first tubeless AID with 7-day wear; first dual tubed/tubeless cleared pump",
+      "title": "Robocath Next-Gen Coronary Robot: 100% Clinical Success in 20-Patient First-in-Human PCI Study",
+      "source": "Cardiac Interventions Today / Surgical Robotics Technology",
+      "category": "Robotics & Surgery",
+      "snippet": "Stereotaxis presented first-in-human results for Robocath's next-generation robotic PCI system at the TCT 2026 conference in San Diego on November 1, 2026. The 20-patient prospective pilot for coronary artery disease achieved 100% clinical success and 95% technical success, with 19 of 20 procedures completed entirely robotically and no device-related adverse events through 30-day follow-up.",
+      "result": "100% clinical success; 0 device-related adverse events at 30 days (n=20)",
+      "url": "https://citoday.com/news/first-in-human-results-reported-for-robocaths-next-generation-robotic-system-for-pci"
+    },
+    {
+      "title": "Tandem Mobi Tubeless AID System Receives FDA Clearance — World's First Tubeless Insulin Pump With 7-Day Wear",
+      "source": "MedTech Dive / Tandem Diabetes Care",
+      "category": "Wearables & Monitoring",
+      "snippet": "Tandem Diabetes Care received FDA 510(k) clearance on November 12, 2026, for a tubeless configuration of its Mobi automated insulin delivery system, making it the only pump cleared for both tubed and tubeless wear with up to 7 days of infusion-set wear. The device retains Control-IQ+ predictive AI technology that forecasts glucose levels 30 minutes ahead and auto-adjusts insulin, with a full commercial launch planned for H1 2027.",
+      "result": "First tubeless AID system; 7-day wear cleared; dual-mode unique worldwide",
       "url": "https://www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeless-automated-insulin-delivery-system/874718/"
     },
     {
-      "title": "UpDoc AI Insulin Titration Platform Deployed at Cleveland Clinic and UCSF: 81% Glycemic Control vs. 25% Standard Care",
-      "source": "Medical AI Pipeline / HLTH",
-      "category": "AI & Machine Learning",
-      "snippet": "UpDoc, the first FDA-cleared agentic clinical AI platform using patient-facing large language models (cleared December 2025, publicly launched June 2026), reported real-world deployment data from pilot programs at Cleveland Clinic and UCSF Health showing 81% of Type 2 diabetes patients achieved HbA1c glycemic control targets within 8 weeks via the autonomous AI insulin titration system, versus 25% in traditional care — a 3.2x improvement. The platform is also live at Allegheny Health Network and is backed by a clinical trial published in JAMA Network Open from Stanford Medicine.",
-      "result": "81% vs. 25% glycemic control at 8 weeks — 3.2x improvement over standard care",
-      "url": "https://hlth.com/insights/news/updoc-debuts-first-fda-cleared-patient-facing-clinical-llm-for-insulin-management"
-    },
-    {
-      "title": "Masimo smartSedLine Brain Monitor Wins FDA Clearance with Faster EEG Induction Response — Company's 7th Clearance of 2026",
-      "source": "Orange County Business Journal / Medical Device Network",
+      "title": "Masimo smartSedLine Brain Monitor Gets FDA Clearance — Faster EEG-Based Depth-of-Sedation Readings During Anesthesia",
+      "source": "Medical Device Network / Orange County Business Journal",
       "category": "Wearables & Monitoring",
-      "snippet": "Masimo (a Danaher company) received FDA 510(k) clearance on November 18, 2026 for smartSedLine, a next-generation brain function monitoring system featuring an updated Patient State Index algorithm engineered to deliver faster readings of brain activity during anesthesia induction and maintain stability under low EEG signal conditions. The clearance marks Masimo's seventh FDA milestone in 2026, reinforcing its challenge to Medtronic's dominance in intraoperative brain monitoring.",
-      "result": "7th FDA clearance for Masimo in 2026; faster PSi induction response validated",
-      "url": "https://www.ocbj.com/healthcare/masimo-wins-fda-clearance-for-brain-monitoring-tech/"
+      "snippet": "Masimo (a Danaher subsidiary) received FDA 510(k) clearance on November 18, 2026, for its smartSedLine next-generation brain function monitoring solution, marking the company's seventh FDA clearance of the year. The updated Patient State Index algorithm provides faster responses during anesthesia induction and more stable readings under low EEG signal conditions, enabling more individualized sedation management.",
+      "result": "7th Masimo FDA clearance in 2026; faster PSi induction response validated",
+      "url": "https://www.medicaldevice-network.com/news/fda-masimos-smartsedline-brain-monitor/"
     },
     {
-      "title": "Sine Health Gets FDA Clearance for World's First Smartphone-Only Essential Tremor Monitor",
-      "source": "PR Newswire / Securities.io",
-      "category": "Wearables & Monitoring",
-      "snippet": "Sine Health (formerly Nordic Kinetics) received FDA 510(k) clearance (K261026) on November 15, 2026 for Sine, the first FDA-cleared device to monitor essential tremor passively using only a patient's existing smartphone — requiring no additional hardware. The system works continuously in the background like a step counter, giving clinicians an objective longitudinal view of tremor severity between clinic visits, addressing the gap left by brief intermittent clinical observations for a condition affecting approximately 7 million Americans.",
-      "result": "First FDA-cleared smartphone-only essential tremor monitor; passive continuous tracking",
-      "url": "https://www.prnewswire.com/news-releases/sine-health-receives-fda-510k-clearance-for-the-first-smartphone-essential-tremor-monitoring-device-302942052.html"
-    },
-    {
-      "title": "NHS Midlands Scales AI Documentation to 70,000 Clinicians After Pilots Cut Rheumatology Backlog from 6 Months to 14 Days",
-      "source": "Heidi Health / Dudley Group NHS Foundation Trust",
+      "title": "AI Clinical Documentation Cuts NHS Assessment Time 55% in Beam Health Pilot — 112 Minutes Saved Per Clinician",
+      "source": "CNBC",
       "category": "Digital Health",
-      "snippet": "Following pilots at Dudley Group NHS Foundation Trust that delivered an 80% reduction in Same Day Emergency Care documentation time and collapsed a six-month rheumatology letter backlog to 14 days using Heidi AI, NHS England Midlands launched the largest-ever NHS AI clinical documentation procurement in July 2026, covering 70,000 clinicians across 15 acute and community trusts and 1,239 GP practices. NHS England has set an expectation that all integrated care boards and providers adopt ambient voice technology from April 2026 onwards.",
-      "result": "80% documentation time cut; 6-month backlog → 14 days; rolling out to 70,000 clinicians",
-      "url": "https://www.heidihealth.com/en-gb/blog/nhs-launches-largest-ever-ai-scribe-procurement"
+      "snippet": "Published November 29, 2026, results from an eight-week NHS Hampshire and Isle of Wight pilot found that six clinicians using Beam's AI documentation platform completed 96 Continuing Healthcare assessments 55% faster, saving an average of 112 minutes per assessment. A separate eight-week pilot at Your Healthcare for ADHD and autism assessments saw the share of clinicians reporting administration harming their wellbeing fall from 65% to 19%.",
+      "result": "55% faster assessments; 112 minutes saved per clinician per assessment",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
     },
     {
-      "title": "Wearable Telemonitoring Enables Safe Early Discharge After Major Robot-Assisted Uro-Oncologic Surgery",
-      "source": "Journal of Robotic Surgery (Springer)",
-      "category": "Robotics & Surgery",
-      "snippet": "A multicenter prospective study published in the Journal of Robotic Surgery evaluated 86 patients undergoing robot-assisted radical prostatectomy, partial nephrectomy, or radical nephrectomy, randomized between standard postoperative care and an early-discharge wearable telemonitoring protocol. Results demonstrated that early discharge with wearable devices is both feasible and safe in selected patients, with high user acceptance of the telemonitoring technology across both study groups.",
-      "result": "Early discharge confirmed safe and feasible; high patient acceptance across 86-patient multicenter trial",
-      "url": "https://link.springer.com/article/10.1007/s11701-026-03696-9"
-    },
-    {
-      "title": "AEYE-DS Autonomous AI Diabetic Retinopathy Screening Exceeds FDA Performance Thresholds Across Three Pivotal Studies in 1,200+ Patients",
-      "source": "Frontiers in Digital Health",
-      "category": "Diagnostics & Imaging",
-      "snippet": "A peer-reviewed study in Frontiers in Digital Health reports that the AEYE-DS autonomous AI system demonstrated high efficacy detecting more-than-mild diabetic retinopathy across three prospective controlled pivotal validation studies in over 1,200 patients, achieving sensitivity and specificity rates exceeding predefined FDA performance goals with imageability above 99% in all studies and intra-operator repeatability exceeding 99%. The system performed at a high level compared to gold-standard multi-expert reading center review in a fully autonomous, rapid point-of-care screening process suitable for primary care practices.",
-      "result": "Sensitivity/specificity exceed FDA benchmarks; >99% imageability across 1,200+ patients",
-      "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1907804/full"
-    },
-    {
-      "title": "Surgical Wearable Monitoring Study: Patients Score 4.05/5 Acceptance for Continuous Vital-Sign Tracking on Hospital Wards",
-      "source": "PLOS ONE / PMC",
+      "title": "Wearable AI Predicts Inpatient Deterioration 17–24 Hours Early — Nearly 3x Reduction in ICU Transfer Risk vs. Intermittent Monitoring",
+      "source": "Nature Communications / Feinstein Institutes / Intensive and Critical Care Nursing",
       "category": "Wearables & Monitoring",
-      "snippet": "A prospective mixed-methods survey study published in PLOS ONE in November 2026 involving 102 surgical ward patients evaluated acceptance of continuous wearable vital-sign monitoring using Healthdot and viQtor devices, finding a mean overall acceptance score of 4.05 out of 5 (95% CI: 3.94–4.15) and mean satisfaction of 8.21 out of 10. The Healthdot context achieved significantly higher acceptance than viQtor (4.20 vs. 3.80; p<0.001), providing real-world evidence that patients broadly support continuous postoperative wearable monitoring.",
-      "result": "4.05/5 mean acceptance; 8.21/10 satisfaction across 102 surgical ward patients",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792430/"
+      "snippet": "A scoping review published April 2026 in Intensive and Critical Care Nursing, drawing on 362,926 patient encounters, found that continuous wearable vital sign monitoring was associated with dramatically reduced unplanned ICU admissions, with propensity-matched patients on intermittent monitoring facing 2.79× greater odds of ICU transfer or death. Separately, a Nature Communications deep-learning study validated that wearable-based AI models predict clinical deterioration 8–24 hours before standard MEWS-based alerts fire.",
+      "result": "2.79× higher ICU/death odds with intermittent vs. continuous wearable monitoring",
+      "url": "https://www.researchgate.net/publication/403771595_Wearable_and_wireless_continuous_monitoring_for_early_detection_of_clinical_deterioration_in_high-risk_inpatients_a_scoping_review"
+    },
+    {
+      "title": "AI Ambient Scribing at Scale: Oracle Health Clinical AI Saves 200,000+ Hours Across 300+ Organizations, 40% Documentation Time Cut",
+      "source": "SOAP Note AI / Oracle Health",
+      "category": "Digital Health",
+      "snippet": "Oracle Health's Clinical AI Agent, launched across NHS trusts in February 2026 and now deployed in more than 300 organizations globally, has cumulatively saved clinicians over 200,000 hours by reducing per-patient documentation time by approximately 40%. NHS pilot sites at Barts Health, Imperial College Healthcare, and Milton Keynes University Hospital reported clinicians completing follow-up tasks faster and delivering end-of-appointment care summaries to patients.",
+      "result": "200,000+ hours saved; ~40% documentation time reduction across 300+ orgs",
+      "url": "https://www.soapnoteai.com/soap-note-guides-and-example/oracle-health-ai-scribe-2026/"
+    },
+    {
+      "title": "Robotic Mitral Valve Surgery 2026: Real-World Evidence Shows Comparable Long-Term Outcomes to Open Surgery With Faster Recovery",
+      "source": "PubMed / Current Opinion in Cardiology",
+      "category": "Robotics & Surgery",
+      "snippet": "A November 6, 2026 review in Current Opinion in Cardiology synthesized contemporary real-world evidence on robotic mitral valve surgery, finding that large observational studies demonstrate comparable short- and long-term outcomes to conventional surgery with favorable postoperative recovery and durable repair results. The review notes robotic techniques are increasingly applied to complex degenerative disease, older patients, and concomitant cardiac procedures, though adoption remains concentrated in high-volume specialized centers.",
+      "result": "Comparable long-term outcomes to open surgery; durable repair confirmed in large observational cohorts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42989918/"
     }
   ],
-  "generated_at": "2026-11-29T15:12:17.476909+00:00"
+  "generated_at": "2026-11-30T18:32:27.982512+00:00"
 }
