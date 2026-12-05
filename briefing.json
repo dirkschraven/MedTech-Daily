@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "feature": {
-    "title": "AI Goes Clinical at Scale: NHS Approves Heart Attack Predictor, FDA Launches AI Device Surveillance, and Boston Scientific Wins Coronary Clearance",
-    "summary": "December 2026 marks a pivotal week in which medical AI transitions definitively from pilot programs to mandated, funded clinical infrastructure. The UK's NICE authorized NHS-wide deployment of an AI cardiac risk tool backed by real patient data, the FDA simultaneously commissioned the first national surveillance network for its 1,600+ authorized AI devices, and Boston Scientific secured coronary approval on the strength of a 93.7% procedural success trial. Across the Atlantic, hospital AI systems for sepsis detection, ambient documentation, and logistics robotics are now reporting millions of real-world encounters with measurable outcomes—closing the gap between promise and proof.",
+    "title": "Medtech's Implementation Moment: FDA Approvals, Robotic Firsts, and AI Outcomes Reshape the Clinical Landscape",
+    "summary": "The first week of December 2026 delivered a cluster of landmark medtech implementation results — from J&J's Monarch robot completing its first commercial kidney stone cases at UCI Health, to Abbott's Amulet 360 winning FDA approval backed by VERITAS trial data showing 98%+ stroke freedom at one year. The week also crystallized a maturing AI deployment story: Bayesian Health's FDA-cleared sepsis monitor is showing 46% more identified sepsis cases and 10x fewer false alerts at Cleveland Clinic, while the MASAI mammography RCT confirmed AI detects 29% more breast cancers with 44% less radiologist workload. Counterbalancing the optimism, the world's largest robotic knee replacement trial (RACER-Knee, The Lancet) found that greater surgical precision from Stryker Mako did not translate into measurable patient benefit at one year — a sobering data point for the field.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "NICE approved Oxford spin-out CaRi-Heart for routine NHS use on Dec 2, backed by a 1,600-patient pilot where half of scanned patients received new or increased statin prescriptions, projecting 129 fewer cardiac deaths per 5,000 scans."
+        "text": "J&J's Monarch robot completed its first commercial urology cases at UCI Health on December 3, marking the U.S. launch of the first flexible integrated robotic platform for endourology."
       },
       {
         "label": "Key trend",
-        "text": "Real-world AI accountability is now a regulatory imperative: the FDA contracted ECRI on Dec 3 to surveil all 1,600+ authorized AI medical devices in live hospital settings, signaling the era of post-market AI oversight has formally begun."
+        "text": "FDA-cleared AI tools are crossing from pilot to enterprise deployment, with Bayesian Health's sepsis monitor, ambient documentation AI, and mammography AI all reporting measurable, real-world outcome gains in 2026."
       },
       {
         "label": "To watch",
-        "text": "Boston Scientific's FRACTURE trial-backed Seismiq 4CE coronary lithotripsy catheter, fresh off FDA approval with 93.7% procedural success, is set for US commercial launch in early 2027."
+        "text": "The RACER-Knee trial's null result challenges the assumed patient-benefit narrative of robotic surgery, forcing the industry to prove precision translates to outcomes — a standard that will shape reimbursement and procurement decisions in 2027."
       }
     ]
   },
   "articles": [
     {
-      "title": "NICE Recommends Oxford AI Tool CaRi-Heart for Routine NHS Use in Cardiac CT Scans",
-      "source": "Particle News / CASRAI / The Intelligent",
-      "category": "AI & Machine Learning",
-      "snippet": "On December 2, 2026, NICE published HealthTech guidance HTG788 authorizing routine, NHS-funded use of Caristo Diagnostics' CaRi-Heart AI software for adults undergoing CT coronary angiograms showing no obstructive disease. An NHS England pilot across five trusts covering more than 1,600 patients found roughly half were newly prescribed or dose-escalated on statins after CaRi-Heart analysis, and Oxford University modelling projects 129 fewer cardiac deaths, 96 fewer heart attacks, and 22 fewer strokes per 5,000 scans analyzed.",
-      "result": "50% of 1,600 pilot patients reclassified; 129 fewer cardiac deaths projected per 5,000 scans",
-      "url": "https://particle.news/story/nice-recommends-oxford-ai-tool-cariheart-for-routine-nhs-use"
-    },
-    {
-      "title": "FDA Awards ECRI Contract to Build Real-World Surveillance System for 1,600+ Authorized AI Medical Devices",
-      "source": "PR Newswire / AI Weekly / Health Data Management",
-      "category": "AI & Machine Learning",
-      "snippet": "Announced December 3, 2026, the FDA's Center for Devices and Radiological Health contracted ECRI to construct a national real-world performance surveillance system covering all 1,600+ AI-enabled medical devices currently authorized in the US. ECRI will recruit hospitals through March 2027, collect 12 months of live performance data, and publish a publicly available monitoring dashboard and independent device evaluation reports.",
-      "result": "1,600+ AI devices to be tracked; 12-month real-world hospital data collection begins",
-      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html"
-    },
-    {
-      "title": "Boston Scientific Wins FDA Approval for SEISMIQ 4CE Coronary Lithotripsy Catheter After FRACTURE Trial",
-      "source": "MassDevice / Cardiac Interventions Today / Medical Device Network",
-      "category": "Diagnostics & Imaging",
-      "snippet": "On December 2, 2026, the FDA approved Boston Scientific's SEISMIQ 4CE Coronary IVL Catheter for severely calcified coronary artery disease, based on the FRACTURE investigational device exemption trial. The trial met both primary endpoints with a 93.7% procedural success rate—surpassing the pre-specified 85.8% goal—and a 93.3% rate of freedom from major adverse cardiac events at 30 days, with zero cardiovascular deaths and successful stent delivery in all patients.",
-      "result": "93.7% procedural success rate; 93.3% freedom from MACE at 30 days; zero deaths",
-      "url": "https://www.massdevice.com/boston-scientific-fda-approval-coronary-artery-intravascular-lithotripsy/"
-    },
-    {
-      "title": "Cleveland Clinic Expands Bayesian Health Sepsis AI Across Ohio and Florida After 46% More Cases Detected",
-      "source": "WKYC / US News / ideastream",
-      "category": "AI & Machine Learning",
-      "snippet": "Cleveland Clinic completed its system-wide rollout of Bayesian Health's AI sepsis detection platform, expanding beyond the initial 13 hospitals to all Ohio and Florida facilities following compelling pilot data. At Fairview Hospital, the AI was used on over 3,300 patients and detected 46% more sepsis cases compared to legacy tools while reducing false alerts by a factor of ten; the underlying TREWS model identifies sepsis an average of 5.7 hours earlier than standard care.",
-      "result": "46% more sepsis cases detected; 10x fewer false alerts; 5.7 hours earlier detection",
-      "url": "https://www.wkyc.com/article/news/health/cleveland-clinic-sepsis-artificial-intelligence-ohio-florida-bayesian-health-electronic-medical-records/95-00ffb824-501b-4f83-8a87-7d6af5e90d77"
-    },
-    {
-      "title": "MASAI RCT Final Results: AI Mammography Finds 29% More Cancers with 44% Less Radiologist Workload in 105,934 Women",
-      "source": "ASCO Post / The Lancet / PR Newswire (ScreenPoint Medical)",
-      "category": "Diagnostics & Imaging",
-      "snippet": "Published in The Lancet in January 2026, the completed MASAI randomized controlled trial of 105,934 Swedish women demonstrated that AI-supported mammography screening (using Transpara Detection) detected 29% more cancers than standard double reading while cutting radiologists' reading workload by 44%. The final primary endpoint showed a non-inferior 12% reduction in interval cancers, including 27% fewer aggressive non-luminal A subtype cancers, prompting the authors to conclude AI-supported screening 'may be considered for implementation in clinical practice.'",
-      "result": "29% more cancers detected; 44% workload reduction; 12% fewer interval cancers in 105,934 women",
-      "url": "https://www.prnewswire.com/news-releases/the-lancet-publishes-final-results-from-the-first-randomized-controlled-trial-in-breast-ai-302675094.html"
-    },
-    {
-      "title": "Ambient AI Scribes Reduce Clinician Documentation Time by 16 Minutes Per Encounter in Large JAMA Study",
-      "source": "2 Minute Medicine / JAMA (April 2026) / UChicago Medicine",
-      "category": "Digital Health",
-      "snippet": "A large study published in JAMA in April 2026 found ambient AI scribes reduced documentation time by 16 minutes per clinical encounter in real-world settings. At UChicago Medicine specifically, a matched-cohort analysis in JAMA Network Open found clinicians using the ambient tool spent 8.5% less total time in the EHR and over 15% less time composing notes, while Sharp HealthCare reported an 83% reduction in note-writing effort and a 3.5–6% increase in work relative value units per encounter.",
-      "result": "16 min saved per encounter; 83% note-writing effort reduction at Sharp HealthCare",
-      "url": "https://www.2minutemedicine.com/ambient-artificial-intelligence-scribes-reduce-clinician-documentation-time-by-16-minutes-per-encounter/"
-    },
-    {
-      "title": "REAL Trial: Robotic Rectal Cancer Surgery Cuts 3-Year Locoregional Recurrence to 1.6% vs 4.0% for Laparoscopy",
-      "source": "JAMA / PubMed / Annals of Gastroenterological Surgery",
+      "title": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed at UCI Health",
+      "source": "Johnson & Johnson / Mass Device",
       "category": "Robotics & Surgery",
-      "snippet": "The landmark REAL randomized clinical trial, published in JAMA and now widely cited in 2026 surgical literature, delivered the first Level I evidence that robotic surgery achieves superior locoregional control over laparoscopy for mid-to-low rectal cancer. With 3-year locoregional recurrence of 1.6% versus 4.0% (HR 0.45) and 5-year overall survival of 95% versus 89%, the trial has redefined the standard of care discussion for experienced robotic surgery centers.",
-      "result": "3-year recurrence 1.6% robotic vs 4.0% laparoscopic; 5-year OS 95% vs 89%",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2834890"
+      "snippet": "On December 3, 2026, J&J MedTech announced the U.S. commercial launch of the Monarch Platform for Urology — the first integrated flexible robotic platform for endourology cleared for both endoscopic and percutaneous access to the urinary tract. The first commercial kidney stone removal cases were performed by Dr. Jaime Landman and Dr. Roshan Patel at UCI Health in Irvine, California, following a prior clinical study at the same site.",
+      "result": "First commercial robotic kidney stone cases completed, U.S. launch live",
+      "url": "https://www.massdevice.com/jj-marks-monarchs-launch-in-urology-with-robotic-kidney-stone-removals/"
     },
     {
-      "title": "Diligent Robotics Moxi 2.0 Rolls Out Nationwide: 1.3 Million Deliveries, 600,000 Clinician Hours Returned to Patient Care",
-      "source": "AWS Case Study / GlobeNewswire / Wisevoter",
+      "title": "Abbott Wins FDA Approval for Amulet™ 360 LAA Occluder: VERITAS Trial Shows 98%+ Stroke Freedom at One Year",
+      "source": "Abbott Mediaroom / MDDIonline",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage Occluder on December 1, 2026, supported by the VERITAS pivotal study of more than 450 patients across 30+ hospitals in the U.S., Canada, and Europe. One-year results showed more than 98% of patients remained free from ischemic stroke despite belonging to a population expected to face a 4%–5% annual stroke risk without treatment, and more than 98% were free from cardiovascular-related mortality.",
+      "result": "98%+ stroke-free at 1 year across 450+ VERITAS patients",
+      "url": "https://abbott.mediaroom.com/2026-12-01-Abbott-receives-FDA-approval-for-next-generation-Amulet-TM-360-device-to-treat-people-with-atrial-fibrillation-at-risk-of-stroke"
+    },
+    {
+      "title": "Boston Scientific Receives FDA Approval for SEISMIQ™ 4CE Coronary Lithotripsy Catheter After FRACTURE Trial",
+      "source": "Boston Scientific / Cardiac Interventions Today",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "The FDA approved Boston Scientific's SEISMIQ 4CE Coronary IVL Catheter on December 2, 2026, based on the FRACTURE investigational device exemption trial. The trial met both primary endpoints: a 93.7% rate of procedural success and 93.3% freedom from major adverse cardiac events — including cardiovascular death, myocardial infarction, or target vessel revascularization — at 30 days.",
+      "result": "93.7% procedural success and 93.3% MACE-free at 30 days (FRACTURE trial)",
+      "url": "https://citoday.com/news/fda-approves-boston-scientifics-seismiq-4ce-coronary-ivl-catheter"
+    },
+    {
+      "title": "Diatiro's KidneyPod Becomes First FDA-Cleared Device to Keep Donor Kidneys Cold During Transplant Surgery",
+      "source": "PR Newswire / BioSpace",
+      "category": "Other",
+      "snippet": "On December 2, 2026, Diatiro received FDA 510(k) clearance for the KidneyPod Intraoperative Kidney Temperature Management System — the first device of its kind cleared to continue cold preservation of a donor kidney during implantation, before blood flow is restored. The sterile, single-use device uses phase-change cooling technology and high-performance insulation, integrating into existing transplant workflows without pumps, tubing, or active refrigeration during use.",
+      "result": "First-ever FDA clearance for intraoperative kidney cold preservation device",
+      "url": "https://www.biospace.com/press-releases/kidneypod-is-the-first-device-fda-cleared-to-keep-donor-kidneys-cold-during-transplant-surgery"
+    },
+    {
+      "title": "Illumina TruSight™ Oncology Comprehensive Wins Expanded FDA Approval as First CDx for RET Insertions in Medullary Thyroid Cancer",
+      "source": "Illumina Investor Relations / GenomeWeb",
+      "category": "Genomics & Precision Medicine",
+      "snippet": "On December 2, 2026, Illumina announced FDA approval of expanded companion diagnostic indications for TruSight Oncology Comprehensive, making it the only on-market test with a companion diagnostic claim for RET insertions in medullary thyroid cancer for Eli Lilly's Retevmo (selpercatinib). The FDA also simultaneously approved microsatellite instability (MSI)-based tumor profiling for the assay, adding an immunotherapy-related biomarker to its clinical readout.",
+      "result": "First and only CDx cleared for RET insertions in medullary thyroid cancer",
+      "url": "https://investor.illumina.com/news-releases/news-release-details/illumina-secures-expanded-fda-approval-trusighttm-oncology"
+    },
+    {
+      "title": "RACER-Knee Trial (The Lancet): World's Largest Robotic Knee Replacement RCT Finds No Patient Benefit Over Conventional Surgery",
+      "source": "The Lancet / University of Warwick",
       "category": "Robotics & Surgery",
-      "snippet": "Diligent Robotics completed the nationwide rollout of its upgraded Moxi 2.0 hospital delivery robot beginning August 2026, expanding to health systems including Endeavor Health Edward Hospital, Providence Saint John's Health Center, and Children's Hospital Los Angeles. Across its fleet of 100 robots in 25 US hospitals, Moxi has completed over 1.3 million autonomous deliveries and returned more than 600,000 clinician staff hours to direct patient care—the equivalent of adding 150 full-time employees.",
-      "result": "1.3M deliveries completed; 600,000 clinician hours returned to patient care across 25 hospitals",
-      "url": "https://www.globenewswire.com/news-release/2026/08/17/3346027/0/en/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-2-0.html"
+      "snippet": "The RACER-Knee trial, the world's largest double-blinded RCT of robotic knee replacement, enrolled 339 patients across 10 UK hospitals using the Stryker Mako system and found no meaningful difference in the primary outcome (Forgotten Joint Score) between robotic-assisted and conventional surgery at one year. Robotic assistance added 10.5 minutes and £950 per operation and was not deemed cost-effective under NHS thresholds, though it did deliver greater surgical precision.",
+      "result": "Zero patient outcome benefit over conventional surgery at 1 year (n=339)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm"
     },
     {
-      "title": "Wearable Telemonitoring Enables 48-Hour Early Discharge After Robotic Uro-Oncologic Surgery With No Increase in Complications",
-      "source": "Springer / PubMed",
+      "title": "Johns Hopkins TWIN-VT Trial (NEJM): Digital Heart Twins Achieve 100% Arrhythmia-Free Rate vs. 60% for Standard Ablation",
+      "source": "New England Journal of Medicine / Johns Hopkins BME",
+      "category": "AI & Machine Learning",
+      "snippet": "Published in the New England Journal of Medicine in April 2026, the FDA-approved TWIN-VT trial at Johns Hopkins had researchers build personalized cardiac digital twins from contrast-enhanced MRI scans for 10 patients with post-infarct ventricular tachycardia, then used those models to plan and guide ablation procedures. At more than one year of follow-up, all 10 patients remained arrhythmia-free — a 100% long-term success rate compared with the typical 60% for conventional ablation, with eight patients completely off anti-arrhythmia medication.",
+      "result": "100% arrhythmia-free at 1+ year vs. 60% historical baseline (n=10)",
+      "url": "https://www.bme.jhu.edu/news-events/news/digital-twin-hearts-deliver-100-success-in-arrhythmia-trial/"
+    },
+    {
+      "title": "Bayesian Health FDA-Cleared AI Sepsis Monitor Deployed Across Cleveland Clinic: 46% More Cases Identified, 10x Fewer False Alerts",
+      "source": "Healthcare Brew / Becker's Hospital Review",
+      "category": "AI & Machine Learning",
+      "snippet": "Bayesian Health's TREWS sepsis detection platform received FDA 510(k) clearance on April 30, 2026 and is now deployed and expanding across Cleveland Clinic's network, having already been active across 13 hospitals. Cleveland Clinic pilot data show a 46% increase in identified sepsis cases, a tenfold decrease in false alerts, and a sevenfold increase in alerts before antibiotic administration compared with legacy tools; Bayesian also secured Medicare's New Technology Add-on Payment (NTAP) in September 2026.",
+      "result": "46% more sepsis cases identified; 10x fewer false alerts at Cleveland Clinic",
+      "url": "https://www.healthcare-brew.com/stories/bayesian-health-gets-fda-clearance-for-sepsis-monitor"
+    },
+    {
+      "title": "MASAI RCT Final Results (The Lancet): AI Mammography Detects 29% More Cancers with 44% Less Radiologist Workload",
+      "source": "The Lancet / ASCO Post",
+      "category": "Diagnostics & Imaging",
+      "snippet": "The final results of the MASAI trial — the first and largest randomized controlled trial of AI-supported mammography screening, enrolling 105,934 women — were published in The Lancet in January 2026, confirming that AI-supported screening achieved a 29% increase in cancer detection rate without increasing false positives, alongside a 12% lower interval cancer rate. The AI system (ScreenPoint Medical's Transpara) also reduced radiologist reading workload by 44%, with interval cancers in the AI group less likely to be invasive or biologically aggressive.",
+      "result": "29% more cancers detected, 44% less radiologist workload (n=105,934)",
+      "url": "https://ascopost.com/news/february-2026/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/"
+    },
+    {
+      "title": "Diligent Robotics Moxi Crosses 1.3 Million Hospital Deliveries, Returning 600,000+ Clinician Hours to Patient Care",
+      "source": "AWS Case Study / Diligent Robotics",
+      "category": "Robotics & Surgery",
+      "snippet": "Diligent Robotics' Moxi autonomous hospital delivery robot has now completed more than 1.3 million deliveries across 25 U.S. hospitals, returning over 600,000 staff hours to direct patient care — the equivalent of adding 150 full-time employees. At Children's Hospital Los Angeles alone, Moxi has completed 15,000 infusion center deliveries since 2022, and the platform's real-world data corpus now exceeds 400 terabytes feeding a 3-billion-parameter Vision-Language-Action model.",
+      "result": "600,000+ clinician hours reclaimed across 25 hospitals; 1.3M deliveries",
+      "url": "https://aws.amazon.com/solutions/case-studies/diligent-robotics-case-study/"
+    },
+    {
+      "title": "Wearables Prospective Cohort Study: Consumer Devices Detect Postoperative Complication Signals Days Before Clinical Presentation",
+      "source": "medRxiv (Prospective Cohort Study)",
       "category": "Wearables & Monitoring",
-      "snippet": "A multicenter prospective study of 86 patients undergoing robot-assisted radical prostatectomy or nephrectomy found that a wearable telemonitoring protocol enabled safe discharge 48 hours earlier (2.8 vs 4.7 days, p<0.001). The wearable group also showed dramatically lower unscheduled hospital readmissions (2.3% vs 25.6%, p<0.01) with no difference in major postoperative complications, demonstrating the first prospective evidence for wearable-guided early discharge after major robotic oncology surgery.",
-      "result": "48-hour earlier safe discharge; unscheduled readmissions cut from 25.6% to 2.3%",
-      "url": "https://link.springer.com/article/10.1007/s11701-026-03696-9"
+      "snippet": "A prospective cohort study published on medRxiv tracked 46 surgical patients across 3,705 participant-days and 82,833 hours of wearable physiologic data, finding that postoperative complications occurred in 37% of participants. Measurable deviations in wearable signals — including elevated resting heart rate, increased sleep temperature, and reduced step count — emerged in the days preceding clinically documented major complications, demonstrating that consumer wearables can serve as an early-warning layer for home recovery monitoring.",
+      "result": "Wearable signals deviated days before major complications in 37% of patients",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.06.02.26354556v1.full"
     },
     {
-      "title": "Stanford AI Index 2026: Prospective Trials of Medical Imaging AI Grew 28.5% Year-over-Year to 536",
-      "source": "Stanford HAI / AI Index Report 2026",
-      "category": "AI & Machine Learning",
-      "snippet": "The Stanford AI Index 2026 reported that the number of prospective trials validating medical imaging AI models grew 28.5% year-over-year from 417 in 2024 to 536 in 2025, signaling the field has moved beyond retrospective validation into live clinical trials. The report also documented real-world deployments showing measurable gains: University of Chicago Medicine reported 47% reduction in cognitive load and 58% increase in undivided patient attention with ambient AI, while MaineHealth showed a 23% reduction in clinical note time with the tool used in 70.3% of encounters.",
-      "result": "536 prospective imaging AI trials underway; documented cognitive load cuts up to 47% at major health systems",
+      "title": "Stanford AI Index 2026: AI Clinical Documentation Cuts Note-Writing Effort by 23–83% Across Multiple Health Systems",
+      "source": "Stanford HAI AI Index Report 2026",
+      "category": "Digital Health",
+      "snippet": "The Stanford AI Index Report 2026 aggregated real-world deployment outcomes for AI clinical documentation across major health systems: Sharp HealthCare reported an 83% reduction in note-writing effort and a 3.5%–6% increase in work RVUs per encounter; University of Chicago Medicine reported a 47% reduction in cognitive load and 58% increase in undivided patient attention; and MaineHealth reported a 23% reduction in time spent on clinical notes, with the tool used in 70.3% of encounters.",
+      "result": "23–83% reduction in note-writing effort across three major health systems",
       "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_6_medicine.pdf"
-    },
-    {
-      "title": "European AI-Supported Breast Cancer Screening Network Expands to Nearly 350 Healthcare Organizations Following MASAI Evidence",
-      "source": "Nelson Advisors / Healthcare.Digital (Dec 4, 2026)",
-      "category": "Diagnostics & Imaging",
-      "snippet": "This week's European HealthTech briefing dated December 4, 2026 reported that an EU-backed network of AI-supported breast cancer screening centers has expanded to nearly 350 healthcare organizations across Europe, driven by the MASAI trial results and EU AI Act compliance timelines. Major developments this week also include national clinical deployment approvals in the UK and accelerated EU healthcare AI policy, with the EU Commission prioritizing expansion of the AI-assisted breast cancer screening infrastructure to improve early detection and cut mortality.",
-      "result": "350 healthcare organizations now in EU AI breast cancer screening network",
-      "url": "https://www.healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-4th-december-2026"
-    },
-    {
-      "title": "FDA Approves AI-Powered Sepsis Early Warning System TREWS: 18% Reduction in Mortality Across Cleveland Clinic, MemorialCare, University of Rochester",
-      "source": "Sepsis-WoundCare / JHU Hub",
-      "category": "AI & Machine Learning",
-      "snippet": "The FDA cleared the Targeted Real-Time Early Warning System (TREWS)—the Johns Hopkins-developed AI sepsis detection tool commercialized by Bayesian Health—following clinical deployments demonstrating an 18% reduction in sepsis-related mortality across health systems including Cleveland Clinic, MemorialCare, and University of Rochester Medical Center. The system identifies sepsis 2 to 48 hours earlier than conventional approaches, with 82% sensitivity and 89% clinician adoption rates documented in deployed settings.",
-      "result": "18% reduction in sepsis mortality; 2–48 hours earlier detection across multiple health systems",
-      "url": "https://sepsis-woundcare.com/news/fda-approves-ai-powered-early-warning-system-for-sepsis-detection/"
     }
   ],
-  "generated_at": "2026-12-04T14:25:26.520511+00:00"
+  "generated_at": "2026-12-05T15:17:52.051181+00:00"
 }
