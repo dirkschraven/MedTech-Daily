@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "feature": {
-    "title": "FDA Approvals Flood the Zone: Cardiac Devices, Robotic Surgery, and AI Sepsis Detection Transform Clinical Practice in December 2026",
-    "summary": "The first week of December 2026 delivered a wave of high-impact medtech results spanning FDA device approvals backed by pivotal trial data, real-world hospital AI rollouts with measurable mortality reductions, and the first commercial robotic urology cases in the U.S. Abbott's Amulet 360 and Boston Scientific's SEISMIQ 4CE both cleared the FDA with trial outcomes exceeding 93% clinical success rates, while the UK's NHS received NICE approval to deploy Oxford's CaRi-Heart AI across all cardiac CT scans — a potential to prevent one in eight cardiac deaths. Meanwhile, the Bayesian Health sepsis AI, now deployed at Cleveland Clinic and beyond, continues to show an 18% reduction in sepsis mortality across dozens of U.S. hospitals, underscoring the accelerating real-world impact of FDA-cleared AI clinical tools.",
+    "title": "Cardiac AI Goes Nationwide, Robots Hit the OR, and a Digital Twin Rewrites Ablation History: Medtech's Big Week",
+    "summary": "The first week of December 2026 delivered a cascade of real-world medtech results that mark a clear shift from pilot programs to population-scale deployment. Oxford's CaRi-Heart AI — proven to change treatment decisions in over half of NHS pilot patients — received NICE approval for routine use across England's roughly 300,000 annual cardiac CT scans, while Abbott's Amulet 360 and Boston Scientific's Seismiq 4CE both cleared the FDA backed by pivotal trial data showing 96%+ closure and 93%+ MACE-free rates respectively. On the surgical robotics front, J&J's Monarch platform completed its first commercial kidney stone cases at UCI Health, while the landmark RACER-Knee Lancet trial issued a critical reality check: robotic precision in knee replacement does not yet translate to better patient outcomes at one year. Underlying it all, a Johns Hopkins NEJM study showing 100% long-term arrhythmia-free success with digital twin-guided ablation — versus 60% for conventional methods — may be the most consequential clinical result of the year.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "NICE approved Oxford's CaRi-Heart AI for routine NHS deployment across all cardiac CT scans, projecting 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 scans analyzed."
+        "text": "NICE approved Oxford's CaRi-Heart AI for routine NHS use across ~300,000 annual cardiac CT scans, with pilot data showing treatment changed for over half of patients screened."
       },
       {
         "label": "Key trend",
-        "text": "FDA-cleared AI and device approvals are arriving with increasingly robust real-world outcome data — from 96.3% LAA closure rates to 18% sepsis mortality reductions — signaling a shift from regulatory milestones to proven clinical impact."
+        "text": "FDA-cleared devices with rigorous trial backing — Abbott Amulet 360 (96.3% closure), Boston Scientific Seismiq (93.3% MACE-free) — are driving a new evidence bar for medtech approvals."
       },
       {
         "label": "To watch",
-        "text": "J&J's Monarch urology robot has completed its first commercial kidney stone cases at UCI Health, opening a new front in the robotic surgery market with endourology as its beachhead."
+        "text": "The RACER-Knee Lancet trial finding no patient outcome benefit from robotic knee replacement will force a reckoning with the $950-per-case cost premium for the technology."
       }
     ]
   },
   "articles": [
     {
-      "title": "NICE Approves Oxford's CaRi-Heart AI for Routine NHS Use, Projects 129 Fewer Cardiac Deaths Per 5,000 Scans",
-      "source": "University of Oxford / NICE HTG788",
+      "title": "NICE Approves Oxford's CaRi-Heart AI for Routine NHS Use, Projecting 7,740 Fewer Cardiac Deaths per Year",
+      "source": "British Heart Foundation / Oxford University",
       "category": "AI & Machine Learning",
-      "snippet": "NICE published final HealthTech guidance HTG788 on December 2, 2026, authorizing routine NHS-funded use of Caristo Diagnostics' CaRi-Heart AI platform on cardiac CT scans, upgrading it from research-only status. An NHS England pilot of over 1,600 patients found that roughly half were started on or had their statin dose increased after CaRi-Heart reclassified their risk, and Oxford modelling projects 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 scans analyzed.",
-      "result": "~50% of NHS pilot patients had treatment changed post-analysis",
-      "url": "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+      "snippet": "On December 2, 2026, NICE published final guidance HTG788 recommending routine NHS-funded use of CaRi-Heart for all adults receiving a coronary CT angiogram for chest pain. An NHS England pilot of over 1,600 patients found roughly half were started on a statin or had their dose increased after CaRi-Heart reclassified their risk, and a five-trust pilot showed doctors changed treatment recommendations for more than half of patients.",
+      "result": "Treatment changed for >50% of 2,000+ NHS pilot patients",
+      "url": "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/ai-technology-that-predicts-heart-attacks-approved-for-nhs-use"
     },
     {
-      "title": "Abbott's Amulet 360 Wins FDA Approval With 96.3% Complete LAA Closure at One Year",
-      "source": "Patient Care Online / Abbott Media",
+      "title": "Abbott Amulet 360 Wins FDA Approval After VERITAS Trial Shows 96.3% Complete LAA Closure at One Year",
+      "source": "HCPLive / Patient Care Online",
       "category": "Diagnostics & Imaging",
-      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage Occluder on December 1, 2026, for stroke risk reduction in nonvalvular atrial fibrillation. The approval was supported by the VERITAS pivotal study of more than 450 patients across 30+ hospitals, in which 96.3% achieved complete LAA closure at one year, more than 98% remained free from ischemic stroke, and more than 99% avoided pericardial effusion requiring intervention.",
-      "result": "96.3% complete LAA closure; 98%+ stroke-free at 1 year",
-      "url": "https://www.patientcareonline.com/view/fda-approves-abbott-s-amulet-360-for-stroke-prevention-in-atrial-fibrillation"
+      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage Occluder on December 1, 2026 for stroke risk reduction in nonvalvular atrial fibrillation. The VERITAS pivotal study enrolled more than 450 patients at over 30 hospitals across the US, Canada and Europe, delivering a 96.3% complete closure rate at one year and more than 98% of patients free from ischemic stroke or systemic embolism.",
+      "result": "96.3% complete LAA closure; >98% stroke/embolism-free at 1 year",
+      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
     },
     {
-      "title": "Boston Scientific SEISMIQ 4CE Coronary IVL Catheter Gets FDA Approval After FRACTURE Trial Shows 93.3% MACE-Free Rate",
-      "source": "Cardiac Interventions Today",
+      "title": "Boston Scientific Seismiq 4CE IVL Catheter Receives FDA Approval After FRACTURE Trial: 93.3% MACE-Free at 30 Days",
+      "source": "Cardiac Interventions Today / MedTech Dive",
       "category": "Drug Delivery & Therapeutics",
-      "snippet": "Boston Scientific received FDA approval on December 2, 2026, for its SEISMIQ 4CE Coronary Intravascular Lithotripsy Catheter for severely calcified coronary artery disease. The FRACTURE investigational trial met both primary endpoints, with 93.3% of patients free from major adverse cardiac events at 30 days — exceeding the prespecified performance goal of 86.2% (p < 0.0001) — and a procedural success rate of 93.7%.",
-      "result": "93.3% MACE-free at 30 days; 93.7% procedural success",
+      "snippet": "Boston Scientific received FDA approval on December 2, 2026 for its Seismiq 4CE Coronary Intravascular Lithotripsy Catheter for severely calcified coronary artery disease. The FRACTURE trial met both primary endpoints, with 93.3% of patients free from major adverse cardiac events at 30 days — exceeding the prespecified performance goal of 86.2% — and a 93.7% procedural success rate.",
+      "result": "93.3% MACE-free at 30 days; 93.7% procedural success rate",
       "url": "https://citoday.com/news/fda-approves-boston-scientifics-seismiq-4ce-coronary-ivl-catheter"
     },
     {
-      "title": "Bayesian Health AI Sepsis Monitor Shows 18% Mortality Reduction Across Dozens of U.S. Hospitals After FDA Clearance",
-      "source": "Johns Hopkins Hub / News-Medical",
-      "category": "AI & Machine Learning",
-      "snippet": "Bayesian Health's TREWS sepsis flagging device, developed at Johns Hopkins and now deployed at Cleveland Clinic, MemorialCare, and the University of Rochester, received FDA 510(k) clearance in April 2026 and was subsequently approved for Medicare new technology add-on payment. Real-world deployment data from Cleveland Clinic's Fairview Hospital showed a 46% increase in identified sepsis cases and a tenfold reduction in false alerts, while published research across five hospitals linked the system to an 18.2–18.7% relative reduction in sepsis mortality.",
-      "result": "18% sepsis mortality reduction; 46% more cases identified",
-      "url": "https://hub.jhu.edu/2026/05/12/fda-approves-early-warning-system-for-sepsis/"
-    },
-    {
-      "title": "J&J Monarch Urology Robot Completes First Commercial Kidney Stone Cases at UCI Health",
-      "source": "MedTech Dive",
+      "title": "J&J Monarch Robotic Platform Completes First U.S. Commercial Kidney Stone Cases at UCI Health",
+      "source": "MedTech Dive / Johnson & Johnson MedTech",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson MedTech announced on December 3, 2026, the U.S. commercial launch of its MONARCH Platform for Urology, completing the first commercial kidney stone removal cases at UCI Health in California. The platform is the first integrated flexible robotic system for endourology cleared by the FDA to provide both endoscopic and percutaneous access to the urinary tract for patients aged 12 and up.",
-      "result": "First commercial robotic endourology cases completed at UCI Health",
+      "snippet": "Johnson & Johnson launched its Monarch Platform for Urology commercially in the US on December 3, 2026, with the first procedures completed at UCI Health by Dr. Jaime Landman and Dr. Roshan Patel. The platform is the first FDA-cleared integrated flexible robotic system for endourology supporting both endoscopic and percutaneous access to the urinary tract, targeting kidney stone disease which affects one in nine Americans.",
+      "result": "First commercial robotic endourology cases completed in US",
       "url": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/"
     },
     {
-      "title": "AI-Guided Breast MRI Cuts Delayed Cancer Detection from 26.1 to 4.8 Per 1,000 Women Over 27 Months",
-      "source": "2 Minute Medicine AI Roundup",
-      "category": "Diagnostics & Imaging",
-      "snippet": "A clinical study published today found that AI-guided breast MRI dramatically reduced delayed cancer detection rates over a 27-month period, dropping from 26.1 to 4.8 per 1,000 women in the MRI group. Approximately 7.6% of women were rated high risk, with about 29% of that cohort randomized to receive supplemental MRI alongside routine mammography.",
-      "result": "Delayed cancer detection fell from 26.1 to 4.8 per 1,000 women",
-      "url": "https://www.2minutemedicine.com/85771-2/"
-    },
-    {
-      "title": "Cardiology AI Meta-Analysis: 16% Lower All-Cause Mortality Across 33,698 Patients in 12 Randomized Trials",
-      "source": "Dr. AI MD Substack / Late November 2026 Review",
+      "title": "Johns Hopkins Digital Twin-Guided Ablation Achieves 100% Arrhythmia-Free Rate vs. 60% for Standard Care (NEJM)",
+      "source": "News-Medical / Johns Hopkins University",
       "category": "AI & Machine Learning",
-      "snippet": "A meta-analysis of 12 randomized cardiology AI trials covering 33,698 patients found a pooled relative risk of 0.84 for all-cause mortality (95% CI 0.75–0.94, I² 8%), representing approximately a 16% reduction. The analysis found that benefit was most pronounced when AI prediction was paired with a defined clinical action — such as an ECG alert triggering an active nudge to clinicians — rather than detection alone.",
-      "result": "RR 0.84 for all-cause mortality across 33,698 patients",
-      "url": "https://draimd.substack.com/p/ai-in-medicine-review-6-studies-from"
+      "snippet": "Published in the New England Journal of Medicine, the FDA-approved TWIN-VT trial at Johns Hopkins used patient-specific cardiac digital twins derived from MRI to guide ventricular tachycardia ablation in 10 patients with prior heart attacks. After more than one year of follow-up, all 10 patients remained arrhythmia-free — a 100% success rate — compared with the typical 60% long-term success rate for conventional ablation; eight patients stopped anti-arrhythmia medication entirely.",
+      "result": "100% arrhythmia-free at 1+ year vs. 60% conventional benchmark",
+      "url": "https://www.news-medical.net/news/20260401/Digital-twin-hearts-improve-outcomes-in-arrhythmia-ablation-procedures.aspx"
     },
     {
-      "title": "Smartwatch AI Catches 92% Fewer Inconclusive AFib Readings With 98.4% Sensitivity vs. Apple Watch Benchmark",
-      "source": "2 Minute Medicine AI Roundup",
-      "category": "Wearables & Monitoring",
-      "snippet": "A new study published December 7, 2026, found that PulseAI's smartwatch algorithm produced 92% fewer inconclusive results compared to Apple Watch, while achieving sensitivity of 98.4% and specificity of 96.1% for atrial fibrillation detection. The algorithm also demonstrated more consistent results on repeat readings, addressing a key reliability barrier to clinical adoption of consumer wearable ECG tools.",
-      "result": "92% fewer inconclusive AFib readings; 98.4% sensitivity",
-      "url": "https://www.2minutemedicine.com/85771-2/"
-    },
-    {
-      "title": "Cuffless AI Smartwatch Detects Hypertension in 65% of Cases With 90% Specificity in Nature Multicenter Study",
-      "source": "2 Minute Medicine / Fox News Health",
-      "category": "Wearables & Monitoring",
-      "snippet": "A multicenter study published in Nature evaluated seven days of real-world smartwatch wear against 24-hour ambulatory blood pressure monitoring as the gold standard, finding the AI tool identified over 65% of people with hypertension while correctly clearing 90% of those without it. The research, conducted with Beth Israel Deaconess Medical Center and Harvard Medical School, used standard smartwatch sensors without a cuff.",
-      "result": "65% hypertension sensitivity; 90% specificity, no cuff required",
-      "url": "https://www.foxnews.com/tech/google-ai-smartwatch-could-flag-high-blood-pressure.amp"
-    },
-    {
-      "title": "Illumina TruSight Oncology Comprehensive Wins FDA Expansion as First CDx for RET Insertions in Medullary Thyroid Cancer",
-      "source": "GenomeWeb",
-      "category": "Genomics & Precision Medicine",
-      "snippet": "Illumina announced on December 2, 2026, that the FDA expanded approval for TruSight Oncology Comprehensive as a companion diagnostic to identify RET alterations in thyroid and medullary thyroid cancer patients who may benefit from Eli Lilly's Retevmo (selpercatinib). The test is now the only companion diagnostic listed in the Retevmo label approved to detect RET insertions in medullary thyroid cancer, enabling biomarker-informed treatment selection from local qualified labs.",
-      "result": "First and only CDx cleared for RET insertions in medullary thyroid cancer",
-      "url": "https://www.genomeweb.com/business-news/regulatory/fda/approval/gnw-illumina-expanded-fda-approval-cancer-assay-20261202/"
-    },
-    {
-      "title": "Medtronic Symplicity Spyral+ Wins FDA Approval as First Wrist-Access Renal Denervation Catheter, Backed by 5,000-Patient SPYRAL HTN Program",
-      "source": "Cardiac Interventions Today",
+      "title": "Medtronic Spyral+ Wins FDA Approval as First Wrist-Access Renal Denervation Catheter for Uncontrolled Hypertension",
+      "source": "Vascular News / Medtronic",
       "category": "Drug Delivery & Therapeutics",
-      "snippet": "Medtronic received FDA approval on November 30, 2026, for Symplicity Spyral+, the first renal denervation catheter in the U.S. optimized for radial (wrist) artery access, expanding treatment options for patients with uncontrolled hypertension. The device is backed by the SPYRAL HTN clinical program studying RDN in more than 5,000 patients, with post-approval SPYRAL AFFIRM data showing an average 18 mmHg drop in systolic blood pressure at six months.",
-      "result": "18 mmHg average systolic BP drop at 6 months post-procedure",
-      "url": "https://citoday.com/news/fda-approves-symplicity-spyral-for-radial-renal-denervation"
+      "snippet": "On November 30, 2026, Medtronic received FDA approval for its Symplicity Spyral+ catheter, the first renal denervation device in the US optimized for radial (wrist) artery access rather than the traditional femoral (groin) approach. The approval is backed by the SPYRAL HTN clinical program, which has studied renal denervation in more than 5,000 patients, and radial access in cardiac procedures has been associated with fewer access-site complications and faster recovery.",
+      "result": "First US wrist-access RDN catheter; backed by 5,000-patient program",
+      "url": "https://vascularnews.com/symplicity-spyral-radial-access-renal-denervation-catheter-gains-us-fda-approval/"
     },
     {
-      "title": "World's Largest Robotic Knee Replacement Trial (Lancet) Finds Greater Precision But No Meaningful Patient Outcome Difference at One Year",
-      "source": "Healthcare Brew",
+      "title": "Illumina TruSight Oncology Comprehensive Gains FDA Approval as Sole CDx for RET Insertions in Medullary Thyroid Cancer",
+      "source": "FierceBiotech / GenomeWeb",
+      "category": "Genomics & Precision Medicine",
+      "snippet": "On December 2, 2026, Illumina received expanded FDA approval for its TruSight Oncology Comprehensive kit as a companion diagnostic for Eli Lilly's Retevmo (selpercatinib) in thyroid and medullary thyroid cancer patients harboring RET alterations. TruSight is now the only companion diagnostic on the Retevmo label approved to detect RET insertions in medullary thyroid cancer, enabling community laboratories to run approved biomarker-matched treatment selection locally.",
+      "result": "Sole approved CDx for RET insertions in medullary thyroid cancer",
+      "url": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo"
+    },
+    {
+      "title": "World's Largest Robotic Knee Trial (RACER-Knee, Lancet): Precision Gains Do Not Improve Patient Outcomes at 12 Months",
+      "source": "Medical Xpress / The Lancet",
       "category": "Robotics & Surgery",
-      "snippet": "The world's largest robotic knee replacement trial, published in The Lancet in November 2026, found that robotic-assisted surgery offered greater surgical precision compared to conventional techniques, but patients experienced no meaningful improvements in pain, mobility, or recovery at the one-year mark. The result adds crucial nuance to the robotic surgery narrative, distinguishing technical precision gains from patient-reported outcome improvements.",
-      "result": "Greater precision confirmed; no patient outcome difference at 1 year",
-      "url": "https://healthcare-brew.com/stories/health-tech-robotic-surgery-ai-2026"
+      "snippet": "The RACER-Knee trial — the world's largest double-blind RCT comparing Stryker Mako robotic-arm-assisted versus conventional total knee replacement — enrolled 339 patients across 10 UK hospitals and found no meaningful difference in pain, mobility, joint awareness, or reoperation rates at one year. While robotic assistance was measurably more precise in implant placement, it added an average of 10.5 minutes per procedure and cost approximately £950 more per case without improving the primary Forgotten Joint Score.",
+      "result": "No patient outcome benefit vs. conventional surgery at 12 months",
+      "url": "https://medicalxpress.com/news/2026-08-robotic-knee-patient-outcomes-surgeon.html"
+    },
+    {
+      "title": "Diligent Robotics' Moxi Logs 1.2 Million Hospital Delivery Tasks, Saving 500,000 Clinician Hours in Real-World Deployment",
+      "source": "AWS Life Sciences Symposium Blog",
+      "category": "Robotics & Surgery",
+      "snippet": "Diligent Robotics reported real-world deployment results at the 2026 AWS Life Sciences Symposium showing the Moxi hospital delivery robot has completed 1.2 million point-to-point tasks — including medications, lab samples, and supplies — across hospital floors, saving more than 500,000 clinician hours. At Children's Hospital Los Angeles alone, Moxi completed 15,000 infusion center deliveries since 2022, freeing nursing staff for direct patient care.",
+      "result": "1.2M tasks completed; 500,000 clinician hours reclaimed",
+      "url": "https://aws.amazon.com/blogs/industries/highlights-from-the-2026-aws-life-sciences-symposium-medtech-track/"
+    },
+    {
+      "title": "UpDoc AI Titration Achieves 81% Glycemic Control in Type 2 Diabetes vs. 25% Standard Care in Cleveland Clinic/UCSF Pilot",
+      "source": "Medical AI Pipeline (Substack)",
+      "category": "Digital Health",
+      "snippet": "Post-clearance real-world deployment data from Cleveland Clinic and UCSF Health pilot programs found that UpDoc's autonomous AI insulin titration system enabled 81% of Type 2 diabetes patients on basal insulin to achieve HbA1c glycemic control targets within 8 weeks, compared to 25% under traditional care — a 3.2x improvement on the primary endpoint with significant implications for payer cost models.",
+      "result": "81% HbA1c target achievement vs. 25% in standard care (3.2x)",
+      "url": "https://medicalaipipeline.substack.com/p/the-medical-ai-pipeline-july-2026"
+    },
+    {
+      "title": "Bayesian Health Sepsis AI Deployed Across 13 Cleveland Clinic Hospitals: 18.7% Relative Reduction in Sepsis Mortality",
+      "source": "Stanford HAI AI Index Report 2026",
+      "category": "AI & Machine Learning",
+      "snippet": "The Targeted Real-time Early Warning System (TREWS), developed at Johns Hopkins and commercialized by Bayesian Health, was deployed across 13 Cleveland Clinic hospitals with reported outcomes including an 18.7% relative reduction in sepsis mortality and a 1.85-hour reduction in median time to first antibiotic order. The system correctly identified 82% of sepsis cases and achieved an 89% clinician adoption rate.",
+      "result": "18.7% sepsis mortality reduction; 89% clinician adoption rate",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_6_medicine.pdf"
+    },
+    {
+      "title": "MASAI Mammography RCT (The Lancet): AI Detects 29% More Cancers While Cutting Radiologist Workload by 44%",
+      "source": "AI in Healthcare 2026 / BBN Times",
+      "category": "Diagnostics & Imaging",
+      "snippet": "The MASAI randomized controlled trial, published in The Lancet in 2026, confirmed that AI-assisted mammography screening detected 29% more cancers compared to standard double-reading while simultaneously reducing radiologist workload by 44%. Described as the most significant clinical imaging AI result to date, the trial demonstrates that AI can simultaneously improve detection accuracy and reduce burden on clinicians — the first RCT to prove both outcomes together.",
+      "result": "29% more cancers detected; 44% radiologist workload reduction",
+      "url": "https://www.bbntimes.com/science/ai-in-healthcare-2026-from-experimentation-to-execution-what-is-working-what-pays-and-what-comes-next"
     }
   ],
-  "generated_at": "2026-12-07T18:38:05.461161+00:00"
+  "generated_at": "2026-12-08T17:46:04.501017+00:00"
 }
