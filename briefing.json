@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "feature": {
-    "title": "Cancer Blood Tests, Surgical Robots, and AI Stroke Networks Headline a Banner Week for Medtech Implementation",
-    "summary": "December 11, 2026 marks a convergence of genuine clinical results across medtech: Freenome's blood tests for pancreatic and liver cancer posted landmark sensitivity figures, Allegheny Health Network announced an $80 million da Vinci 5 fleet going live this month, and Medtronic revealed a strategy to unify its Hugo and Sentire robotic platforms into a single commercial portfolio. Meanwhile, FDA clearances for Stryker's Amplified IVL vascular system and Riverain's aortic AI tool signal that hardware and software pipelines built over the past two years are finally reaching deployment. The overarching theme is execution: 2026's biggest medtech stories are not about research promises but about systems now installed in operating rooms, blood tests with published cohort data, and AI networks covering entire national health systems.",
+    "title": "From Pilots to Proof: Real-World Medtech Deployments Deliver Measurable Outcomes in Surgery, AI Triage, and Hospital Operations",
+    "summary": "December 2026 marks a pivotal inflection point in medical technology — the industry is no longer debating AI's potential but measuring its results. Landmark deployments span robotic surgery going commercial at academic health centers, FDA-cleared diagnostic AI achieving 86% MRI scan-time reductions, and the U.S. Department of Veterans Affairs scaling ambient scribes to over 986,000 appointments nationwide. Meanwhile, the MASAI mammography RCT — the largest breast-screening AI trial ever conducted — has fully reported, showing 29% more cancer detection and 44% less radiologist workload across 105,000 women, reshaping the standard of care. The consistent theme: implementation evidence is arriving fast, and health systems that acted early are publishing the numbers that will accelerate broader adoption.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "Freenome's SimpleScreen blood tests achieved 90.8% sensitivity for pancreatic cancer and 90.3% for liver cancer in independent cohort validation studies published December 10, setting a new benchmark for early-stage liquid biopsy."
+        "text": "J&J's MONARCH robotic urology platform completed its first-ever commercial kidney stone procedures at UCI Health, marking the global debut of the first integrated flexible robot cleared for both endoscopic and percutaneous urinary tract access."
       },
       {
         "label": "Key trend",
-        "text": "Surgical robotics is shifting from single-platform bets to multi-robot portfolios, with Medtronic merging Hugo and Sentire and Allegheny Health Network deploying 24 da Vinci 5 systems simultaneously."
+        "text": "AI ambient scribes have crossed from pilot to national policy — the VA now covers 130+ medical centers and 986,000+ appointments — while hospital-run LLMs are matching cloud models in flagging 97% of urgent patient portal messages."
       },
       {
         "label": "To watch",
-        "text": "CMS reimbursement coverage for CGM in non-insulin Type 2 diabetes patients is the pivotal commercial decision pending after the Dexcom CONNECT trial's NEJM publication demonstrated a 0.9% greater A1C reduction versus routine care."
+        "text": "Abbott's Amulet 360, backed by VERITAS trial data showing 96.3% LAA closure and only 1.8% stroke/embolism at one year, received FDA approval and will challenge Boston Scientific's Watchman in a rapidly growing AFib stroke-prevention market."
       }
     ]
   },
   "articles": [
     {
-      "title": "Freenome Announces Positive Topline Data for SimpleScreen Pancreatic and Liver Cancer Blood Tests",
-      "source": "Yahoo Finance / GlobeNewswire",
+      "title": "J&J Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed at UCI Health",
+      "source": "Johnson & Johnson MedTech / MedTech Dive",
+      "category": "Robotics & Surgery",
+      "snippet": "Johnson & Johnson commercially launched the MONARCH Platform for Urology on December 3, 2026, with the world's first commercial kidney stone procedures performed at UCI Health in Irvine, California by urologists Dr. Jaime Landman and Dr. Roshan Patel. The FDA-cleared system combines endoscopic and percutaneous access to the urinary tract, integrating electromagnetic guidance, fluid management, and ergonomic single-surgeon control — the first such integrated flexible robotic platform cleared for endourology.",
+      "result": "First commercial robotic kidney stone cases completed globally at UCI Health",
+      "url": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/"
+    },
+    {
+      "title": "MASAI RCT Final Results: AI-Supported Mammography Cuts Interval Cancers 12%, Detects 29% More Tumors Across 105,000 Women",
+      "source": "The Lancet / ScreenPoint Medical / ASCO Post",
       "category": "Diagnostics & Imaging",
-      "snippet": "Freenome released clinical validation results for its SimpleScreen Pancreatic and SimpleScreen Liver blood tests on December 10, 2026, drawing on independent cohorts from the Vallania and Sanderson multi-cancer studies. The pancreatic test achieved 90.8% sensitivity at 97% specificity across 257 participants, with 88.1% sensitivity at Stage I—figures that set a high bar for competitors in the liquid biopsy space.",
-      "result": "90.8% pancreatic sensitivity at 97% specificity; Stage I: 88.1%",
-      "url": "https://finance.yahoo.com/healthcare/articles/freenome-announces-positive-topline-data-140000275.html"
+      "snippet": "Final results of the MASAI trial — the first and largest randomized controlled trial of AI-supported breast cancer screening — were published in The Lancet in early 2026, covering over 105,000 Swedish women. AI-supported screening using Transpara Detection produced a 29% increase in cancer detection rate, a 12% reduction in interval cancers, 27% fewer aggressive-subtype cancers (non-luminal A), and a 44% reduction in radiologist screen-reading workload, all without increasing false positives.",
+      "result": "29% more cancers detected; 44% workload cut; no rise in false positives",
+      "url": "https://www.prnewswire.com/news-releases/the-lancet-publishes-final-results-from-the-first-randomized-controlled-trial-in-breast-ai-302675094.html"
     },
     {
-      "title": "Allegheny Health Network Invests $80 Million in 24 da Vinci 5 Surgical Robots, Deploying by December",
-      "source": "PR Newswire",
-      "category": "Robotics & Surgery",
-      "snippet": "Allegheny Health Network announced on December 11, 2026, that it ordered 24 da Vinci 5 robotic surgical systems from Intuitive, with delivery in November and deployment in operating rooms across western Pennsylvania by December. The $80 million investment brings AHN's total robot fleet to 28 systems, one of the largest single-network robotic surgery expansions in the United States this year.",
-      "result": "24 da Vinci 5 robots deployed across AHN's hospital network",
-      "url": "https://www.prnewswire.com/news-releases/allegheny-health-network-invests-80-million-in-next-generation-fleet-of-surgical-robots-302964668.html"
-    },
-    {
-      "title": "Medtronic to Fold Hugo and Sentire Robots Into One Unified Surgical Platform",
-      "source": "MassDevice",
-      "category": "Robotics & Surgery",
-      "snippet": "Medtronic announced December 11, 2026, that it plans to merge its cart-based Hugo and boom-mounted Sentire robotic systems into a single commercial portfolio, following its $700 million investment in Cornerstone Robotics. Hugo, which received FDA general surgery clearance in November 2026, is already used in over 35 countries with cumulative procedures expected to surpass 50,000 globally by fiscal year end.",
-      "result": "Hugo active in 35+ countries; 50,000+ global procedures expected",
-      "url": "https://www.massdevice.com/medtronic-to-fold-hugo-sentire-robots-into-one-surgical-platform/"
-    },
-    {
-      "title": "Landmark Dexcom CONNECT Trial Published in NEJM: CGM Cuts A1C by 0.9% More Than Routine Care in Non-Insulin T2D",
-      "source": "New England Journal of Medicine / Dexcom Investor Relations",
-      "category": "Wearables & Monitoring",
-      "snippet": "Published October 14, 2026 in the New England Journal of Medicine, the CONNECT randomized controlled trial enrolled 283 adults with Type 2 diabetes not on insulin across 22 US primary care practices. After 26 weeks, Dexcom G7 users saw a 1.6% average A1C reduction from a baseline of 8.8%, versus 0.9% more reduction than the routine-care control group, and spent approximately five additional hours per day in the target glucose range.",
-      "result": "0.9% greater A1C reduction vs. routine care; 97% CGM adherence at 26 weeks",
-      "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx"
-    },
-    {
-      "title": "Stryker Wins FDA 510(k) Clearance for Amplified IVL Peripheral Intravascular Lithotripsy System",
-      "source": "Vascular News / PR Newswire",
+      "title": "Abbott's Amulet 360 Receives FDA Approval After VERITAS Trial Shows 96.3% Complete LAA Closure at One Year",
+      "source": "HCPLive / Clinical Trials Arena / Citeline MedTech Insight",
       "category": "Drug Delivery & Therapeutics",
-      "snippet": "Stryker announced on December 10, 2026, that its Amplified IVL hydraulic pulsatile intravascular lithotripsy system received FDA 510(k) clearance for treating calcified lesions in the peripheral vasculature. The clearance, arising from Stryker's acquisition of Amplitude Vascular Systems, adds calcium-modification technology to its Peripheral Vascular division alongside its Artix and LimFlow platforms, completing a full arterial disease treatment portfolio.",
-      "result": "FDA 510(k) cleared for peripheral calcified lesion treatment",
-      "url": "https://vascularnews.com/stryker-receives-us-fda-510k-clearance-for-amplified-ivl-system/"
+      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage (LAA) Occluder in December 2026, backed by the 458-patient VERITAS pivotal trial published simultaneously in JACC: Cardiovascular Interventions. At 12 months, 96.3% of non-valvular AFib patients achieved complete LAA closure by transesophageal echocardiography, with a 1.8% rate of ischemic stroke or systemic embolism, 0.4% device-related thrombosis, and no device embolizations — positioning it as an alternative to chronic anticoagulation for high-risk AFib patients.",
+      "result": "96.3% complete LAA closure; 1.8% stroke/embolism rate at 12 months",
+      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
     },
     {
-      "title": "Riverain Technologies Receives FDA Clearance for ClearRead CT Aorta AI Imaging Software",
-      "source": "Cardiovascular Business / EIN Presswire",
-      "category": "AI & Machine Learning",
-      "snippet": "Riverain Technologies secured FDA 510(k) clearance for ClearRead CT Aorta on December 10, 2026—AI software that automatically measures aortic diameters on routine CT scans to flag incidental dilation that might otherwise go undetected. The tool integrates into existing radiologist workflows without a separate viewer, joining the ClearRead suite that already covers lung nodule detection and coronary artery calcification scoring.",
-      "result": "FDA-cleared AI automatically measures aortic diameters on routine chest CT",
-      "url": "https://cardiovascularbusiness.com/topics/cardiac-imaging/fda-clears-ai-software-flags-incidental-findings-chest-ct-imaging"
+      "title": "GE HealthCare's Sonic DL 2D Wins FDA Clearance: Up to 73–86% MRI Scan-Time Reduction Across 85% of Routine Exams",
+      "source": "24x7 Magazine / Axis Imaging News / GE HealthCare Investor Relations",
+      "category": "Diagnostics & Imaging",
+      "snippet": "GE HealthCare received FDA 510(k) clearance on December 1, 2026 for Sonic DL for 2D imaging, a deep-learning MRI reconstruction technology covering approximately 85% of routine MR exams including brain, spine, orthopedic, body, and cardiac applications. The technology delivers up to 73% scan-time reduction for 2D sequences (up to 86% for 3D/cardiac), enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds — completing GE's full Sonic DL portfolio.",
+      "result": "Up to 73% 2D MRI scan-time reduction; knee exam in 241 seconds",
+      "url": "https://24x7mag.com/standards/fda-updates/clearances/ge-healthcare-gains-fda-clearance-ai-technology-accelerate-2d-mri/"
     },
     {
-      "title": "Brainomix 360 Stroke AI Deployed Across All 100 NHS England Stroke Units; Lancet Digital Health Study Shows 100% EVT Rate Increase",
-      "source": "Brainomix / PMC (Lancet Digital Health)",
-      "category": "AI & Machine Learning",
-      "snippet": "A Lancet Digital Health study spanning 452,952 admissions across 107 NHS England hospitals over five years found that the 26 sites using Brainomix 360 Stroke saw endovascular thrombectomy rates double (from 2.3% to 4.6%), versus a smaller increase at non-AI sites. NHS England's National Chief Clinical Information Officer confirmed at a June 2026 parliamentary hearing that Brainomix is now deployed across all 100 English stroke units.",
-      "result": "100% increase in EVT rates at AI-enabled NHS stroke sites vs. 63% at controls",
-      "url": "https://www.prnewswire.com/news-releases/brainomix-announces-new-study-published-in-lancet-digital-health-demonstrating-impact-of-brainomix-360-stroke-to-increase-endovascular-thrombectomy-rates-302630492.html"
-    },
-    {
-      "title": "Hospital AI Clinical Pathway Deployment Shows 40% Efficiency Gain and Wait Time Drop from 18 to 13 Minutes",
-      "source": "Risk Management and Healthcare Policy (Taylor & Francis / Tandfonline)",
+      "title": "VA Ambient AI Scribe Surpasses 986,000 Appointments; Nationwide Rollout to 130+ Medical Centers Underway",
+      "source": "Nextgov/FCW / Knowtex White Paper",
       "category": "Digital Health",
-      "snippet": "A peer-reviewed 2026 real-world operational study published in Risk Management and Healthcare Policy followed 127 clinicians across 53 specialties over 18 months, covering more than 27,000 patient encounters with AI-assisted pathways including pre-consultation, tumor decision-support, and drug monitoring. Patient waiting time fell from 18 to 13 minutes, satisfaction rose from 95.4% to 98.92%, consultation efficiency improved ~40%, and documentation efficiency improved ~80%.",
-      "result": "Wait time −28%; consultation efficiency +40%; satisfaction 95.4% → 98.9%",
-      "url": "https://www.tandfonline.com/doi/pdf/10.2147/RMHP.S604289"
+      "snippet": "The U.S. Department of Veterans Affairs has expanded ambient AI scribe technology from a 10-site October 2025 pilot to over 130 VA medical centers nationwide in 2026, with Abridge and Knowtex as vendors. Over 986,000 VA primary care appointments have used the technology, with veterans declining use less than 1% of the time; clinicians reported lower cognitive load, reduced after-hours documentation burden, and roughly 30 minutes of documentation time saved per provider per day.",
+      "result": "986,000+ VA appointments covered; <1% patient opt-out rate",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/09/va-gradually-expand-medical-ai-scribe-following-successful-pilots/415971/"
     },
     {
-      "title": "J&J MedTech Monarch Robot Completes First Commercial Kidney Stone Cases at UCI Health",
-      "source": "Healthcare Brew",
+      "title": "Bayesian Health FDA-Cleared Sepsis AI Deployed System-Wide at Cleveland Clinic: 46% More Cases Identified, 10x Fewer False Alerts",
+      "source": "Healthcare Dive / Bayesian Health / Becker's Hospital Review",
+      "category": "AI & Machine Learning",
+      "snippet": "Bayesian Health received FDA 510(k) clearance in May 2026 for its continuous AI sepsis monitoring platform — the first of its kind — following enterprise-wide deployment at Cleveland Clinic, MemorialCare, and University of Rochester. Cleveland Clinic's own pilot data versus legacy tools showed a 46% increase in identified sepsis cases, a 10-fold decrease in false alerts, and a 7-fold increase in alerts issued before antibiotics were administered, alongside an 89% clinician adoption rate.",
+      "result": "46% more sepsis cases identified; 10x fewer false alerts vs. legacy tools",
+      "url": "https://www.healthcaredive.com/news/bayesian-health-gets-fda-nod-for-ai-sepsis-detection-tool/820107/"
+    },
+    {
+      "title": "RIDERS RCT: AI 3D Augmented-Reality Guidance Cuts Positive Surgical Margins 43% in Robot-Assisted Prostatectomy",
+      "source": "European Urology / Bioengineer.org / PMC Scoping Review",
       "category": "Robotics & Surgery",
-      "snippet": "On December 3, 2026, Johnson & Johnson MedTech announced that its Monarch robotic platform had completed its first commercial kidney stone removal cases at UCI Health in California. Separately, J&J's Ottava surgical robot—which received FDA De Novo authorization in July 2026 for ten upper abdominal general surgery procedures—is being installed at its first US commercial hospital site.",
-      "result": "First commercial Monarch kidney stone cases completed at UCI Health",
-      "url": "https://www.healthcare-brew.com/stories/health-tech-robotic-surgery-ai-2026"
+      "snippet": "The prospective multicenter RIDERS randomized controlled trial (NCT06318559), published in European Urology in 2026, enrolled 133 patients with extracapsular prostate cancer and compared 3D AI-augmented-reality guided robot-assisted radical prostatectomy (RARP) versus standard 2D MRI-guided RARP. The AR group achieved positive surgical margin rates of 22% versus 39% in controls (P=0.047), required less postoperative radiotherapy (18% vs. 35%, P=0.046), and demonstrated superior 12-month continence (91% vs. 71%, P=0.030).",
+      "result": "Positive surgical margins cut from 39% to 22%; continence 91% vs 71%",
+      "url": "https://bioengineer.org/surgical-ai-has-reached-patients-but-not-routine-practice"
     },
     {
-      "title": "Ochsner Health and Paradigm Report 41% Increase in Clinical Trial Screening Capacity Across 47 Hospitals",
-      "source": "HealthSeed VC / Vital Signs MedTech Report",
-      "category": "Digital Health",
-      "snippet": "Ochsner Health and Paradigm reported a 41% increase in trial screening capacity following deployment of AI-assisted screening tools across 47 hospitals, as highlighted in the August 2026 HealthSeed MedTech analysis. The result illustrates how AI-enabled workflow tools are translating into measurable operational gains at large health system scale.",
-      "result": "41% screening capacity increase across 47-hospital network",
-      "url": "https://www.healthseed.vc/insights/vital-signs-medtech-august-2026"
-    },
-    {
-      "title": "Only 3 of 1,357 FDA-Cleared AI Medical Devices Have Been Tested on Patient-Centered Outcomes, PLOS Digital Health Study Finds",
-      "source": "News-Medical.net / PLOS Digital Health",
+      "title": "Mass General Brigham Study: LLMs Flag 97% of Urgent Patient Portal Messages, Hospital-Run Models Match Cloud AI",
+      "source": "Modern Healthcare / Medical Xpress / npj Digital Medicine",
       "category": "AI & Machine Learning",
-      "snippet": "A University of Toronto analysis published August 19, 2026 in PLOS Digital Health examined all 1,357 AI-based medical devices authorized by the FDA for patient care and found that only three had been evaluated on whether they improve patient health outcomes such as mortality, hospitalizations, or quality of life. The finding underscores a critical gap between regulatory clearance—which requires only 'substantial equivalence'—and real-world clinical benefit.",
-      "result": "Only 3/1,357 FDA-cleared AI devices tested on patient health outcomes",
-      "url": "https://www.news-medical.net/news/20260820/FDA-cleared-medical-AI-rarely-tested-for-real-world-benefits.aspx"
+      "snippet": "A Mass General Brigham study published in npj Digital Medicine tested six large language models on 1,303 patient portal messages from Brigham and Women's Hospital primary care sites and an MGH epilepsy clinic. Four of the six models correctly flagged at least 97% of messages that physicians rated as urgent, with GPT-5 missing none of the 134 urgent messages in the primary care cohort; a locally hosted model matched top cloud-hosted models, suggesting hospitals can achieve high sensitivity without sending patient data to external servers.",
+      "result": "4 of 6 LLMs flagged ≥97% of urgent messages; GPT-5 missed zero",
+      "url": "https://www.modernhealthcare.com/health-tech/ai/mh-tracking-ai-healthcare-live-updates/"
     },
     {
-      "title": "Elixir Medical DynamX Bioadaptor Outperforms Drug-Eluting Stent at Four Years in Coronary Artery Disease Trial",
-      "source": "GS MedTech Weekly Update / GS Capital Connect",
-      "category": "Drug Delivery & Therapeutics",
-      "snippet": "Elixir Medical reported four-year trial data showing its DynamX bioadaptor achieved lower target lesion failure and cardiovascular death compared to a drug-eluting stent in coronary artery disease patients, as published in GS MedTech's Week 21 2026 industry update. The long-duration head-to-head result positions DynamX as a potentially superior coronary intervention for durable outcomes.",
-      "result": "DynamX shows lower target lesion failure vs. drug-eluting stent at 4 years",
-      "url": "https://gscapitalconnect.substack.com/p/weekly-medtech-update-week-21-2026"
+      "title": "Diligent Robotics' Moxi Hospital Robot Surpasses 1.2 Million Tasks, Reclaims 500,000 Clinical Hours Across Health Systems",
+      "source": "AWS Life Sciences Symposium / AWS Blog",
+      "category": "Robotics & Surgery",
+      "snippet": "Diligent Robotics reported real-world deployment results at the 2026 AWS Life Sciences Symposium showing its Moxi hospital delivery robot has completed 1.2 million tasks — including medication, lab sample, and supply delivery — across deployed health systems, reclaiming over 500,000 clinician hours at 20–30 minutes saved per delivery per nurse per shift. At Children's Hospital Los Angeles alone, Moxi has completed 15,000 infusion center deliveries since 2022, with each deployment feeding a 400-terabyte multimodal dataset training a 3-billion-parameter Vision-Language-Action model.",
+      "result": "1.2M tasks completed; 500,000 clinical hours reclaimed system-wide",
+      "url": "https://aws.amazon.com/blogs/industries/highlights-from-the-2026-aws-life-sciences-symposium-medtech-track/"
+    },
+    {
+      "title": "FDA's Q3 2026 AI Device Update: 1,709 AI-Enabled Medical Devices Authorized, 95 Cleared in One Quarter",
+      "source": "The Imaging Wire / Wissen Research / PR Newswire",
+      "category": "Diagnostics & Imaging",
+      "snippet": "The FDA's Q3 2026 AI device authorization update, published December 9, 2026, confirmed the agency has now authorized 1,709 AI-enabled medical devices since tracking began — a 5.6% increase from Q2 2026 — with 95 devices authorized in Q3 alone. Radiology continues to dominate at 68% of Q3 authorizations, while GE HealthCare leads all manufacturers with 140 total AI device authorizations; however, an August 2026 PLOS Digital Health study noted only 12 of 1,357 FDA-cleared AI devices (0.9%) have publicly reported patient-outcome trial results.",
+      "result": "1,709 AI devices authorized; only 0.9% linked to published outcome trials",
+      "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/"
+    },
+    {
+      "title": "Healthcare Robots: Structured Review Confirms Benefits in Surgery and Stroke Rehab, Finds Evidence Gaps Elsewhere",
+      "source": "Scienmag / Bioengineer.org (DOI: 10.1007/s44430-026-00057-x)",
+      "category": "Robotics & Surgery",
+      "snippet": "A structured narrative review published December 11, 2026 assessed healthcare robots across six application areas — surgical robotics, stroke rehabilitation, dementia care, hospital logistics, UV-C disinfection, and micro/nanorobotics — finding established clinical benefits for surgery and stroke rehabilitation but limited comparative evidence elsewhere. The review cautioned that heterogeneity exceeded 90% for most outcomes, most studies were non-randomized, and no robust evidence yet demonstrates that AI-enabled robot autonomy itself independently improves patient outcomes beyond surgeon skill and institutional volume.",
+      "result": "Established surgical and stroke rehab benefits; autonomy benefit unproven",
+      "url": "https://scienmag.com/healthcare-robots-show-uneven-evidence-across-six-application-areas/"
+    },
+    {
+      "title": "Akido Labs ScopeAI Deployed Across 6,000 Unhoused Patients: 92% Diagnostic Accuracy, 40% ED Visit Reduction",
+      "source": "FQHC AI Implementation Tracker / Medi-Cal CalAIM ECM Deployment Data",
+      "category": "Digital Health",
+      "snippet": "Akido Labs' ScopeAI, deployed for community health worker-led street medicine under California's Medi-Cal CalAIM Enhanced Care Management program, published real-world outcomes showing 92% diagnostic accuracy (top-3 diagnosis), a 40% reduction in emergency department visits, and medication-assisted treatment initiated within 4 hours across a population of 6,000 unhoused patients. The AI is integrated directly into CHW workflows and operates without requiring a physician to be physically present at point of care.",
+      "result": "92% diagnostic accuracy; 40% ED reduction across 6,000 unhoused patients",
+      "url": "https://www.fqhctalent.com/ai-tracker"
     }
   ],
-  "generated_at": "2026-12-11T22:57:55.323120+00:00"
+  "generated_at": "2026-12-13T21:00:09.272778+00:00"
 }
