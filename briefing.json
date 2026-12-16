@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "feature": {
-    "title": "MedTech's Results Revolution: FDA Crosses 1,709 AI Devices as Hospital Deployments Deliver Hard Numbers",
-    "summary": "December 2026 marks a defining moment for evidence-based medtech: the FDA has now authorized 1,709 AI-enabled medical devices, while real-world hospital deployments are finally producing measurable clinical and operational outcomes rather than just pilot promises. From Bayesian Health's FDA-cleared sepsis AI delivering a 46% increase in detected cases at Cleveland Clinic, to J&J's Monarch robot completing its first commercial kidney stone cases at UCI Health, implementation stories now dominate the headlines. The cardiac device space is surging simultaneously, with Abbott's Amulet 360 posting 96.3% LAA closure rates at one year and J&J's VARIPULSE Pro demonstrating 100% procedural success across 225 patients. Underpinning it all, the NHS England AI triage rollout — backed by a £10 billion tech investment — is scaling nationally after a Sussex trial cut phone queues by 29%.",
+    "title": "GRAIL's Galleri Becomes First FDA-Approved Multi-Cancer Blood Test as Medtech's AI Era Moves From Pilots to Proof",
+    "summary": "December 2026 marks a watershed moment for medical technology: the FDA's approval of GRAIL's Galleri blood test—capable of screening for ~100 cancer types from a single draw—stands as the most consequential regulatory milestone of the year. Simultaneously, the FDA's Q3 AI device tally hit 1,709 authorizations, hospital AI deployments are producing measurable outcomes across robotics and imaging, and the NHS greenlit an Oxford-developed AI cardiac risk tool backed by real-world pilot data from over 2,000 patients. The common thread across today's landscape is implementation evidence: 2026 is the year where medtech moved from pilots to production, with numbers to show for it.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "J&J's Monarch urology robot completed its first commercial kidney stone removal cases at UCI Health on December 3, marking the first FDA-cleared flexible robotic platform for endourological procedures to enter routine US clinical use."
+        "text": "FDA approved GRAIL's Galleri on December 15 as the first-ever multi-cancer detection blood test, screening for ~100 cancer types in adults 50+ with a 77% positive predictive value and 94.3% cancer signal origin accuracy."
       },
       {
         "label": "Key trend",
-        "text": "AI deployments are moving decisively from pilot to enterprise scale, with Cleveland Clinic's Bayesian Health sepsis tool now live across its entire hospital network and NHS England accelerating AI triage to 200,000+ patients."
+        "text": "Hospital AI deployments now carry hard outcome data—from Diligent Robotics' 1.25M hospital deliveries saving 500K clinician hours, to UpDoc's 3.2x glycemic control improvement over standard care at Cleveland Clinic and UCSF."
       },
       {
         "label": "To watch",
-        "text": "The FDA's Q3 2026 AI device update — rebranded as 'super intelligence' devices per executive order — authorized 95 new AI-enabled devices in the quarter alone, with GE HealthCare holding the top position at 140 total authorizations."
+        "text": "J&J's MONARCH urology robot just completed its first commercial kidney stone cases at UCI Health, opening a new front in endourology robotics whose outcomes data will shape the category."
       }
     ]
   },
   "articles": [
     {
-      "title": "J&J Launches MONARCH Platform for Urology in the U.S.; First Commercial Cases Completed at UCI Health",
-      "source": "Johnson & Johnson / MedTech Dive",
-      "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson MedTech announced on December 3, 2026 the U.S. commercial launch of its MONARCH Platform for Urology, completing the first commercial kidney stone removal cases at UCI Health in California. The FDA-cleared flexible robotic system provides both endoscopic and percutaneous access to the urinary tract, with the initial patient reported as stone-free following a rapid recovery.",
-      "result": "First commercial robotic kidney stone cases completed; patient stone-free",
-      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-monarch-platform-for-urology-in-the-u-s-first-commercial-cases-completed"
-    },
-    {
-      "title": "Abbott's Amulet 360 Achieves 96.3% LAA Closure and 98%+ Stroke-Free Rate at One Year in VERITAS Trial",
-      "source": "Clinical Trials Arena / JACC: Cardiovascular Interventions",
+      "title": "FDA Approves GRAIL's Galleri: First Multi-Cancer Detection Blood Test for Adults 50+",
+      "source": "GRAIL / FDA Press Release via CancerNetwork",
       "category": "Diagnostics & Imaging",
-      "snippet": "One-year results from Abbott's pivotal VERITAS study showed the investigational Amulet 360 Left Atrial Appendage Occluder achieved complete LAA closure in 96.3% of AFib patients, with over 98% remaining free from ischemic stroke or blood-clot complications through 12 months. The device received CE Mark in August 2026 and subsequently gained FDA approval for US marketing in December 2026, with an implant success rate of 99.8% across 400 patients at 34 sites.",
-      "result": "96.3% LAA closure; 98%+ stroke-free at 1 year across 400 patients",
-      "url": "https://www.clinicaltrialsarena.com/news/abbott-amulet-360-demonstrates-strong-one-year-outcomes-in-afib-patients/"
+      "snippet": "On December 15, 2026, the FDA approved Galleri as the first-ever test designed to screen for multiple cancer types—approximately 100 distinct types and subtypes—from a single blood draw in adults aged 50 and older. Clinical evidence from the PATHFINDER 2 trial showed a 0.15% false-positive rate, 77% positive predictive value, and 94.3% accuracy in predicting the cancer signal origin, with the NHS-Galleri randomized controlled trial serving as a key pillar of the submission.",
+      "result": "77% PPV; 94.3% signal origin accuracy; ~100 cancer types screened",
+      "url": "https://www.cancernetwork.com/view/fda-approves-multi-cancer-detection-test-for-adults-50-years-and-older"
     },
     {
-      "title": "Bayesian Health FDA-Cleared Sepsis AI Goes Enterprise-Wide at Cleveland Clinic: 46% More Cases Detected, 10x Fewer False Alerts",
-      "source": "Bayesian Health / Becker's Hospital Review",
+      "title": "CaRi-Heart AI Wins NICE Approval for Routine NHS Use After Pilot Changes Treatment for Half of Patients",
+      "source": "University of Oxford / Caristo Diagnostics via CASRAI",
       "category": "AI & Machine Learning",
-      "snippet": "Bayesian Health's TREWS sepsis flagging device, which received FDA 510(k) clearance in April/May 2026 as the first continuous AI sepsis monitor to gain regulatory approval, is now deployed enterprise-wide across Cleveland Clinic's U.S. hospital network. Real-world pilot data from Cleveland Clinic showed a 46% increase in identified sepsis cases, a 10-fold decrease in false alerts, and a 7-fold increase in cases flagged before antibiotics were administered compared to legacy tools.",
-      "result": "46% more sepsis cases detected; 10x fewer false alerts at Cleveland Clinic",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/10-ai-vendors-gaining-traction-with-health-systems/"
+      "snippet": "NICE published guidance HTG788 on December 2, 2026, authorizing routine NHS-funded use of the Oxford-developed CaRi-Heart AI tool, which detects hidden coronary inflammation in routine cardiac CT scans to generate 10-year cardiovascular risk scores. An NHS England pilot study of over 1,600 patients found roughly half were prescribed a statin for the first time or had their dose increased after CaRi-Heart reclassified their risk, while Oxford modeling projects 129 fewer cardiac deaths and 96 fewer heart attacks per every 5,000 scans analyzed.",
+      "result": "50% of 1,600+ patients received new/increased statin prescriptions post-analysis",
+      "url": "https://casrai.org/news/nice-recommends-cari-heart-ai-nhs-coronary-inflammation-2026"
     },
     {
-      "title": "NHS England Accelerates Nationwide AI Triage Rollout After Sussex Trial Cuts Phone Queues 29%",
-      "source": "The Intelligent (UK)",
-      "category": "Digital Health",
-      "snippet": "NHS England announced on December 14, 2026 that it is accelerating national deployment of an AI-powered triage tool embedded in the NHS App following a successful trial at Wealden Ridge Medical Partnership in Sussex, which delivered a 29% reduction in patients queuing on the phone with no drop in satisfaction scores. The rollout — part of a £10 billion three-year NHS technology investment — targets more than 200,000 patients within 12 months and all NHS App users by April 2028, with AI notetaking tools also scaling nationally to give clinicians up to a quarter more time with patients.",
-      "result": "29% phone queue reduction; scaling to 200,000+ patients within 12 months",
-      "url": "https://theintelligent.co.uk/health/2026/nhs-accelerates-rollout-ai-triage-tool-after-successful-sussex-trial"
-    },
-    {
-      "title": "J&J VARIPULSE Pro PFA Platform Posts 100% Procedural Success Across 225 Patients in VARIPURE Real-World Study",
-      "source": "Cardiac Rhythm News / J&J Investor Relations",
+      "title": "J&J Launches MONARCH Urology Robot in U.S.; First Commercial Kidney Stone Cases Completed at UCI Health",
+      "source": "Johnson & Johnson MedTech / MedTech Dive",
       "category": "Robotics & Surgery",
-      "snippet": "Real-world data from the VARIPURE study, presented at APHRS 2026, confirmed 100% acute procedural success for J&J's VARIPULSE Pro pulsed field ablation platform across 225 AFib patients at 19 European centers, with a 0.4% primary adverse event rate and zero strokes, coronary spasms, or deaths. Meanwhile, 12-month OMNYPULSE Platform data showed 82.5% freedom from atrial arrhythmia recurrence and a 25.5-point improvement in quality-of-life scores, with the VARIPULSE Pro receiving FDA approval for US use in 2026.",
-      "result": "100% procedural success; 0.4% adverse events across 225 real-world patients",
-      "url": "https://cardiacrhythmnews.com/jj-reports-real-world-varipulse-pro-data-and-12-month-omnypulse-outcomes-at-aphrs-2026/"
+      "snippet": "Johnson & Johnson announced the U.S. commercial launch of its MONARCH Platform for Urology on December 3, 2026, with the first commercial kidney stone removal cases performed at UCI Health by Drs. Jaime Landman and Roshan Patel. The system is the first FDA-cleared flexible robot providing both endoscopic and percutaneous access to the urinary tract, integrating ureteroscopy, percutaneous access, and fluid management into a single robotic platform targeting a condition affecting 1 in 9 Americans.",
+      "result": "First commercial endourology robot cases completed; dual-access kidney stone platform cleared",
+      "url": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/"
     },
     {
-      "title": "MASAI Mammography AI Trial (Lancet 2026): 29% More Cancers Detected, 44% Radiologist Workload Reduction Across 105,934 Women",
-      "source": "ASCO Post / The Lancet",
-      "category": "Diagnostics & Imaging",
-      "snippet": "Final results from Sweden's landmark MASAI randomized controlled trial, published in The Lancet in January 2026, confirmed that AI-supported mammography screening detected 29% more breast cancers without increasing false positives and produced a non-inferior 12% reduction in interval cancer rates versus standard double-reading. Across 105,934 women, the trial also demonstrated a 44% reduction in radiologist screen-reading workload, with interval cancers in the AI group less likely to be invasive or biologically aggressive — the strongest clinical evidence yet for routine AI mammography deployment.",
-      "result": "29% more cancers detected; 44% workload cut in 105,934-woman RCT",
-      "url": "https://ascopost.com/news/february-2026/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/"
-    },
-    {
-      "title": "Stryker Wins FDA Clearance for Amplified IVL Peripheral Lithotripsy System, Enters Competitive Vascular Market",
-      "source": "Cardiovascular Business / MedTech Dive",
-      "category": "Drug Delivery & Therapeutics",
-      "snippet": "Stryker received FDA 510(k) clearance on December 10, 2026 for its Amplified IVL (Pulse Peripheral Intravascular Lithotripsy) system, designed to treat calcified lesions in patients with peripheral artery disease using hydraulic pulsatile technology. The clearance — based on the previously-running POWER trial in patients with superficial femoral and popliteal artery lesions — gives Stryker an entry into the growing IVL market alongside Boston Scientific, J&J, and Elixir Medical.",
-      "result": "FDA 510(k) cleared December 10, 2026 for peripheral calcified lesion treatment",
-      "url": "https://cardiovascularbusiness.com/topics/clinical/vascular-endovascular/fda-clears-strykers-peripheral-ivl-system"
-    },
-    {
-      "title": "UpDoc AI Insulin Titration Platform Deploys at Cleveland Clinic, UCSF, Allegheny After 81% Glycemic Control Result",
-      "source": "Digital Health Wire / Healthcare IT News",
-      "category": "Digital Health",
-      "snippet": "UpDoc, holder of the first FDA clearance for a patient-facing clinical AI platform (K253281, June 2026), is now live at Cleveland Clinic, Allegheny Health Network, and UCSF Health following a Stanford-published JAMA Network Open trial in which 81% of Type 2 diabetes patients achieved glycemic control within 8 weeks via AI-managed insulin titration, versus 25% under standard care. The system autonomously calls or messages patients between visits and adjusts insulin doses within physician-set parameters, with AI-managed patients reaching glycemic targets in 15 days on average.",
-      "result": "81% glycemic control vs. 25% standard care; now live at 3 major health systems",
-      "url": "https://digitalhealthwire.com/updoc-lands-first-fda-clearance-for-patient-facing-ai/"
-    },
-    {
-      "title": "Diligent Robotics Moxi 2.0 Rolls Out Nationwide: 1.3 Million Deliveries, 600,000 Clinician Hours Returned to Patient Care",
-      "source": "AWS Case Studies / Diligent Robotics",
-      "category": "Robotics & Surgery",
-      "snippet": "Diligent Robotics, now a Serve Robotics company, began rolling out Moxi 2.0 to U.S. health systems in August 2026 — including Children's Hospital Los Angeles, Endeavor Health, and Providence Saint John's — following cumulative deployment data showing 1.3 million autonomous hospital deliveries and over 600,000 clinical staff hours returned to patient care across 25+ hospitals. At Children's Hospital Los Angeles alone, Moxi has completed over 40,000 deliveries representing 16,000+ hours of saved staff time since deployment.",
-      "result": "1.3M deliveries; 600,000 clinician hours saved across 25+ hospitals",
-      "url": "https://aws.amazon.com/solutions/case-studies/diligent-robotics-case-study/"
-    },
-    {
-      "title": "FDA Q3 2026 AI Device Update: 1,709 Authorized Devices, 95 New in Quarter — GE HealthCare Leads with 140 Total",
-      "source": "The Imaging Wire",
+      "title": "FDA's Q3 2026 AI Device Update: 1,709 Total Authorizations, 95 New Devices in One Quarter",
+      "source": "The Imaging Wire / Citeline MedTech Insight",
       "category": "AI & Machine Learning",
-      "snippet": "The FDA's Q3 2026 update to its AI-enabled medical device list, published December 10 and now relabeled 'super intelligence' devices per executive order, reached 1,709 total authorizations — a 5.6% increase from Q2 — with 95 new devices cleared in the quarter alone. Radiology continues to dominate at 68% of Q3 authorizations, while GE HealthCare maintained its lead across all manufacturers with 140 cumulative AI device clearances.",
+      "snippet": "The FDA's Q3 2026 AI-enabled device authorization update confirmed 1,709 total authorizations—a 5.6% increase from Q2—with 95 devices cleared in the quarter alone, slightly above the 89 cleared in Q2. GE HealthCare leads all manufacturers with 140 AI device authorizations, while radiology's share of new approvals dipped slightly to 68% as cardiovascular AI devices gained ground.",
       "result": "1,709 total AI devices authorized; 95 cleared in Q3 2026 alone",
       "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/"
     },
     {
-      "title": "GE HealthCare–DeepHealth Thyroid Suite: 30% Exam Slot Time Reduction, 90%+ Radiologist Acceptance Across 22,000 Studies",
-      "source": "Stock Titan / RSNA 2026",
+      "title": "MASAI RCT Final Results: AI Mammography Cuts Reading Workload 44%, Boosts Cancer Detection 29%",
+      "source": "The Lancet / ASCO Post",
       "category": "Diagnostics & Imaging",
-      "snippet": "Data presented at RSNA 2026 showed that DeepHealth's AI-powered Thyroid Suite, now distributed by GE HealthCare for LOGIQ ultrasound systems, reduced examination slot times by up to 30% at RadNet sites, with radiologists accepting more than 90% of AI nodule characterizations without modification across 22,000 thyroid studies at 240+ RadNet sites. GE HealthCare simultaneously announced expansion of the AI collaboration to X-ray modalities and its recently FDA-cleared Critical Care Suite 3.0.",
-      "result": "30% exam time reduction; >90% AI acceptance rate across 22,000 studies",
-      "url": "https://www.stocktitan.net/news/GEHC/ge-health-care-and-deep-health-broaden-relationship-with-expansion-ddwg2pt8yg8n.html"
+      "snippet": "The MASAI trial—the first and largest randomized controlled trial of AI in a live breast screening program, enrolling 105,934 Swedish women—published its final results in The Lancet in early 2026, confirming a 44% reduction in radiologist screen-reading workload and a 29% increase in cancer detection without any increase in false positives. The final primary endpoint analysis showed AI-supported screening was non-inferior to standard double reading on interval cancer rates, while detected interval cancers in the AI arm were significantly less likely to be invasive or biologically aggressive.",
+      "result": "29% more cancers detected; 44% less reading workload; non-inferior interval cancer rate",
+      "url": "https://ascopost.com/news/february-2026/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/"
     },
     {
-      "title": "GE HealthCare iRT AI Radiation Therapy Planning Cuts Simulation-to-Treatment Time from 7 Days to 7 Minutes at Early Adopter Sites",
-      "source": "GE HealthCare / ESTRO 2026 Congress",
+      "title": "UpDoc AI Platform Achieves 81% Glycemic Control in Type 2 Diabetes at Cleveland Clinic and UCSF",
+      "source": "Medical AI Pipeline / Innolitics",
+      "category": "Digital Health",
+      "snippet": "UpDoc's FDA-cleared agentic clinical AI platform—deployed at Cleveland Clinic, Allegheny Health Network, and UCSF Health following its June 2026 commercial launch—showed 81% of Type 2 diabetes patients achieved HbA1c glycemic control targets within 8 weeks via autonomous AI insulin titration, compared to 25% in traditional care. The platform holds the first-ever FDA 510(k) clearance for a patient-facing large language model-based Software as a Medical Device, and operates by adjusting insulin dosing through voice and text interactions within physician-defined parameters.",
+      "result": "81% glycemic control vs. 25% standard care; 3.2x improvement at real-world sites",
+      "url": "https://medicalaipipeline.substack.com/p/the-medical-ai-pipeline-july-2026"
+    },
+    {
+      "title": "OSF HealthCare Rolls Out RapidAI Stroke Platform Across All 18 Hospitals After Measurable Treatment Time Gains",
+      "source": "AIM Media House / ITN Online",
       "category": "AI & Machine Learning",
-      "snippet": "Early adopters of GE HealthCare's iRT AI-enabled radiation therapy planning solution reported a reduction in simulation-to-treatment planning time from seven days to seven minutes through integration with RayStation by RaySearch Laboratories, presented at the ESTRO 2026 Congress in Stockholm. The workflow connects CT imaging directly to treatment planning, with the company also deploying iRT MR Direct and an AI auto-contouring model for organs at risk in head, neck, and pelvic cancers.",
-      "result": "Simulation-to-treatment planning cut from 7 days to 7 minutes at early adopter sites",
-      "url": "https://investor.gehealthcare.com/news-releases/news-release-details/estro-2026-congress-ge-healthcare-spotlight-ai-enabled-solutions"
+      "snippet": "OSF HealthCare expanded RapidAI's Rapid Enterprise Platform to all 18 of its hospitals across Illinois and Michigan in August 2026, following a pilot deployment at select sites that produced measurable improvements in stroke treatment times and more consistent identification of patients needing intervention. The expansion extends AI-powered medical imaging analysis and care coordination to rural critical access hospitals, connecting them directly to comprehensive stroke centers in Peoria and Rockford.",
+      "result": "AI stroke platform deployed across all 18 hospitals after documented treatment-time improvements",
+      "url": "https://aimmediahouse.com/ai-lifesciences/osf-healthcare-expands-rapidai-across-18-hospitals-to-speed-stroke-care"
+    },
+    {
+      "title": "Diligent Robotics' Moxi Fleet Crosses 1.25 Million Hospital Deliveries, Saving 500,000 Clinician Hours",
+      "source": "AWS Life Sciences Symposium / Diligent Robotics",
+      "category": "Robotics & Surgery",
+      "snippet": "Diligent Robotics reported that its fleet of approximately 100 Moxi autonomous hospital delivery robots has completed more than 1.25 million tasks across 25+ U.S. hospital facilities, reclaiming over 500,000 clinician hours at a rate of 20–30 minutes per delivery per nurse per shift. At Children's Hospital Los Angeles alone, Moxi has completed over 15,000 infusion center deliveries, with the company launching Moxi 2.0 in late 2026 powered by a new AI foundation model trained on this real-world deployment dataset.",
+      "result": "1.25M+ deliveries completed; 500,000+ clinician hours reclaimed across 25 hospitals",
+      "url": "https://aws.amazon.com/blogs/industries/highlights-from-the-2026-aws-life-sciences-symposium-medtech-track/"
+    },
+    {
+      "title": "TriHealth's Deep Resolve AI Cuts Certain MRI Exam Times by Up to 70%",
+      "source": "AIM Media House / TriHealth",
+      "category": "Diagnostics & Imaging",
+      "snippet": "TriHealth deployed GE HealthCare's Deep Resolve AI imaging tool and reported reductions in certain MRI exam durations of up to 70%, while simultaneously improving image sharpness by intelligently reconstructing scan data without extending acquisition time. The deployment is part of a broader 2026 imaging upgrade that also includes advanced AI-enabled mammography systems, reflecting how health systems are using AI reconstruction to increase patient throughput and reduce motion artifacts.",
+      "result": "Up to 70% shorter MRI scan times reported in clinical deployment",
+      "url": "https://aimmediahouse.com/pharma/pharmas-ai-year-went-from-pilots-to-production"
+    },
+    {
+      "title": "Pharma AI Moves From Pilots to Production: Novartis Cuts Trial Recruitment 6 Months, Hims & Hers Reaches 70% of Weight-Loss Patients",
+      "source": "AIM Media House",
+      "category": "Digital Health",
+      "snippet": "A December 2026 industry analysis confirms that pharma and health AI crossed from announcement to measurable outcomes in 2026: Novartis reported AI-assisted trial site selection shortened patient recruitment by six months in one drug program, while Hims & Hers disclosed its AI care service had reached 70% of weight-loss subscribers by end of Q3 2026. Syneos Health deployed more than 280 AI agents in partnership with Microsoft to accelerate clinical operations.",
+      "result": "Novartis: 6-month faster trial recruitment; Hims & Hers: 70% of weight-loss patients reached by AI",
+      "url": "https://aimmediahouse.com/pharma/pharmas-ai-year-went-from-pilots-to-production"
+    },
+    {
+      "title": "Wearable Telemonitoring Enables Safe Early Discharge After Robotic Uro-Oncologic Surgery in Multicenter Prospective Study",
+      "source": "Springer / Annals of Surgical Oncology",
+      "category": "Wearables & Monitoring",
+      "snippet": "A multicenter prospective study published in 2026 enrolled 86 patients undergoing robot-assisted radical prostatectomy or nephrectomy, randomizing them to standard care or early discharge with wearable telemonitoring; the wearable group demonstrated early discharge was both feasible and safe, with wearable ECG additionally identifying asymptomatic arrhythmias enabling early intervention. The findings establish a clinical protocol for shrinking post-surgical hospital stays using continuous remote monitoring after major robotic urologic procedures.",
+      "result": "Early discharge with wearable monitoring proven safe; asymptomatic arrhythmias caught in real-time",
+      "url": "https://link.springer.com/article/10.1007/s11701-026-03696-9"
+    },
+    {
+      "title": "AI Prostate Cancer Pathology Model Achieves 95.3% Sensitivity vs. 89.7% for Pathologists Alone in FDA Pivotal Trial",
+      "source": "ClearAI News",
+      "category": "Diagnostics & Imaging",
+      "snippet": "An FDA-cleared AI digital pathology model for prostate cancer detection demonstrated 95.3% sensitivity for clinically significant prostate cancer (Gleason score ≥7) and 92.1% specificity in a pivotal trial of 1,200 slides, outperforming pathologists alone who achieved 89.7% sensitivity and 88.4% specificity. The model represents one of the most rigorously validated AI pathology tools to reach FDA clearance and is being tracked as a template for the broader digital pathology category.",
+      "result": "95.3% sensitivity vs. 89.7% for pathologists; 92.1% specificity on 1,200-slide pivotal trial",
+      "url": "https://clearainews.com/industry-analysis/ai-in-healthcare-2026-fda-approved-tools-and-clinical-trials/"
     }
   ],
-  "generated_at": "2026-12-15T00:44:53.606096+00:00"
+  "generated_at": "2026-12-16T01:59:11.664357+00:00"
 }
