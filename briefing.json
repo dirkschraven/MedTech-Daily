@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "feature": {
-    "title": "History Made: FDA Approves First Multi-Cancer Blood Test as AI Reshapes Every Corner of Medicine",
-    "summary": "December 2026 marks a defining inflection point in medical technology: the FDA's landmark approval of GRAIL's Galleri multi-cancer detection blood test — the first ever to screen for ~100 cancer types from a single draw — anchors a week of extraordinary implementation milestones. Simultaneously, AI clinical tools moved from pilot to proven, with real-world hospital deployments cutting nursing documentation time, South Korea wiring regional hospitals via a live AI highway, and the NHS formally adopting an Oxford AI platform for cardiac CT risk prediction. Surgical robotics reached new commercial footholds with J&J's OTTAVA and J&J Monarch both completing first US hospital cases, while published RCTs continued to demonstrate that AI-ECG alerts and AI-assisted mammography produce measurable, statistically significant improvements in patient outcomes. The convergence of regulatory approvals, clinical trial results, and system-wide rollouts in a single news cycle signals that medtech's AI era has decisively left the research lab.",
+    "title": "GRAIL's Galleri Becomes First FDA-Approved Multi-Cancer Blood Test as Medtech's Evidence Wave Accelerates",
+    "summary": "December 2026 marks one of the most consequential months in modern medtech history, anchored by the FDA's landmark approval of GRAIL's Galleri multi-cancer detection blood test on December 15 — the first of its kind, backed by data from over 175,000 patients across two massive clinical trials. Simultaneously, Abbott's Amulet 360 LAA occluder entered US commercial deployment following a 96.3% closure rate in the VERITAS trial, while J&J's Monarch urology robot completed its first commercial kidney stone cases at UCI Health. AI diagnostics are maturing from pilot to proof, with a 31,301-patient mammography trial demonstrating a 63.6% workload reduction and 15.2% detection improvement, and FDA's authorized AI device count now surpassing 1,700 entries. Across cardiology, oncology, diabetes care, and surgical robotics, the dominant story of this period is not the technology — it's the clinical and real-world evidence now substantiating it.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "FDA approved GRAIL's Galleri on Dec 15 as the first-ever multi-cancer detection blood test, backed by 175,000+ patients across two landmark clinical trials with a 0.15% false-positive rate."
+        "text": "FDA approved GRAIL's Galleri on December 15 as the first-ever multi-cancer detection blood test, backed by two trials enrolling over 175,000 patients and a 0.15% false-positive rate."
       },
       {
         "label": "Key trend",
-        "text": "AI is delivering measurable real-world outcomes across cardiology, oncology, and documentation — from a 17% reduction in 90-day hospital mortality via AI-ECG alerts to a 22% drop in nursing flowsheet documentation time per shift."
+        "text": "AI-assisted diagnostics are crossing the evidence threshold — from mammography trials showing 63.6% radiologist workload cuts to AI ECG systems reducing 90-day mortality in randomized trials."
       },
       {
         "label": "To watch",
-        "text": "Penn Medicine's privacy-preserving LATTE framework, published today in Lancet Digital Health, could transform drug repurposing by emulating 167 clinical trials across 124,000 patients without sharing a single patient record."
+        "text": "J&J's Monarch urology robot has just completed its first commercial kidney stone cases; real-world outcome and cost data from UCI Health will determine whether the platform achieves broad hospital adoption."
       }
     ]
   },
   "articles": [
     {
       "title": "FDA Approves GRAIL's Galleri as the First and Only Multi-Cancer Detection Blood Test",
-      "source": "AJMC / GRAIL Press Release",
+      "source": "FDA.gov / GRAIL Press Release",
       "category": "Diagnostics & Imaging",
-      "snippet": "On December 15, 2026, the FDA granted premarket approval to GRAIL's Galleri blood test for adults aged 50 and older, making it the first FDA-authorized test to screen for signals from approximately 100 cancer types with a single blood draw. The approval was supported by PATHFINDER 2 (n≈35,000, North America) and NHS-Galleri (n>140,000, UK); among detected cancers, 49% were Stage I–II and 82% of Stage I–III cases were treated with curative intent.",
-      "result": "35% cancer detection rate; 0.15% false-positive rate; 100 cancer types screened",
-      "url": "https://www.ajmc.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test"
+      "snippet": "On December 15, 2026, the FDA granted premarket approval to GRAIL's Galleri test — the first FDA-approved multi-cancer detection blood test — for adults aged 50 and older. Approval was based on the PATHFINDER 2 trial (~35,000 US/Canadian adults) and the NHS-Galleri trial (>140,000 UK adults), with a 0.15% false-positive rate and 94.3% accuracy in predicting cancer signal origin across both studies.",
+      "result": "0.15% false-positive rate; 94.3% cancer origin accuracy; 175,000+ patients",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
     },
     {
-      "title": "NICE Approves Oxford's CaRi-Heart AI for Routine NHS Cardiac CT Use, Projecting 7,740 Fewer Cardiac Deaths Per Year",
-      "source": "University of Oxford / British Heart Foundation",
-      "category": "AI & Machine Learning",
-      "snippet": "On December 2, 2026, NICE published guidance HTG788 recommending Caristo Diagnostics' CaRi-Heart AI platform for every patient in England undergoing a cardiac CT angiogram after chest pain, upgrading it from research-only to routine NHS-funded use. In an ongoing NHS England pilot of 1,600+ patients, approximately half were prescribed a statin for the first time or had their dosage increased after CaRi-Heart reclassified their cardiovascular risk.",
-      "result": "~50% of 1,600 pilot patients received new or increased statin prescriptions",
-      "url": "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+      "title": "Abbott's Amulet 360 Receives FDA Approval Backed by 96.3% Complete LAA Closure in VERITAS Pivotal Study",
+      "source": "Abbott Newsroom / JACC: Cardiovascular Interventions",
+      "category": "Diagnostics & Imaging",
+      "snippet": "Abbott received FDA approval on December 1, 2026 for its next-generation Amulet 360 Left Atrial Appendage Occluder to reduce stroke risk in atrial fibrillation patients, with initial US commercial procedures expected imminently. The approval was supported by the VERITAS pivotal study of 458 patients at over 30 hospitals, which showed 96.3% complete LAA closure at one year, a 1.8% ischemic stroke rate, and a 99.3% device implantation success rate.",
+      "result": "96.3% complete LAA closure at 1 year across 458 patients",
+      "url": "https://abbott.mediaroom.com/2026-12-01-Abbott-receives-FDA-approval-for-next-generation-Amulet-TM-360-device-to-treat-people-with-atrial-fibrillation-at-risk-of-stroke"
     },
     {
-      "title": "Penn Medicine's LATTE AI Framework Emulates 167 Clinical Trials Across 124,000 Patients, Links GLP-1 Drugs to 54% Lower Dementia Risk",
-      "source": "Penn Medicine / Lancet Digital Health",
-      "category": "AI & Machine Learning",
-      "snippet": "Penn Medicine researchers published LATTE (lossless algorithm for target trial emulation) in Lancet Digital Health on December 16–17, 2026 — an open-source AI system enabling health systems to jointly emulate clinical trials across institutions without sharing patient-level data. In its first large-scale test across nearly 124,000 patients with mild cognitive impairment at four health systems, LATTE emulated 167 trials and found GLP-1 medications associated with a 54% lower risk of progression to dementia, with several other already-approved drugs also showing protective associations.",
-      "result": "GLP-1s linked to 54% lower dementia-progression risk across 124,000 patients",
-      "url": "https://www.pennmedicine.org/news/ai-system-shares-data-on-drug-repurposing-studies"
-    },
-    {
-      "title": "J&J OTTAVA Robotic Surgical System Completes First US Commercial Hospital Installation at Memorial Hermann, Houston",
-      "source": "Johnson & Johnson MedTech / MassDevice",
+      "title": "J&J Launches Monarch Robotic Platform for Urology with First Commercial Kidney Stone Cases at UCI Health",
+      "source": "MedTech Dive / Johnson & Johnson",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson MedTech announced November 19, 2026 that Memorial Hermann-Texas Medical Center in Houston became the first hospital to install the OTTAVA Robotic Surgical System under J&J's early access commercial program. OTTAVA — the world's first FDA-authorized table-integrated soft-tissue robotic surgical system — received De Novo FDA authorization in July 2026 for ten upper-abdominal general surgery procedures, and its robot-in-table design is intended to reduce OR footprint while enabling procedures including gastric bypass, gastrectomy, and cholecystectomy.",
-      "result": "First US commercial installation; 10 FDA-cleared general surgery indications",
-      "url": "https://www.massdevice.com/johnson-and-johnson-install-first-ottava-robotic-surgical-system-in-texas/"
+      "snippet": "Johnson & Johnson MedTech announced the US commercial launch of its Monarch Platform for Urology on December 3, 2026, with first clinical cases performed at UCI Health in Irvine, California. The FDA-cleared platform integrates endoscopic and percutaneous access in a single robotic system for kidney stone removal, targeting a condition affecting approximately 1-in-9 Americans with a 50%+ recurrence risk within 10 years.",
+      "result": "First commercial robotic kidney stone cases completed at UCI Health",
+      "url": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/"
     },
     {
-      "title": "AI-ECG Alert System Cuts 90-Day Hospital Mortality from 4.3% to 3.6% in 15,965-Patient Randomized Trial",
-      "source": "HCPLive / Nature Medicine",
+      "title": "AITIC Trial (Nature Medicine): AI Mammography Triage Cuts Radiologist Workload 63.6%, Boosts Cancer Detection 15.2% in 31,301-Woman Study",
+      "source": "Nature Medicine / Aunt Minnie Europe",
+      "category": "AI & Machine Learning",
+      "snippet": "A large prospective paired noninferiority trial published in Nature Medicine evaluated a partially autonomous AI screening strategy across 31,301 women, finding that AI triage reduced the number of radiologist reads by 63.6% while simultaneously increasing the cancer detection rate from 6.3 to 7.3 per 1,000 examinations — a 15.2% improvement. The AI strategy was statistically superior to standard double reading for cancer detection, though recall rates were higher at 14.8% above standard.",
+      "result": "63.6% workload reduction; 15.2% cancer detection increase in 31,301 patients",
+      "url": "https://www.auntminnieeurope.com/clinical-news/womens-imaging/article/15820111/mammography-ai-approach-finds-more-breast-cancers-reduces-workload"
+    },
+    {
+      "title": "Dexcom CONNECT Trial Published in NEJM: CGM Cuts A1C by 1.6 Points in Type 2 Diabetes Patients Not on Insulin",
+      "source": "New England Journal of Medicine / Dexcom Investor Relations",
       "category": "Wearables & Monitoring",
-      "snippet": "A large pragmatic multi-site randomized controlled trial across 39 physicians and 15,965 hospitalized patients demonstrated that real-time AI-enabled ECG alerts delivered to treating physicians produced a statistically significant 17% reduction in 90-day all-cause mortality (HR 0.83; 95% CI 0.70–0.99). The mortality benefit was most pronounced in the high-risk ECG subgroup (HR 0.69), confirming that AI-guided early warning systems can directly improve survival outcomes in acute hospital settings.",
-      "result": "90-day mortality: 3.6% (AI alert) vs. 4.3% (control); 17% relative risk reduction",
-      "url": "https://www.hcplive.com/view/ai-electrocardiogram-alert-intervention-reduces-all-cause-mortality"
+      "snippet": "The landmark CONNECT randomized controlled trial, published in the New England Journal of Medicine in October 2026, demonstrated that Dexcom G7 continuous glucose monitoring in adults with Type 2 diabetes not using insulin produced a 1.6-percentage-point A1C reduction from a mean baseline of 8.8% over 26 weeks — versus routine care. Time in glucose target range doubled from 31% to 62% (approximately five additional hours per day), with 97% of participants still using CGM after 26 weeks.",
+      "result": "−1.6% A1C reduction; time-in-range doubled from 31% to 62%",
+      "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx"
     },
     {
-      "title": "GARY Score II: AI Mortality Predictor Validated on 20,683 TAVI Patients Across 88 German Centers, Deployed as Point-of-Care App",
-      "source": "npj Digital Medicine (Nature Portfolio)",
-      "category": "AI & Machine Learning",
-      "snippet": "Published December 6, 2026 in npj Digital Medicine, the GARY Score II was developed and validated using data from 20,683 patients across 88 centers in the German Aortic Valve Registry, outperforming established risk scores (France 2, Logistic EuroSCORE, STS) in discriminating in-hospital mortality after transcatheter aortic valve implantation. The model has been translated into a point-of-care digital decision-support app, demonstrating a stepwise increase in observed in-hospital mortality across four model-defined risk strata.",
-      "result": "Validated on 20,683 patients, 88 centers; outperformed all established TAVI risk scores",
-      "url": "https://www.nature.com/articles/s41746-026-03504-6"
-    },
-    {
-      "title": "Ambient AI Nursing Documentation Cuts Flowsheet Time by 22% Per Shift in Mercy Health System Deployment",
-      "source": "Becker's Hospital Review / Sourcingcares",
-      "category": "Digital Health",
-      "snippet": "Mercy Health System in Chesterfield, Missouri became the first hospital to deploy Microsoft's Dragon Copilot ambient AI documentation tool for nurses on Android, with a pilot across three inpatient units demonstrating a 22% reduction in flowsheet documentation time per shift. A published study in ScienceDirect analyzing 29,467 encounters across five units at four hospitals found that three of four high-frequency flowsheet templates showed significant documentation time reductions once 30% of rows were captured ambiently, projecting 13.8 minutes of recoverable time per 12-hour nursing shift.",
-      "result": "22% reduction in nursing flowsheet documentation time per shift",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ambient-ai-is-moving-beyond-physicians/"
-    },
-    {
-      "title": "South Korea's 'Public Medical AI Highway' Cuts Patient Transfer Referral Prep Time from 10 Minutes to Under 1 Minute in Live Hospital Pilot",
-      "source": "BigGo Finance / Yesil Science",
-      "category": "Digital Health",
-      "snippet": "South Korea's Ministry of Health and Welfare launched a live pilot of the Public Medical AI Highway on November 11, 2026, connecting Kangwon National University Hospital and Yeongwol Medical Center in real time — with an AI that analyzes test results and medication history to draft transfer referral letters cutting preparation time from 10 minutes to under one minute. The government aims to expand from 8 pilot sites to 35 by 2027 and all 72 public hospitals by 2029, with the AI embedded directly in the electronic medical record interface so physicians never leave their workflow.",
-      "result": "Transfer referral prep time reduced from 10 minutes to under 1 minute",
-      "url": "https://finance.biggo.com/news/69e94d47-ba82-48a8-96ca-f670dce79e94"
-    },
-    {
-      "title": "South Korea Releases Medical AI Results from 8 National Projects, Including DoctorAnswer 3.0 and AI-Specialized Hospital Pilot at 29 Institutions",
-      "source": "Digital Today (Korea)",
-      "category": "AI & Machine Learning",
-      "snippet": "South Korea's Ministry of Science and ICT held its 2026 Medical AI Innovation Performance Report in Seoul on December 16, releasing field-application results from eight major AI programs. DoctorAnswer 3.0 demonstrated 12 AI diagnostic support solutions — covering lung cancer, tuberculosis, and stroke — deployed at 29 regional and public medical institutions, while a separate AI-specialized hospital pilot launched in July 2026 is now operating across six hospitals pursuing integrated medical AI adoption and work efficiency improvements.",
-      "result": "12 AI diagnostic tools live at 29 institutions; 6 hospitals in AI-specialized pilot",
-      "url": "https://www.digitaltoday.co.kr/en/view/140098/medical-ai-eight-project-results-released-support-for-approvals-and-hospital-adoption-to-ramp-up-next-year"
-    },
-    {
-      "title": "MASAI Mammography RCT Confirms AI Detects 29% More Cancers While Cutting Radiologist Workload by 44%",
-      "source": "GeneOnline / The Lancet",
-      "category": "Diagnostics & Imaging",
-      "snippet": "Sweden's population-level MASAI (Mammography Screening with Artificial Intelligence) randomized controlled trial, published in The Lancet in 2026, reported a 29% increase in cancer detection rates combined with a 44.2% reduction in radiologist screen-reading workload when AI-supported breast cancer screening was used versus standard double reading. The trial is considered the most significant clinical imaging AI result to date, simultaneously demonstrating improved detection accuracy and reduced clinician burden at population scale.",
-      "result": "29% more cancers detected; 44% less radiologist workload in population-level RCT",
-      "url": "https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/"
-    },
-    {
-      "title": "RaDaR AI Improves Rare-Disease Diagnostic Accuracy by 21.4 Percentage Points in Randomized Physician Trial Published in Nature Medicine",
-      "source": "The CODEW / Nature Medicine",
-      "category": "AI & Machine Learning",
-      "snippet": "A randomized physician-assistance trial published in Nature Medicine evaluated RaDaR (Rare Disease Navigator), an open-source 32-billion-parameter reasoning model, enrolling 76 physicians across 28 hospitals who worked through five real rare-disease cases from Peking Union Medical College Hospital. RaDaR improved physicians' diagnostic accuracy by 21.4 percentage points compared with internet search, though the trial's most important caveat was an increase in overconfidence when physicians arrived at incorrect answers.",
-      "result": "+21.4 percentage-point diagnostic accuracy gain over internet search in 76-physician RCT",
-      "url": "https://www.thecodew.com/2026/12/healthcare-watch-december-11-2026.html"
-    },
-    {
-      "title": "J&J Monarch Robot Completes First Commercial Kidney Stone Cases at UCI Health; Robotic Surgery Market Surpasses $16B",
-      "source": "Healthcare Brew / GlobeNewswire",
+      "title": "Johns Hopkins TWIN-VT Trial: Digital Twin-Guided Cardiac Ablation Achieves 100% Arrhythmia-Free Rate vs. 60% for Standard Care",
+      "source": "New England Journal of Medicine / EurekAlert",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson MedTech announced December 3, 2026 that its Monarch robotic platform completed its first commercial kidney stone removal cases at UCI Health in California, adding a second concurrent J&J robotic surgery commercial milestone alongside the OTTAVA soft-tissue rollout. The global robotic surgery market reached $16.07 billion in 2026 as the sector formally exited its one-vendor era, with Medtronic's Hugo also receiving FDA general surgery clearance in November 2026.",
-      "result": "First Monarch commercial kidney cases completed; robotic surgery market hits $16.07B",
-      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415947/0/en/robotic-surgery-market-to-reach-usd-63-73-billion-by-2035-as-ottava-lands-its-first-u-s-hospital-and-hugo-wins-general-surgery-clearance.html"
+      "snippet": "Published in the New England Journal of Medicine in April 2026, the FDA-approved TWIN-VT clinical trial at Johns Hopkins used patient-specific digital twin models of the heart — derived from contrast-enhanced MRI — to guide ablation planning for ventricular tachycardia in 10 patients with prior heart attacks. At more than one year of follow-up, all 10 patients remained arrhythmia-free (100% success), compared with a typical long-term success rate of ~60% for conventional ablation; procedure time also dropped from ~3 hours to ~30 minutes.",
+      "result": "100% arrhythmia-free at 1 year vs. 60% with standard ablation",
+      "url": "https://medicalxpress.com/news/2026-03-digital-twin-hearts-success-arrhythmia.html"
+    },
+    {
+      "title": "Median Technologies eyonis LCS: First AI Device Combining Lung Cancer Detection and Diagnosis Clears FDA, Enters US Commercial Rollout",
+      "source": "Medscape / Median Technologies",
+      "category": "AI & Machine Learning",
+      "snippet": "Median Technologies received FDA 510(k) clearance in February 2026 for eyonis LCS — the first AI-powered end-to-end detection and diagnosis device specifically for lung cancer screening — and subsequently secured CE marking in Europe in July 2026, followed by a commercial deployment partnership with Canon Medical subsidiary Olea Medical. In manufacturer performance testing on a lung cancer screening reference population, eyonis LCS demonstrated 93.3% sensitivity, 92.4% specificity, and a 99.9% negative predictive value, with CMS reimbursement of approximately $650 per screen already established.",
+      "result": "93.3% sensitivity, 92.4% specificity, 99.9% NPV in reference population",
+      "url": "https://www.medscape.com/viewarticle/fda-clears-ai-program-lung-cancer-screening-2026a10004a6"
+    },
+    {
+      "title": "Viz.ai Stroke AI Platform Now Deployed in 2,000 US Hospitals; 2026 Study Shows 44% Reduction in Door-In-Door-Out Time for LVO Stroke",
+      "source": "Dialog Health / Healthcare Brew",
+      "category": "AI & Machine Learning",
+      "snippet": "A 2026 study confirmed that Viz.ai's AI platform for large vessel occlusion (LVO) stroke reduced door-in-door-out time by 44% in real-world hospital deployments, adding to prior multicenter data showing a 31-minute average treatment time reduction across 474 patients. The platform is now deployed across 2,000 hospitals throughout the United States, making it one of the most broadly adopted clinical AI systems in emergency care.",
+      "result": "44% reduction in door-in-door-out time; deployed in 2,000 US hospitals",
+      "url": "https://www.dialoghealth.com/post/ai-healthcare-statistics"
+    },
+    {
+      "title": "FDA Authorizes 1,709 AI-Enabled Medical Devices; Contracts ECRI for Real-World Performance Surveillance System",
+      "source": "BeevR Healthcare AI Regulation / ECRI",
+      "category": "AI & Machine Learning",
+      "snippet": "As of December 9, 2026, the FDA's AI-enabled device list reached 1,709 entries, with the agency authorizing 92 new AI devices in Q1 2026 alone — a 28% quarterly increase. On December 3, FDA's Center for Devices and Radiological Health awarded ECRI a contract to build a real-world performance surveillance system for AI-enabled devices and conduct independent evaluations, following growing concerns about performance drift after clinical deployment.",
+      "result": "1,709 FDA-authorized AI devices; 28% Q1 growth; ECRI surveillance contract awarded",
+      "url": "https://beevr.ai/blog/healthcare-ai-regulation-news-december-2026"
+    },
+    {
+      "title": "Precision Neuroscience Brain-Computer Interface Used in 100+ Patient Procedures Across 18 Institutions",
+      "source": "New Market Pitch / MedTech Dive",
+      "category": "Digital Health",
+      "snippet": "Precision Neuroscience reported in September 2026 that its cortical surface BCI platform had been used in more than 100 patient procedures across 18 medical institutions — marking a transition from showcase to repeated clinical use at scale. The milestone followed the company's $250 million Series D funding round and positions Precision Neuroscience as one of the most clinically active BCI platforms in deployment, alongside Science Corporation's PRIMA retinal system which received a European CE mark and began commercialization by November 2026.",
+      "result": "100+ patient procedures completed across 18 medical institutions",
+      "url": "https://newmarketpitch.com/blogs/news/medtech-funding-analysis"
+    },
+    {
+      "title": "Ochsner Health and Paradigm Report 41% Increase in Clinical Trial Screening Capacity Across 47 Hospitals with AI Deployment",
+      "source": "HealthSeed VC / MedTech August 2026 Report",
+      "category": "Digital Health",
+      "snippet": "Ochsner Health and Paradigm reported a 41% increase in clinical trial screening capacity following AI deployment across 47 hospitals, representing one of the most concrete real-world operational improvements published for a large health system in 2026. The result underscores a growing trend of AI being applied not just to diagnostics but to the operational layer of clinical research infrastructure.",
+      "result": "41% increase in trial screening capacity across 47 hospitals",
+      "url": "https://www.healthseed.vc/insights/vital-signs-medtech-august-2026"
+    },
+    {
+      "title": "Da Vinci Robot-Assisted Breast Reconstruction Meta-Analysis: Shorter Incisions and Fewer Complications Confirmed Across 8 Controlled Studies",
+      "source": "Frontiers in Surgery",
+      "category": "Robotics & Surgery",
+      "snippet": "A meta-analysis published in Frontiers in Surgery synthesized evidence from 8 controlled clinical studies on da Vinci robot-assisted breast surgery for reconstruction, confirming significantly shorter incisions (mean difference −4.28 cm) and lower rates of nipple necrosis, skin necrosis, and flap necrosis compared to conventional surgery. The analysis acknowledged longer operative times as a tradeoff and called for additional high-quality prospective studies to quantify long-term outcomes.",
+      "result": "Shorter incisions (−4.28 cm mean), fewer necrosis complications vs. conventional surgery",
+      "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.1955668/full"
     }
   ],
-  "generated_at": "2026-12-17T12:30:41.080759+00:00"
+  "generated_at": "2026-12-18T12:05:10.089894+00:00"
 }
