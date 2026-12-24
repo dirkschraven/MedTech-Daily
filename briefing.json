@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "feature": {
-    "title": "History Made in Cancer Screening, Cardiac AI, and Robotics: December 2026's Medtech Transformation",
-    "summary": "December 2026 marks a watershed month for medtech implementation: the FDA approved the first-ever multi-cancer blood test backed by 175,000-patient trial data, the NHS launched a nationwide AI cardiac CT rollout, and Johnson & Johnson completed the world's first commercial robotic kidney stone surgeries. Across cardiology, oncology, neurology, and surgery, validated AI and robotic platforms are moving from clinical trials to routine care at scale. The month also saw landmark peer-reviewed results — a Johns Hopkins cardiac digital twin trial achieving 100% arrhythmia-free outcomes versus 60% for conventional ablation, and a Penn Medicine federated AI system identifying GLP-1 drugs and omeprazole as dementia risk reducers across 124,000 real patients. Taken together, these stories signal a decisive shift from pilot to population-scale deployment.",
+    "title": "GRAIL's Galleri Becomes First FDA-Approved Multi-Cancer Blood Test as Medtech Hits Historic Deployment Milestones Across AI, Robotics, and Cardiology",
+    "summary": "December 2026 marks one of the densest months of medtech regulatory and clinical outcomes activity in recent memory. GRAIL's Galleri — the first FDA-approved blood test to screen for signals across approximately 100 cancer types — anchors a week of landmark approvals backed by data from more than 175,000 trial participants. Simultaneously, real-world deployments of AI tools at major health systems are delivering measurable results: sepsis detection improved 46% at Cleveland Clinic, ambient AI scribes saved 16 minutes per clinical encounter in a JAMA study, and the first FDA-cleared agentic clinical AI for diabetes is live at three premier institutions. Surgical robotics is also entering a new competitive era, with J&J's OTTAVA now commercially installed and first-in-human trial data for the system published in a peer-reviewed journal.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "FDA approved GRAIL's Galleri as the first multi-cancer blood test for adults 50+, backed by PATHFINDER 2 (35,000 patients) and NHS-Galleri (140,000 patients), detecting 35% of cancers with a 99.85% true-negative rate."
+        "text": "FDA approved GRAIL's Galleri on Dec 15 as the first-ever multi-cancer detection blood test, backed by 175,000+ participants across two landmark trials, detecting 35% of cancers with a 0.15% false-positive rate."
       },
       {
         "label": "Key trend",
-        "text": "AI clinical decision tools are graduating from research papers to funded national rollouts, exemplified by NICE's HTG788 guidance mandating NHS-wide deployment of CaRi-Heart cardiac CT AI across ~300,000 annual scans in England."
+        "text": "Real-world hospital AI deployments are now producing measurable, peer-reviewed outcomes — from a 46% jump in sepsis case identification at Cleveland Clinic to 16-minute documentation savings per encounter in a large JAMA ambient-AI study."
       },
       {
         "label": "To watch",
-        "text": "Johns Hopkins' TWIN-VT cardiac digital twin trial achieved 100% one-year arrhythmia-free outcomes vs. the standard 60%, and a larger confirmatory trial is now being planned."
+        "text": "J&J's OTTAVA surgical robot, now commercially installed in the U.S. as of November 2026, faces its true test as phased rollout begins against Intuitive Surgical's entrenched da Vinci installed base."
       }
     ]
   },
   "articles": [
     {
-      "title": "FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Blood Test",
-      "source": "AJMC / FDA",
+      "title": "FDA Approves GRAIL's Galleri as First-Ever Multi-Cancer Detection Blood Test",
+      "source": "GRAIL / Deseret News / AJMC",
       "category": "Diagnostics & Imaging",
-      "snippet": "The FDA approved GRAIL's Galleri on December 15, 2026 — the first blood test authorized to screen for signals from approximately 100 cancer types in adults aged 50 and older. In the PATHFINDER 2 registrational study of ~35,000 US participants, Galleri correctly identified 35% of cancers over 12 months with a 99.85% true-negative rate, while adding Galleri to standard screening produced a 6.5-fold increase in screen-detected cancers. The NHS-Galleri trial enrolled an additional 140,000 adults in the UK, with the FDA requiring a mandatory 3-year, 35,000-subject post-approval study.",
-      "result": "35% cancer sensitivity; 99.85% specificity; 6.5x more cancers detected",
-      "url": "https://www.ajmc.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test"
+      "snippet": "The FDA approved Galleri on December 15, 2026, making it the first authorized test to screen for signals from approximately 100 cancer types with a single blood draw in adults aged 50 and older. The approval rested on two large trials — PATHFINDER 2 (≈35,000 participants in North America) and NHS-Galleri (>140,000 in the UK) — which showed a 35% cancer detection sensitivity over 12 months, a 0.15% false-positive rate, 77% positive predictive value, and 94.3% accuracy in predicting Cancer Signal Origin.",
+      "result": "35% cancer detection rate; 0.15% false-positive rate across 175,000+ participants",
+      "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/"
     },
     {
-      "title": "NICE Backs CaRi-Heart AI for Routine NHS Cardiac CT Use — National Rollout Underway",
-      "source": "ByteWire News / CASRAI",
+      "title": "Bayesian Health TREWS AI Sepsis Monitor: Cleveland Clinic Reports 46% More Cases Found, 10x Fewer False Alerts",
+      "source": "WKYC / CityBiz / RECATOOLS",
       "category": "AI & Machine Learning",
-      "snippet": "On December 2, 2026, NICE published final guidance HTG788 recommending routine NHS-funded use of Caristo Diagnostics' CaRi-Heart AI software on cardiac CT scans for all chest-pain patients in England. The AI analyzes pericoronary fat to quantify coronary inflammation — a risk signal invisible to the human eye — and generates a personalized 10-year cardiovascular death risk score, covering approximately 300,000 annual CT scans. A pilot at five NHS trusts (Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton) preceded the national rollout, and the tool has also received FDA authorization for US deployment.",
-      "result": "NHS-mandated national rollout covering ~300,000 cardiac CT scans/year",
-      "url": "https://bytewire.news/nhs-england-approves-cari-heart-ai-tool-for-national-use-on-cardiac-ct-scans/"
+      "snippet": "Bayesian Health's TREWS system — the first AI device to receive FDA 510(k) clearance (May 2026) for continuous sepsis monitoring without prior clinical suspicion — was piloted across more than 3,330 patients at Cleveland Clinic Fairview Hospital. Deployment data showed a 46% increase in identified sepsis cases, a 10-fold decrease in false alerts, and a 7-fold increase in alerts issued before antibiotic administration versus legacy rule-based tools, prompting Cleveland Clinic to announce an enterprise-wide rollout.",
+      "result": "46% more sepsis cases found; 10x fewer false alerts in 3,330-patient pilot",
+      "url": "https://www.wkyc.com/article/news/health/cleveland-clinic-sepsis-artificial-intelligence-ohio-florida-bayesian-health-electronic-medical-records/95-00ffb824-501b-4f83-8a87-7d6af5e90d77"
     },
     {
-      "title": "J&J Monarch Robot Completes World's First Commercial Kidney Stone Surgeries at UCI Health",
-      "source": "MedTech Dive",
+      "title": "Abbott's Amulet 360 LAA Occluder Wins FDA Approval With 96.3% Complete Closure Rate in VERITAS Trial",
+      "source": "Cardiovascular Business / HCPLive / Abbott",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage Occluder on December 1, 2026, for stroke prevention in patients with non-valvular atrial fibrillation. The approval was supported by one-year data from the VERITAS pivotal study (450+ patients, 30+ hospitals across the US, Canada, and Europe), which found that 96.3% of patients achieved complete LAA closure with zero mm leak, and over 98% remained free from ischemic stroke and clot-related complications — in a population facing a 4–5% annual stroke risk without treatment.",
+      "result": "96.3% complete closure; 98%+ stroke-free at one year in 450-patient trial",
+      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/fda-approves-abbotts-next-generation-laa-occluder-reducing-stroke-risk-afib-patients"
+    },
+    {
+      "title": "J&J OTTAVA Surgical Robot Gets First Commercial U.S. Installation After FDA De Novo Authorization and Positive Gastric Bypass Trial",
+      "source": "MassDEVICE / MedTech Dive / PMC",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson MedTech launched its Monarch Platform for Urology on December 3, 2026, with the world's first commercial kidney stone removal cases performed at UCI Health in Irvine, California. The FDA-cleared flexible robotic system provides both endoscopic and percutaneous access to the urinary tract, integrating electromagnetic guidance and fluid management; lead surgeon Dr. Jaime Landman achieved single-puncture kidney access in all 16 of his prior clinical-study cases, and the commercial launch marks the first robotically-assisted endourology procedure to reach routine US clinical practice.",
-      "result": "World's first commercial robotic kidney stone surgeries completed; single-puncture access in 16/16 cases",
-      "url": "https://www.medtechdive.com/news/jj-launches-monarch-robotic-surgery-platform-for-urology-in-us/876523/"
+      "snippet": "J&J's OTTAVA — the world's first table-integrated soft-tissue robotic surgical system — received FDA De Novo authorization in July 2026 for 10 general surgery procedures and reached its first U.S. commercial installation in November 2026. First-in-human trial data published in the Journal of Robotic Surgery (December 1, 2026) across 30 gastric bypass patients showed zero conversions to open surgery, a 16.7% complication rate (well below the 27.8% performance goal), and no anastomotic leaks, strictures, or mortality.",
+      "result": "0% open conversion rate; complications at 16.7% vs. 27.8% goal in 30-patient trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820194"
     },
     {
-      "title": "Abbott's Amulet 360 LAA Occluder Earns FDA Approval With 96.3% Closure Rate in VERITAS Trial",
-      "source": "HCPLive / Cardiovascular Business",
+      "title": "Boston Scientific SEISMIQ 4CE Coronary IVL Catheter Wins FDA Approval After FRACTURE Trial Exceeds All Endpoints",
+      "source": "Boston Scientific / Mass Device / Cardiovascular News",
       "category": "Drug Delivery & Therapeutics",
-      "snippet": "The FDA approved Abbott's next-generation Amulet 360 Left Atrial Appendage Occluder on December 1, 2026, for stroke risk reduction in nonvalvular atrial fibrillation patients. VERITAS pivotal trial data from 450+ patients across 30+ hospitals showed complete LAA closure in 96.3% of patients at one year, with 98% of patients remaining free of ischemic stroke and other clot-related complications — in a population facing an estimated 4–5% annual stroke risk without treatment. Commercial US procedures began in December, following CE Mark approval in August 2026.",
-      "result": "96.3% complete closure; 98% stroke-free at 1 year vs. 4–5% untreated annual risk",
-      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
+      "snippet": "Boston Scientific received FDA approval for its SEISMIQ 4CE Coronary Intravascular Lithotripsy Catheter in December 2026, following the pivotal FRACTURE IDE trial of 420 severely calcified coronary artery disease patients across 46 US and European sites. The trial met all primary endpoints: a 93.3% freedom from major adverse cardiac events (MACE) at 30 days (exceeding the 86.2% goal) and a 93.7% procedural success rate (exceeding the 85.8% goal).",
+      "result": "93.3% MACE-free rate and 93.7% procedural success in 420-patient trial",
+      "url": "https://news.bostonscientific.com/2026-05-19-FRACTURE-IDE-trial-of-the-Boston-Scientific-SEISMIQ-TM-4CE-Coronary-Intravascular-Lithotripsy-Catheter-meets-primary-safety-and-effectiveness-endpoints"
     },
     {
-      "title": "Johns Hopkins TWIN-VT Trial: Cardiac Digital Twin Guidance Achieves 100% Arrhythmia-Free Outcomes vs. 60% Standard Rate",
-      "source": "EurekAlert / New England Journal of Medicine",
+      "title": "Ambient AI Scribes Cut Clinical Documentation Time by 16 Minutes Per Encounter in Large JAMA Study",
+      "source": "2 Minute Medicine / JAMA / Fierce Healthcare",
       "category": "AI & Machine Learning",
-      "snippet": "Published in the New England Journal of Medicine in April 2026 and cited as a landmark 2026 OR advancement, the FDA-approved TWIN-VT trial at Johns Hopkins enrolled 10 post-heart-attack patients with ventricular tachycardia, creating personalized 3D digital twins from contrast MRI to plan and guide cardiac ablation. At more than one year of follow-up, all 10 patients remained arrhythmia-free — a 100% success rate versus the conventional long-term success rate of approximately 60% — with 8 patients fully off antiarrhythmic medication and 2 on reduced doses, and procedure time cut from ~3 hours to ~30 minutes.",
-      "result": "100% arrhythmia-free at 1 year vs. 60% conventional; procedure time cut ~83%",
-      "url": "https://www.eurekalert.org/news-releases/1121691"
+      "snippet": "A large study published in JAMA in April 2026 found that ambient AI scribes reduced clinician documentation time by 16 minutes per encounter and total EHR time by 13.4 minutes, with clinicians seeing a modest gain of 0.49 additional patient visits per week. Health system-level data corroborated these findings: Sharp HealthCare reported a 3.5–6% increase in work relative value units (wRVUs) per encounter, MaineHealth reported a 23% reduction in note-writing time with use in 70.3% of encounters, and the AMA quantified roughly 15,000 clinician hours saved across participating systems.",
+      "result": "16-min documentation reduction per encounter; 15,000 clinician hours saved system-wide",
+      "url": "https://www.2minutemedicine.com/ambient-artificial-intelligence-scribes-reduce-clinician-documentation-time-by-16-minutes-per-encounter/"
     },
     {
-      "title": "Penn Medicine LATTE Framework Identifies Dementia Drug Candidates Across 124,000 Patients Without Sharing Records",
-      "source": "BigDATAwire / Lancet Digital Health",
-      "category": "AI & Machine Learning",
-      "snippet": "Penn Medicine researchers published in Lancet Digital Health on December 21, 2026 results from LATTE (lossless algorithm for target trial emulation), a federated AI system that emulated 167 clinical trials across four health systems analyzing 124,000 real patients — without pooling any patient-level data. The system identified five existing FDA-approved drugs associated with significantly lower risk of progression from mild cognitive impairment to dementia: GLP-1 medications (54% lower risk), omeprazole (37% lower risk), and amlodipine (15% lower risk), establishing a privacy-preserving template for multi-site observational drug repurposing.",
-      "result": "GLP-1s linked to 54% lower dementia-progression risk across 124,000 patients",
-      "url": "https://hpcwire.com/bigdatawire/this-just-in/penn-medicine-develops-ai-framework-for-privacy-preserving-clinical-trial-emulation"
-    },
-    {
-      "title": "GARY Score II: AI Mortality Predictor for TAVI Validated on 20,683 Patients Across 88 Centers",
-      "source": "npj Digital Medicine (Nature Portfolio)",
-      "category": "AI & Machine Learning",
-      "snippet": "Published December 6, 2026 in npj Digital Medicine, the GARY Score II is a bedside clinical decision-support model derived and validated on 20,683 TAVI patients across 88 German centers in a 1:1 split-cohort design, outperforming existing risk scores (France 2 AUC 0.649, STS AUC 0.673) for predicting in-hospital mortality after transcatheter aortic valve implantation. The model integrates routine clinical variables with the patient-reported EQ-5D quality-of-life index and has been translated into a digital point-of-care application for direct integration into the clinical TAVI workflow.",
-      "result": "Outperforms STS/France 2 scores; validated on 20,683 patients across 88 centers",
-      "url": "https://www.nature.com/articles/s41746-026-03504-6"
-    },
-    {
-      "title": "RaDaR AI Improves Rare-Disease Diagnosis Accuracy by 21.4 Percentage Points in Randomized Physician Trial",
-      "source": "The CODEW / Nature Medicine",
-      "category": "Diagnostics & Imaging",
-      "snippet": "A randomized controlled trial published in Nature Medicine evaluated RaDaR (Rare Disease Navigator), an open-source 32-billion-parameter LLM for rare disease diagnosis, enrolling 76 physicians across 28 hospitals working through five real-world cases from Peking Union Medical College Hospital. RaDaR improved physicians' diagnostic accuracy by 21.4 percentage points compared with internet search, though the trial's most important caveat was that the tool increased physician overconfidence in incorrect answers — highlighting the need for calibration safeguards in clinical AI deployment.",
-      "result": "+21.4 percentage-point diagnostic accuracy gain over internet search in 76-physician RCT",
-      "url": "https://www.thecodew.com/2026/12/healthcare-watch-december-11-2026.html"
-    },
-    {
-      "title": "AI Hybrid Model Achieves 93.1% Accuracy Diagnosing Acute Cholecystitis on Non-Contrast CT",
-      "source": "2 Minute Medicine",
-      "category": "Diagnostics & Imaging",
-      "snippet": "A large retrospective study published in December 2026 built three AI diagnostic models for acute cholecystitis using non-contrast CT imaging and laboratory data across 197 patients. The hybrid model — combining imaging-only and clinical/laboratory data streams — achieved 93.1% diagnostic accuracy, 100% sensitivity, and 85.7% specificity, significantly outperforming both imaging-only and lab-only models and demonstrating AI's potential to accelerate time-to-diagnosis for a common surgical emergency without requiring contrast administration.",
-      "result": "93.1% accuracy, 100% sensitivity, 85.7% specificity for cholecystitis diagnosis",
-      "url": "https://2minutemedicine.com/2-minute-medicine-rewind-december-21-2026"
-    },
-    {
-      "title": "Stryker Wins FDA 510(k) Clearance for Amplified IVL Peripheral Vascular Lithotripsy System",
-      "source": "Stryker / Vascular News",
-      "category": "Drug Delivery & Therapeutics",
-      "snippet": "Stryker announced on December 10, 2026 that its Amplified IVL (Pulse Peripheral Intravascular Lithotripsy System) received FDA 510(k) clearance for treating calcified lesions in the peripheral vasculature using hydraulic pulsatile energy. The technology, acquired through Stryker's purchase of Amplitude Vascular Systems, adds calcium modification capabilities to Stryker's Peripheral Vascular division alongside its existing Artix thrombectomy and LimFlow deep venous arterialization platforms, expanding treatment options for complex peripheral arterial disease.",
-      "result": "FDA-cleared for peripheral calcium modification; extends Stryker vascular portfolio to 3 modalities",
-      "url": "https://vascularnews.com/stryker-receives-us-fda-510k-clearance-for-amplified-ivl-system/"
-    },
-    {
-      "title": "South Korea Reports Results From 8 National Medical AI Projects; 6-Hospital AI-Specialist Pilot Advances",
-      "source": "Digital Today (Korea)",
+      "title": "UpDoc: First FDA-Cleared Agentic Clinical AI for Diabetes Deploys at Cleveland Clinic, UCSF, and Allegheny Health Network",
+      "source": "Cathay Innovation / Innolitics / MedPath Trial",
       "category": "Digital Health",
-      "snippet": "South Korea's Ministry of Science and ICT held its 2026 Medical AI Innovation Performance Report in December, presenting real-world results from eight national programs including AI-based healthcare services, AI psychological care, DoctorAnswer 3.0, and a six-hospital AI-specialist pilot launched in July 2026. The pilot focuses on integrated medical AI adoption, regional collaborative treatment networks, and workflow efficiency improvements, with the Ministry committing to extend policy support from demonstrations to formal regulatory approvals and national expansion in 2027.",
-      "result": "6-hospital AI pilot live; 8 national projects delivered field results in 2026",
-      "url": "https://www.digitaltoday.co.kr/en/view/140098/medical-ai-eight-project-results-released-support-for-approvals-and-hospital-adoption-to-ramp-up-next-year"
+      "snippet": "UpDoc V1.0 — the first FDA-cleared Software as a Medical Device built on a patient-facing large language model — launched commercially on June 25, 2026, with live deployments at Cleveland Clinic, UCSF Health, and Allegheny Health Network for autonomous insulin titration in Type 2 diabetes. Real-world deployment data from the pilot programs showed 81% of patients achieved HbA1c glycemic control targets within 8 weeks, compared with 25% under traditional care — a 3.2x improvement — with the platform fully integrated into EHRs and operating via voice or text between clinical visits.",
+      "result": "81% glycemic control in 8 weeks vs. 25% with standard care (3.2x improvement)",
+      "url": "https://cathayinnovation.com/updoc-the-future-of-autonomous-clinical-care/"
     },
     {
-      "title": "FDA Contracts ECRI to Build Real-World Performance Surveillance System for 1,709 AI Medical Devices",
-      "source": "BeevR / FDA",
+      "title": "MASAI Randomized Trial: AI-Supported Mammography Detects 29% More Cancers, Cuts Radiologist Workload 44%",
+      "source": "GeneOnline / AI Buzz Blog / The Lancet",
+      "category": "Diagnostics & Imaging",
+      "snippet": "Sweden's Mammography Screening with Artificial Intelligence (MASAI) randomized controlled trial — described by researchers as the most significant clinical imaging AI result to date — demonstrated that AI-supported breast cancer screening detected 29% more cancers while simultaneously reducing screen-reading workload for radiologists by 44.2%. The prospective RCT is cited in the 2026 Stanford AI Index as the landmark evidence driving hospital adoption of imaging AI, with the number of prospective imaging AI trials growing 28.5% year-over-year.",
+      "result": "29% more cancers detected; 44.2% radiologist workload reduction in RCT",
+      "url": "https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/"
+    },
+    {
+      "title": "Wearable Telemonitoring Enables 48-Hour Earlier Discharge After Robot-Assisted Urologic Cancer Surgery",
+      "source": "PubMed / Journal of Robotic Surgery",
+      "category": "Wearables & Monitoring",
+      "snippet": "A multicenter prospective study of 86 patients undergoing robot-assisted radical prostatectomy or nephrectomy found that a wearable telemonitoring protocol safely enabled patients to be discharged 48 hours earlier than standard care (2.8 vs. 4.7 days hospital stay, p<0.001) with no increase in complications or readmissions. The wearable group also showed significantly lower early unscheduled hospital access than the control group, and the platform received high usability scores on the Mobile Health App Usability Questionnaire.",
+      "result": "48-hour earlier safe discharge; comparable complication rates in 86-patient trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42671715/"
+    },
+    {
+      "title": "REQUEST Trial: Surgical Ward Wearable Monitoring Cuts Manual Nurse Spot-Checks by 62.7%, Saves 10 Minutes Per Patient Per Day",
+      "source": "World Journal of Surgery / Wiley Online Library",
+      "category": "Wearables & Monitoring",
+      "snippet": "The REQUEST trial, published in the World Journal of Surgery, evaluated the viQtor continuous wearable monitoring system on a surgical ward, finding a 62.7% reduction in manual spot checks (from 4,686 expected to 1,748 performed, p<0.001), corresponding to a time saving of 10.1 minutes per patient per day. System usability scores improved significantly from 74.2 to 86.0 (p=0.025), and the wearable system showed higher sensitivity for detecting clinical deterioration compared with the manual MEWS scoring approach.",
+      "result": "62.7% reduction in manual spot-checks; 10.1 min/patient/day nursing time saved",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/wjs.70261"
+    },
+    {
+      "title": "Autonomous Blood-Drawing Robot Aletta Achieves 94.5% First-Attempt Vein Access, Matching Experienced Phlebotomists",
+      "source": "ICT Health / 15 Healthcare Innovations of 2026",
+      "category": "Robotics & Surgery",
+      "snippet": "In a clinical study of Aletta — an autonomous robotic phlebotomy system — the device successfully located and entered a vein on the first attempt in 94.5% of cases, a result directly comparable to the performance of experienced human phlebotomists. The system also demonstrated promising performance in patients with difficult venous access, a subgroup that typically generates the highest failure rates in manual blood draws.",
+      "result": "94.5% first-attempt vein access, matching experienced phlebotomists",
+      "url": "https://icthealth.org/news/15-healthcare-innovations-we-found-promising-in-2026"
+    },
+    {
+      "title": "FDA Clears 276 AI-Enabled Medical Devices in First 9 Months of 2026 — Record Pace, With Non-Radiology Specialties Up 25%",
+      "source": "FourWeekMBA / BeevR / Citeline Medtech Insight",
       "category": "AI & Machine Learning",
-      "snippet": "On December 3, 2026, the FDA's Center for Devices and Radiological Health awarded ECRI a contract to build a real-world performance surveillance system for AI-enabled medical devices and conduct independent device evaluations — a direct response to evidence gaps in the now 1,709-entry FDA AI device list (276 authorized in the first 9 months of 2026 alone). The surveillance system is designed to track inputs, outputs, and clinician overrides across deployed AI tools in hospitals, establishing the infrastructure for post-market evidence generation that has been lacking since AI clearances accelerated.",
-      "result": "ECRI contracted to surveil 1,709 FDA-listed AI devices with 12 months of real hospital data",
-      "url": "https://beevr.ai/blog/healthcare-ai-regulation-news-december-2026"
+      "snippet": "The FDA authorized 276 AI-enabled medical devices from January through September 2026, the highest nine-month total ever recorded, though growth slowed to 7% from the prior year's 51% surge. Non-radiology specialties drove the acceleration, rising 25% year-over-year, while the FDA also awarded a new contract to ECRI in December 2026 to build a real-world performance surveillance system for AI-enabled devices — signaling a regulatory shift toward post-market outcome monitoring.",
+      "result": "276 AI devices cleared in 9 months — record high; non-radiology up 25% YoY",
+      "url": "https://fourweekmba.com/ai-fda-ai-device-clearances-grew-51-last-year-this-year-7/"
     }
   ],
-  "generated_at": "2026-12-23T13:13:19.602744+00:00"
+  "generated_at": "2026-12-24T13:21:52.705081+00:00"
 }
