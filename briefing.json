@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "feature": {
-    "title": "2026's Medtech Year in Review: FDA's Multi-Cancer Blood Test, Surgical Robots, and AI That Actually Saves Lives",
-    "summary": "December 2026 caps the most consequential year yet for real-world medical technology deployments, headlined by the FDA's landmark approval of GRAIL's Galleri — the first blood test to screen for ~100 cancer types — backed by trials enrolling over 175,000 patients. Across hospitals, ambient AI documentation has crossed from pilot to infrastructure, with health systems from Corewell to Kaiser Permanente reporting measurable cuts in nurse and physician charting burden. AI clinical decision tools have finally crossed the mortality-reduction threshold, with the Johns Hopkins TREWS sepsis system and an AI-ECG alert both proving mortality improvements in real-world deployments and randomized trials. Meanwhile, Johnson & Johnson's OTTAVA surgical robot earned FDA De Novo authorization following a pivotal multicenter trial, entering a market long dominated by Intuitive Surgical's da Vinci.",
+    "title": "GRAIL's Galleri Becomes First FDA-Approved Multi-Cancer Blood Test as Medtech's AI Deployment Wave Delivers Measurable Clinical Results",
+    "summary": "December 2026 marks a watershed moment for medtech implementation: GRAIL's Galleri blood test received FDA's most rigorous PMA approval on December 15, backed by 175,000+ patients across two landmark trials, becoming the first test to screen for ~100 cancer types from a single blood draw. Simultaneously, real-world deployments of hospital AI — from sepsis prediction to autonomous insulin titration to ambient documentation — are now producing measurable clinical outcomes rather than mere promises. The FDA authorized 352 AI-enabled devices in fiscal 2026, and Congress passed the RAPID coverage pathway legislation on December 24 to accelerate Medicare access for breakthrough devices. Across imaging, robotics, wearables, and digital health, the dominant 2026 story is the shift from proof-of-concept to proof-of-outcome.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "FDA approved GRAIL's Galleri on December 15 as the first multi-cancer detection blood test, detecting 35% of cancers across ~100 types with a 0.15% false-positive rate in the 35,000-patient PATHFINDER 2 trial."
+        "text": "GRAIL's Galleri becomes the first FDA-approved multi-cancer detection blood test, detecting 35% of cancers in a 35,000-patient PATHFINDER 2 trial with 99.85% specificity."
       },
       {
         "label": "Key trend",
-        "text": "Ambient AI documentation has become standard infrastructure across major U.S. health systems, with Corewell Health's 90-day nursing pilot eliminating 277,000 clicks and saving 28 minutes per shift for heavy users."
+        "text": "Hospital-deployed AI systems are now posting hard outcomes data — from 18.7% sepsis mortality reduction at Cleveland Clinic to 81% glycemic control rates with UpDoc's autonomous insulin titration."
       },
       {
         "label": "To watch",
-        "text": "UpDoc's first FDA-cleared agentic clinical AI — autonomously titrating insulin for Type 2 diabetes patients at Cleveland Clinic and UCSF — sets a regulatory precedent for AI that acts, not just advises."
+        "text": "Congress's newly passed RAPID coverage pathway legislation, awaiting presidential signature, could dramatically accelerate Medicare reimbursement for FDA Breakthrough Devices in 2027."
       }
     ]
   },
   "articles": [
     {
-      "title": "FDA Approves GRAIL's Galleri as the First and Only Approved Multi-Cancer Detection Test",
-      "source": "MedCity News / GRAIL Press Release",
+      "title": "FDA Approves GRAIL's Galleri as First-Ever Multi-Cancer Detection Blood Test",
+      "source": "BioSpace / FDA",
       "category": "Diagnostics & Imaging",
-      "snippet": "On December 15, 2026, the FDA granted premarket approval — its most rigorous review pathway — to GRAIL's Galleri blood test, making it the first FDA-approved test designed to detect signals from approximately 100 cancer types and subtypes with a single draw. The approval was supported by PATHFINDER 2 (n≈35,000, US/Canada) and NHS-Galleri (n>140,000, UK), with 49% of Galleri-detected cancers diagnosed at Stage I–II and a false-positive rate of just 0.15%.",
-      "result": "35% cancer detection rate; 0.15% false-positive rate; 77% PPV",
-      "url": "https://medcitynews.com/2026/12/grail-galleri-multi-cancer-detection-screening-fda-approval-liquid-biopsy-gral/"
+      "snippet": "On December 15, 2026, the FDA granted premarket approval — its most rigorous review pathway — to GRAIL's Galleri test, authorizing it to screen adults 50 and older for signals across approximately 100 cancer types with a single blood draw. The approval was supported by PATHFINDER 2 (≈35,000 participants in North America) and the NHS-Galleri trial (>140,000 adults in the UK); in PATHFINDER 2, 49% of Galleri-detected cancers were diagnosed at Stages I–II and 82% were treated with curative intent.",
+      "result": "35% cancer detection rate; 99.85% specificity in trial",
+      "url": "https://www.biospace.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test"
     },
     {
-      "title": "Johns Hopkins / Bayesian Health TREWS Sepsis AI Wins FDA Clearance With 18% Mortality Reduction Across Dozens of Hospitals",
-      "source": "Epocrates / 24x7 Magazine",
+      "title": "Bayesian Health Sepsis AI Deployed Across 13 Cleveland Clinic Hospitals Shows 18.7% Mortality Reduction",
+      "source": "Stanford HAI AI Index Report 2026",
       "category": "AI & Machine Learning",
-      "snippet": "The FDA cleared Bayesian Health's Targeted Real-Time Early Warning System (TREWS), developed at Johns Hopkins, for sepsis detection — one of the first AI-based tools cleared for this application. In real-world deployment across dozens of U.S. hospitals including Cleveland Clinic and MemorialCare, TREWS detected sepsis 2–48 hours earlier than traditional methods and was associated with an 18% reduction in sepsis mortality, reduced in-hospital morbidity, and shorter length of stay.",
-      "result": "18% sepsis mortality reduction; detection 2–48 hrs earlier",
-      "url": "https://www.epocrates.com/online/article/fda-clears-first-ai-tool-to-flag-sepsis-before-clinicians-can"
+      "snippet": "The Targeted Real-time Early Warning System (TREWS), developed at Johns Hopkins and commercialized by Bayesian Health, was deployed across 13 Cleveland Clinic hospitals with a 89% clinician adoption rate. Reported outcomes included an 18.7% relative reduction in sepsis mortality, a 1.85-hour reduction in median time to first antibiotic order, correct identification of 82% of sepsis cases, and a 10% reduction in ICU utilization.",
+      "result": "18.7% sepsis mortality reduction; 89% clinician adoption",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_6_medicine.pdf"
     },
     {
-      "title": "J&J's OTTAVA Robotic Surgical System Wins FDA De Novo Authorization After Meeting All Endpoints in Multicenter Gastric Bypass Trial",
+      "title": "UpDoc's FDA-Cleared Agentic AI Achieves 81% Glycemic Control Rate vs. 25% in Standard Care at Cleveland Clinic and UCSF",
+      "source": "Medical AI Pipeline / Cathay Innovation",
+      "category": "AI & Machine Learning",
+      "snippet": "UpDoc V1.0 — the first FDA-cleared patient-facing large-language-model SaMD — is live in deployments at Cleveland Clinic, Allegheny Health Network, and UCSF Health, autonomously titrating insulin for Type 2 diabetes patients via voice or text within physician-approved parameters. Post-clearance real-world data from a Stanford Medicine-led trial showed 81% of patients achieved HbA1c glycemic control targets within 8 weeks, compared to 25% under traditional care — a 3.2x improvement.",
+      "result": "81% glycemic control in 8 weeks vs. 25% standard care",
+      "url": "https://cathayinnovation.com/updoc-the-future-of-autonomous-clinical-care/"
+    },
+    {
+      "title": "J&J's OTTAVA Robotic Surgical System Wins FDA De Novo Authorization After FORTE Trial Meets All Endpoints",
       "source": "MedTech Dive / Mass Device",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson received FDA De Novo authorization for the OTTAVA Robotic Surgical System — the world's first table-integrated soft tissue robot — covering 10+ general surgery procedures. Authorization followed the FORTE pivotal study, a prospective multicenter trial across six U.S. hospitals in which all safety and efficacy endpoints were met through 30 days post-Roux-en-Y gastric bypass, with an average 30-lb weight loss; the system was successfully deployed even in ORs previously considered too small for robotics.",
-      "result": "All primary/secondary endpoints met; avg. 30 lb weight loss at 30 days",
+      "snippet": "Johnson & Johnson received FDA De Novo authorization for the OTTAVA Robotic Surgical System — the world's first table-integrated soft-tissue robot — covering 10 general surgery procedures including Roux-en-Y gastric bypass. The pivotal FORTE clinical study across six U.S. hospitals met all safety and efficacy endpoints at 30 days, with average patient weight loss of 30 pounds, and demonstrated the system could operate in ORs as small as 243 sq ft previously too small for robotic surgery.",
+      "result": "All safety/efficacy endpoints met; 30-lb average weight loss at 30 days",
       "url": "https://www.medtechdive.com/news/jjs-ottava-robot-meets-goals-in-gastric-bypass-study/819388/"
     },
     {
-      "title": "MASAI RCT Final Results in The Lancet: AI Mammography Delivers 29% More Cancer Detection and 44% Less Radiologist Workload",
-      "source": "ASCO Post / The Lancet",
+      "title": "MASAI Mammography AI RCT: 29% More Cancers Detected, 44.2% Reduction in Radiologist Workload",
+      "source": "GeneOnline / The Lancet",
       "category": "Diagnostics & Imaging",
-      "snippet": "The Mammography Screening with Artificial Intelligence (MASAI) trial — the largest randomized controlled trial in cancer screening AI, enrolling 105,934 women — published its final results in The Lancet in January 2026. AI-supported reading with Transpara Detection produced a 29% increase in cancer detection rate, a 12% lower interval cancer rate, 27% fewer aggressive (non-luminal A) cancers, and a 44% reduction in radiologist screen-reading workload — all without increasing false positives.",
-      "result": "29% more cancers detected; 44% workload reduction; 12% fewer interval cancers",
-      "url": "https://ascopost.com/news/february-2026/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/"
+      "snippet": "Sweden's MASAI (Mammography Screening with Artificial Intelligence) randomized controlled trial, published in The Lancet in 2026, is now recognized as the most significant clinical imaging AI result to date. The trial demonstrated AI-supported breast cancer screening detected 29% more cancers while simultaneously reducing screen-reading workload by 44.2% — proving AI can improve both diagnostic accuracy and clinician efficiency simultaneously.",
+      "result": "29% more cancers detected; 44.2% radiologist workload cut",
+      "url": "https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/"
     },
     {
-      "title": "Corewell Health 90-Day Ambient AI Nursing Pilot Eliminates 277,000 Clicks and Saves 28 Minutes Per Shift",
-      "source": "mHealth Spot",
-      "category": "AI & Machine Learning",
-      "snippet": "Michigan-based Corewell Health completed a 90-day pilot of AI-drafted voice documentation on two medical-surgical units involving 101 registered nurses and 81 nursing support staff. The technology eliminated more than 277,000 clicks, saved heavy users an average of 28 minutes per shift, cut flowsheet documentation time by 52% for top users, and improved documentation latency by 15 minutes — with 44% of nurses reporting measurable time savings.",
-      "result": "277,000 clicks eliminated; 28 min/shift saved; 52% flowsheet time reduction",
-      "url": "https://mhealthspot.com/2026/11/ambient-ai-cut-277000-clicks-from-nurse-charting-in-a-90-day-pilot/"
-    },
-    {
-      "title": "Jefferson Health NEJM Catalyst Study: Abridge Ambient AI Cuts After-Hours Documentation by 16.6% Across 5,234 Clinicians",
-      "source": "Ecofy / NEJM Catalyst",
+      "title": "Ambient AI Scribes Cut Documentation Time by 16 Minutes Per Encounter in Large JAMA Study; Sharp HealthCare Reports 3.5–6% wRVU Gains",
+      "source": "2 Minute Medicine / Fierce Healthcare",
       "category": "Digital Health",
-      "snippet": "A Jefferson Health analysis of its enterprise Abridge ambient AI rollout, published in NEJM Catalyst Innovations in Care Delivery in October 2026, covered 5,234 clinicians with EHR-embedded ambient documentation access. Among the most active users, the deployment was associated with up to 16.6% less after-hours documentation and up to 39.3% faster chart closure — confirming that gains concentrate among the heaviest users.",
-      "result": "16.6% less after-hours documentation; 39.3% faster chart closure",
-      "url": "https://ecofy.com/insights/ambient-ai-documentation-evidence-2026"
+      "snippet": "A large study published in JAMA in April 2026 found ambient AI scribes reduced clinician documentation time by 16 minutes per encounter and total EHR time by 13.4 minutes, with clinicians adding an average of 0.49 more patient visits per week. Sharp HealthCare (3,000 clinicians, 3M+ patients) reported a 3.5–6% increase in work relative value units per encounter using Abridge, while MaineHealth recorded a 23% reduction in time spent on clinical notes with the tool used in 70.3% of encounters.",
+      "result": "16 min/encounter saved; +0.49 patient visits/week per clinician",
+      "url": "https://www.2minutemedicine.com/ambient-artificial-intelligence-scribes-reduce-clinician-documentation-time-by-16-minutes-per-encounter/"
     },
     {
-      "title": "AI-ECG Alert Cuts 90-Day All-Cause Mortality by 17% in Landmark 15,965-Patient Randomized Trial",
-      "source": "Semantic Scholar / Nature Medicine / SNQ",
+      "title": "AI-ECG Alert Paired With Clinician Nudge Reduces All-Cause Mortality by 16% in Cardiology Meta-Analysis",
+      "source": "Dr AI MD Substack — Late November 2026 Studies Review",
       "category": "AI & Machine Learning",
-      "snippet": "A pragmatic multisite randomized controlled trial across two hospitals in Taiwan enrolled 15,965 patients to evaluate a deep learning AI-ECG alert system that flags high-risk patients and texts their physicians. The intervention arm achieved a statistically significant 17% reduction in 90-day all-cause mortality (3.6% vs. 4.3%), with a 31% mortality reduction in the pre-specified high-risk ECG subgroup — currently the only published randomized evidence that acting on AI-ECG alerts changes patient survival.",
-      "result": "17% reduction in 90-day all-cause mortality (3.6% vs. 4.3%)",
-      "url": "https://www.semanticscholar.org/paper/AI-enabled-electrocardiography-alert-intervention-a-Lin-Liu/0c6d15bbf9bbed31d4acc7c868c5e374588c1da9"
+      "snippet": "A meta-analysis of randomized cardiology AI trials published in late November 2026 found that an AI-ECG alert system that paired detection with an active nudge to clinicians reduced all-cause mortality with a relative risk of 0.84 (95% CI 0.72–0.98) — a statistically significant 16% reduction. Critically, the benefit appeared only when prediction was tied to a defined clinical action, with detection-only tools speeding workflow but not moving hard outcomes.",
+      "result": "RR 0.84 all-cause mortality reduction in RCT meta-analysis",
+      "url": "https://draimd.substack.com/p/ai-in-medicine-review-6-studies-from"
     },
     {
-      "title": "UpDoc's First FDA-Cleared Agentic Clinical AI Achieves 81% Glycemic Control in Real-World T2D Deployment at Cleveland Clinic and UCSF",
-      "source": "Medical AI Pipeline / Cathay Innovation",
-      "category": "Digital Health",
-      "snippet": "UpDoc, the first FDA-cleared Software as a Medical Device built on a patient-facing large language model, launched commercially on June 25, 2026 and went live at Cleveland Clinic, Allegheny Health Network, and UCSF Health for autonomous insulin titration in Type 2 diabetes. Post-clearance real-world pilot data showed 81% of patients achieved HbA1c glycemic control targets within 8 weeks — compared to 25% under traditional care, a 3.2x improvement in the primary outcome.",
-      "result": "81% vs. 25% glycemic control at 8 weeks (3.2x improvement)",
-      "url": "https://medicalaipipeline.substack.com/p/the-medical-ai-pipeline-july-2026"
+      "title": "BioButton Pro Receives FDA 510(k) Clearance With Real-World Data Showing 73% of Deteriorations Flagged 24 Hours Early",
+      "source": "BioIntelliSense / Synergen MedTech",
+      "category": "Wearables & Monitoring",
+      "snippet": "BioIntelliSense received FDA 510(k) clearance on November 19, 2026 for its BioButton Pro — a rechargeable, chest-worn wearable capturing nine parameters including continuous single-lead ECG and SpO2 — building on a platform that has already monitored nearly 1 million hospitalized and home patients over five years. Real-world hospital data shows the BioButton system detected 73% of clinical deterioration events with at least one BioDashboard notification in the prior 24 hours, and ICU transfer patients were measurably less severely ill after the system was deployed.",
+      "result": "73% of deteriorations flagged 24+ hrs early across ~1M patients",
+      "url": "https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/"
     },
     {
-      "title": "Mount Sinai Extends Epic Chart with Art Ambient AI to Nurses After Physicians Cut Documentation Time by Nearly 30%",
-      "source": "AIM Media House / TechTarget",
-      "category": "Digital Health",
-      "snippet": "Mount Sinai Medical Center in Miami Beach expanded Epic's Chart with Art ambient AI documentation tool to inpatient nursing following a validated physician rollout that reduced charting time per encounter by nearly 30%. The nursing deployment began on inpatient medical-surgical units, following a broader trend in which Mercy Health (22% flowsheet documentation reduction) and Northeast Georgia Health System also deployed nursing-specific ambient AI tools in 2026.",
-      "result": "~30% physician charting time reduction; 22% nursing flowsheet time cut at Mercy",
-      "url": "https://aimmediahouse.com/pharma/mount-sinai-extends-epic-ambient-ai-tool-to-nurses-after-cutting-physician-documentation-time"
-    },
-    {
-      "title": "FDA Clears Bausch + Lomb ELIOS Excimer Laser for Glaucoma — First Device Using This Technology to Improve Aqueous Outflow",
-      "source": "Eyes on Eyecare",
-      "category": "Diagnostics & Imaging",
-      "snippet": "In December 2026, the FDA granted 510(k) clearance to Bausch + Lomb's ELIOS device, described as the first device to use excimer laser technology specifically to improve aqueous outflow for glaucoma management. The clearance adds to a year of significant ophthalmology approvals, including Alcon's new EDOF IOL and Regeneron's EYLEA HD label update allowing dosing intervals up to 20 weeks in wet AMD and DME patients who responded over one year of treatment.",
-      "result": "First FDA-cleared excimer laser device targeting aqueous outflow for glaucoma",
-      "url": "https://glance.eyesoneyecare.com/stories/2026-12-17/your-rundown-2026-fda-approvals/"
-    },
-    {
-      "title": "FDA Authorizes 352 AI-Enabled Medical Devices in Fiscal 2026, Awards ECRI Contract to Build Real-World Surveillance System",
-      "source": "BeevR / Medtech Insight",
+      "title": "AI Sepsis Prediction Model (BIAlert) Cuts Admission Costs by €1,887 and ICU Admissions From 34.4% to 30.4% in 8,000-Patient Real-World Study",
+      "source": "PLOS Global Public Health",
       "category": "AI & Machine Learning",
-      "snippet": "FDA's AI-enabled device list reached 1,709 entries as of December 9, 2026, with 352 AI device authorizations in fiscal 2026 — a 9% increase, slowing from 32% the prior year as radiology's share slipped to 72.7% and cardiovascular AI gained ground. Separately, FDA awarded ECRI a contract on December 3, 2026 to build the first independent real-world performance surveillance system for AI-enabled medical devices, targeting post-deployment drift detection, with public dashboards expected in 2027.",
-      "result": "1,709 AI devices listed; ECRI surveillance contract awarded Dec. 3, 2026",
-      "url": "https://beevr.ai/blog/healthcare-ai-regulation-news-december-2026"
+      "snippet": "A prospective economic evaluation of BIAlert-Sepsis — an ML system predicting sepsis risk up to 24 hours before clinical recognition — analyzed 8,039 septic patients at a tertiary hospital before and after AI deployment. During the AI implementation period, ICU admissions declined significantly from 34.4% to 30.4%, mean admission costs fell from €26,517 to €24,630 (p=0.005), and 30-day readmissions dropped from 4.5% to 3.0%.",
+      "result": "ICU admissions down 4 pts; costs cut €1,887/patient",
+      "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371%2Fjournal.pgph.0006059"
     },
     {
-      "title": "Johnson & Johnson's OTTAVA Receives FDA Authorization: First-in-Human FORTE Trial Data Published in Surgical Robotics Journal",
-      "source": "PMC / Surgical Robotics Technology",
+      "title": "J&J OTTAVA First-in-Human Trial Published: All Gastric Bypass Procedures Completed Without Conversion, All Primary Goals Met",
+      "source": "PubMed Central / Journal of Robotic Surgery",
       "category": "Robotics & Surgery",
-      "snippet": "Full first-in-human clinical trial results for the OTTAVA Robotic Surgical System were published in December 2026 in the Journal of Robotic Surgery, confirming successful completion of all Roux-en-Y gastric bypass procedures without conversion to open or laparoscopic surgery and achievement of all predefined primary and secondary performance goals. Secondary outcomes including operative time, blood loss, and length of stay were consistent with established bariatric surgery expectations, and the system was installed in ORs ranging from 243 to 694 sq. ft.",
-      "result": "100% procedure completion; all primary/secondary performance goals met",
+      "snippet": "A peer-reviewed first-in-human clinical trial of the OTTAVA Robotic Surgical System for Roux-en-Y gastric bypass, published December 1, 2026 in the Journal of Robotic Surgery, confirmed successful completion of all procedures without conversion to open or laparoscopic surgery and achievement of all predefined primary and secondary performance goals. Secondary outcomes including operative time, blood loss, and length of stay were consistent with established RYGB expectations, and clinical data contributed to subsequent U.S. regulatory assessment.",
+      "result": "100% procedure completion; zero conversions; all goals met",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820194"
+    },
+    {
+      "title": "Congress Passes RAPID Coverage Pathway Legislation to Accelerate Medicare Access for Breakthrough Medical Devices",
+      "source": "MedCity News",
+      "category": "Other",
+      "snippet": "On December 24, 2026, the House passed the Ensuring Patient Access to Critical Breakthrough Products Act 358–6, with the Senate approving it by voice vote; the bill now awaits presidential signature. The legislation would codify and expand CMS's RAPID (Regulatory Alignment for Predictable and Immediate Device) coverage pathway, requiring HHS to establish an expedited Medicare coverage process within six months for FDA-designated Class II and Class III Breakthrough Devices.",
+      "result": "House passed 358-6; expedited Medicare access for breakthrough devices",
+      "url": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster"
+    },
+    {
+      "title": "FDA Formalizes Class II Status for Sepsis Prediction Software, Microsurgery System, and Home Eye-Imaging Device in December De Novo Orders",
+      "source": "Medtech Insight / Citeline",
+      "category": "Diagnostics & Imaging",
+      "snippet": "FDA final orders effective December 9, 2026 gave Class II status to five De Novo devices — including a sepsis prediction software platform, a microsurgery system, and a home eye-imaging system — opening the 510(k) pathway for similar products and cementing regulatory frameworks for emerging device categories. The FDA authorized a total of 352 AI-enabled devices in fiscal 2026, up 9% year-over-year, with the total AI device list reaching 1,709 entries as of December 9.",
+      "result": "352 AI devices authorized FY2026; 1,709 total on FDA list",
+      "url": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-codifies-class-ii-status-for-4-de-novo-devices-proposes-downclassifying-oncology-tests-KLPGSJ42CBAWDIALBMQHW6E3R4/"
     }
   ],
-  "generated_at": "2026-12-25T13:10:56.799450+00:00"
+  "generated_at": "2026-12-26T12:33:46.841271+00:00"
 }
