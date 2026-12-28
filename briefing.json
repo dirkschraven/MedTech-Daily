@@ -1,120 +1,112 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "feature": {
-    "title": "December 2026: The Clinical Proof-Point Month — GRAIL's Landmark Cancer Blood Test, NHS AI Cardiac Rollout, and a Rare Disease AI Breakthrough Define Medtech's Evidence Era",
-    "summary": "December 2026 has emerged as a watershed month for medtech implementation results, with the FDA granting its first-ever approval of a multi-cancer detection blood test (GRAIL's Galleri), the NHS clearing an AI cardiac risk tool for national deployment, and a Nature Medicine randomized trial demonstrating a 21.4-point accuracy leap in rare-disease diagnosis via AI. Across cardiovascular devices, surgical robotics, and hospital AI networks, the common theme is validated performance displacing pilot-stage claims. At the same time, a landmark JMIR analysis underscores the tension: over 1,600 AI devices now carry FDA clearance, yet fewer than three have been tested for hard patient outcomes—making this month's evidence-backed approvals all the more significant. The global picture is completing, with South Korea deploying a live AI 'medical highway' between hospitals and cutting referral paperwork tenfold, while the REAL trial's robotic surgery data continues to reshape colorectal oncology practice.",
+    "title": "2026's Medtech Year in Review: AI Earns Its Clinical Credentials While Devices Deliver Landmark Trial Results",
+    "summary": "2026 has been a watershed year for medtech evidence generation, with AI tools moving from regulatory clearance to actual NHS deployment, and multiple landmark randomized controlled trials reshaping standard of care in cardiology, diabetes, and ENT. The Dexcom CONNECT trial, published in the New England Journal of Medicine, delivered the strongest CGM evidence in nearly two decades, while the NHS's real-world approval of CaRi-Heart marked one of the most significant AI diagnostic rollouts globally. On the device side, Elixir Medical's DynamX bioadaptor and Abbott's Amulet 360 produced striking multi-year superiority data over entrenched standard-of-care competitors. Meanwhile, a sobering University of Toronto analysis found that only 3 of 1,357 FDA-cleared AI medical devices had been tested on patient-centered outcomes, underscoring how far real-world evidence still needs to travel to match the pace of clearance.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "GRAIL's Galleri becomes the first FDA-approved multi-cancer detection blood test, backed by 35,000-patient PATHFINDER 2 and 140,000-patient NHS-Galleri trials showing a 6.5-fold increase in screen-detected cancers."
+        "text": "Dexcom G7's CONNECT RCT, published in NEJM, showed a 1.6% A1C reduction in non-insulin type 2 diabetics — the strongest CGM evidence in nearly 20 years — now driving a pivotal CMS coverage decision."
       },
       {
         "label": "Key trend",
-        "text": "AI is graduating from pilot to mandated NHS clinical rollout, with CaRi-Heart clearing NICE for routine use across all 300,000 annual UK cardiac CT scans and RaDaR demonstrating a randomized 21.4-point diagnostic accuracy gain in rare disease."
+        "text": "AI diagnostic tools are finally crossing from FDA clearance into real hospital deployment, with CaRi-Heart approved for routine NHS use and Median eyonis® LCS entering U.S. lung cancer screening centers."
       },
       {
         "label": "To watch",
-        "text": "South Korea's live 'Public Medical AI Highway' — which cut hospital transfer referral time from 10 minutes to under one minute — is a template for the EMR-integrated AI deployment model heading to 72 public hospitals by 2029."
+        "text": "J&J's OTTAVA surgical robot, having met its FORTE trial endpoints and filed for FDA De Novo classification, could become Intuitive Surgical's most credible challenger in 2027."
       }
     ]
   },
   "articles": [
     {
-      "title": "FDA Approves GRAIL's Galleri as the First and Only Multi-Cancer Detection Blood Test",
-      "source": "MedCity News / BioSpace / AJMC",
+      "title": "Landmark Dexcom CONNECT Study Published in NEJM, Redefining Standard of Care for Type 2 Diabetes Not on Insulin",
+      "source": "New England Journal of Medicine / Dexcom Investor Relations",
+      "category": "Wearables & Monitoring",
+      "snippet": "The multicenter CONNECT RCT (N=283) demonstrated that Dexcom G7 CGM use over 26 weeks produced a 1.6% A1C reduction from a mean baseline of 8.8%, versus 0.7% in the routine-care group, with participants spending approximately five additional hours per day in the 70–180 mg/dL target glucose range. The trial, the first of its kind in non-insulin type 2 patients across 22+ U.S. primary care practices, is the first time NEJM has published standalone real-time CGM data in nearly two decades.",
+      "result": "1.6% A1C drop; 5 extra hours/day in glucose target range",
+      "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx"
+    },
+    {
+      "title": "CaRi-Heart AI Tool Approved for Routine NHS Use — Predicts Heart Attacks a Decade in Advance",
+      "source": "British Heart Foundation / Oxford University Hospitals NHS Trust",
+      "category": "AI & Machine Learning",
+      "snippet": "NICE issued guidance on December 2, 2026, recommending that the Oxford University-developed CaRi-Heart AI be given to all patients in England undergoing a cardiac CT scan following chest pain; an NHS pilot across five hospital trusts (1,600+ participants) found roughly half were prescribed statins for the first time or had dosages increased after AI-driven risk reclassification. Oxford modeling projects the rollout could prevent 7,740 cardiac deaths, 5,760 heart attacks, and 1,320 strokes annually across the 300,000 CCTA scans performed each year in England.",
+      "result": "50% of NHS pilot patients had treatment changed; 12% projected cardiac death reduction",
+      "url": "https://www.ouh.nhs.uk/news/articles/2516/"
+    },
+    {
+      "title": "Abbott Amulet 360 Receives FDA Approval Backed by VERITAS Trial Showing 96.3% LAA Closure at One Year",
+      "source": "Cardiac Interventions Today / Abbott Mediaroom",
       "category": "Diagnostics & Imaging",
-      "snippet": "On December 15, 2026, the FDA approved Galleri — a single blood draw that screens for cancer signals from ~100 cancer types — based on the 35,878-patient PATHFINDER 2 study and the 140,000-participant NHS-Galleri randomized trial. In PATHFINDER 2, adding Galleri to standard screening produced a 6.5-fold increase in screen-detected cancers, with 49% of Galleri-detected cancers diagnosed at Stage I–II and 82% treated with curative intent; the false-positive rate was 0.15%.",
-      "result": "6.5× more screen-detected cancers; 0.15% false-positive rate",
-      "url": "https://medcitynews.com/2026/12/grail-galleri-multi-cancer-detection-screening-fda-approval-liquid-biopsy-gral/"
+      "snippet": "On December 10, 2026, the FDA approved Abbott's Amulet 360 Left Atrial Appendage Occluder for stroke risk reduction in patients with nonvalvular atrial fibrillation, supported by the 458-patient VERITAS pivotal study conducted at 30+ hospitals across the U.S., Canada, and Europe. The trial found complete LAA closure (zero mm leak) in 96.3% of patients at one year, with only a 1.8% rate of ischemic stroke or systemic embolism and 0.4% device-related thrombosis.",
+      "result": "96.3% complete LAA closure; 1.8% ischemic stroke rate at 12 months",
+      "url": "https://citoday.com/news/fda-approves-abbotts-amulet-360-laa-occluder"
     },
     {
-      "title": "NICE Approves CaRi-Heart AI for Routine NHS Use: 129 Fewer Cardiac Deaths Projected Per 5,000 Scans",
-      "source": "University of Oxford / ITV News / ByteWire News",
-      "category": "AI & Machine Learning",
-      "snippet": "On December 2, 2026, NICE published final guidance HTG788 recommending CaRi-Heart — an Oxford-developed AI that detects hidden coronary artery inflammation on routine cardiac CT scans — for NHS-funded use in England. A pilot across five NHS trusts involving over 1,600 patients showed that CaRi-Heart analysis changed treatment plans (most commonly initiating or intensifying statin therapy) in roughly half of patients, with Oxford modelling projecting 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 scans.",
-      "result": "~50% of pilot patients had treatment changed; 129 fewer cardiac deaths projected/5,000 scans",
-      "url": "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+      "title": "Elixir Medical DynamX Bioadaptor Shows 88% Reduction in Cardiovascular Death vs. Drug-Eluting Stent at Four Years",
+      "source": "Cardiovascular News / MassDevice",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "Four-year results from the 445-patient BIOADAPTOR RCT, presented at EuroPCR 2026 in Paris across 34 international centers, showed that Elixir's DynamX coronary bioadaptor achieved a 66% lower target lesion failure rate and 88% reduction in cardiovascular death compared to Medtronic's Resolute Onyx drug-eluting stent (2.8% vs. 7.8% TLF, p=0.020). The DynamX system holds CE Mark approval and received FDA Breakthrough Device Designation for symptomatic ischemic heart disease.",
+      "result": "88% reduction in CV death; 66% lower target lesion failure vs. standard stent",
+      "url": "https://cardiovascularnews.com/europcr-2026-dynamx-bioadaptor-demonstrates-significantly-lower-event-rates-than-drug-eluting-stent/"
     },
     {
-      "title": "RaDaR AI Boosts Rare-Disease Diagnostic Accuracy by 21.4 Percentage Points in Randomized Trial (Nature Medicine)",
-      "source": "Nature Medicine / Emergent.sh / AI Weekly",
-      "category": "AI & Machine Learning",
-      "snippet": "A December 9, 2026 Nature Medicine randomized physician-assistance trial across 76 physicians and 28 hospitals found that RaDaR — a 32-billion-parameter open-source model trained on 150,000+ real and synthetic cases — lifted rare-disease diagnostic accuracy to 49.4% versus 28.0% with internet search alone (P<0.0001). In a retrospective arm, RaDaR ranked the correct diagnosis in its top five suggestions before clinicians first documented suspicion in 61.1% of cases, a median 1.9 months earlier.",
-      "result": "+21.4 percentage points diagnostic accuracy vs. internet search (P<0.0001)",
-      "url": "https://www.nature.com/articles/s41591-026-04765-0"
-    },
-    {
-      "title": "Abbott Amulet 360 LAA Occluder Earns FDA Approval With 96.3% Closure Rate and 98% Stroke-Free Outcomes at One Year",
-      "source": "Cardiovascular Business / HCPLive / Cardiac Interventions Today",
+      "title": "J&J OTTAVA Robotic Surgical System Meets Primary Endpoints in Pivotal Gastric Bypass Study, Files for FDA De Novo",
+      "source": "MedTech Dive / J&J MedTech",
       "category": "Robotics & Surgery",
-      "snippet": "Abbott received FDA approval on December 1, 2026 for its next-generation Amulet 360 Left Atrial Appendage Occluder, designed to reduce stroke risk in AFib patients as an alternative to long-term anticoagulation. The VERITAS pivotal study — evaluating 450+ patients across 30+ hospitals in the US, Canada, and Europe — demonstrated complete LAA closure in 96.3% of patients and 98% free from ischemic stroke and clot-related complications at one year, against a background annual stroke risk of 4–5% without treatment.",
-      "result": "96.3% closure rate; 98% ischemic stroke-free at 1 year (VERITAS trial)",
-      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/fda-approves-abbotts-next-generation-laa-occluder-reducing-stroke-risk-afib-patients"
+      "snippet": "Johnson & Johnson's FORTE study — a 30-patient, six-site U.S. multicenter trial — demonstrated that the investigational OTTAVA soft-tissue robotic system met all safety and performance endpoints through 30 days in Roux-en-Y gastric bypass procedures, with all procedures completed robotically without conversion and an average 30-pound weight loss at 30 days. The system's novel table-integrated four-arm architecture was successfully deployed in operating rooms as small as 243 sq. ft., including rooms that had never hosted robotic surgery before.",
+      "result": "100% robotic completion; 30-lb avg weight loss at 30 days; no conversions",
+      "url": "https://www.medtechdive.com/news/jjs-ottava-robot-meets-goals-in-gastric-bypass-study/819388/"
     },
     {
-      "title": "GARY Score II Validated Across 20,683 TAVI Patients at 88 Centres, Outperforms Established Risk Scores",
-      "source": "npj Digital Medicine (Nature Portfolio)",
+      "title": "Median Technologies eyonis® LCS — First End-to-End AI Lung Cancer Screening Device — Clears FDA and Enters U.S. Commercial Rollout",
+      "source": "Medscape / BioSpace",
       "category": "AI & Machine Learning",
-      "snippet": "Published December 6, 2026 in npj Digital Medicine, the GARY Score II is a bedside clinical decision-support model developed from the German Aortic Valve Registry (GARY) to predict in-hospital mortality after transcatheter aortic valve implantation (TAVI). The model was derived and validated on 20,683 patients across 88 centres, demonstrating improved discrimination over established risk scores such as the France 2, Logistic EuroSCORE, and STS score, and has been translated into a point-of-care digital decision-support application.",
-      "result": "Outperforms STS, France 2, Logistic scores across 20,683 patients/88 centres",
-      "url": "https://www.nature.com/articles/s41746-026-03504-6"
+      "snippet": "The FDA granted 510(k) clearance in February 2026 to eyonis® LCS, the first AI-powered software as a medical device to combine both tumor detection and diagnosis in a single lung cancer screening workflow; clinical validation on 1,147 screening patients showed 93.3% sensitivity, 92.4% specificity, and a 99.9% negative predictive value. Median Technologies subsequently launched a phased U.S. commercialization targeting the 14.5 million eligible Americans, partnered with Canon Medical (Olea Medical) for global deployment, and secured reimbursement under the CMS New Tech APC pathway at approximately $650 per screen.",
+      "result": "93.3% sensitivity, 99.9% NPV; reimbursed and commercially launching in U.S.",
+      "url": "https://www.medscape.com/viewarticle/fda-clears-ai-program-lung-cancer-screening-2026a10004a6"
     },
     {
-      "title": "Robotic Surgery Cuts Rectal Cancer Pelvic Recurrence by More Than Half vs. Laparoscopy (REAL Trial, JAMA)",
-      "source": "JAMA / Springer / Annals of Gastroenterological Surgery",
-      "category": "Robotics & Surgery",
-      "snippet": "The REAL randomized clinical trial — the first RCT powered to detect locoregional recurrence differences — found that robotic surgery for middle and low rectal cancer achieved a 3-year locoregional recurrence rate of 1.6% versus 4.0% for conventional laparoscopic surgery (HR 0.45), across 1,171 patients. Robotic TME also delivered higher disease-free survival and better early functional recovery, cementing robotic platforms as the evidence-based standard for technically demanding pelvic oncology in experienced centers.",
-      "result": "Pelvic recurrence: 1.6% robotic vs. 4.0% laparoscopic at 3 years (REAL RCT)",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2834890"
-    },
-    {
-      "title": "South Korea's 'Public Medical AI Highway' Cuts Hospital Referral Paperwork From 10 Minutes to Under 1 Minute",
-      "source": "New Era Korea / BigGo Finance",
+      "title": "Precision Neuroscience Brain-Computer Interface Surpasses 100 Patient Procedures Across 18 Institutions, Publishes Nervous System Atlas",
+      "source": "NeuroTechGuide / NewMarketPitch",
       "category": "Digital Health",
-      "snippet": "South Korea's Ministry of Health and Welfare launched a live pilot 'Public Medical AI Highway' on December 11, 2026, linking Kangwon National University Hospital with Yeongwol Medical Center via a real-time AI system integrated directly into the electronic medical record. An AI that analyses test results and medication history to draft transfer referral letters reduced preparation time from 10 minutes to under one minute — the first field application of South Korea's national AI Basic Medical Strategy, with plans to expand to 72 public hospitals by 2029.",
-      "result": "Transfer referral time: 10 min → under 1 min; 72 hospitals targeted by 2029",
-      "url": "https://newerakorea.com/en/news/2026/11/mohw-dc42e7c80cfa307d"
+      "snippet": "By September 2026, Precision Neuroscience's Layer 7 Cortical Interface — an FDA-cleared thin-film surface array — had been used in more than 100 patient procedures across 18 major academic medical institutions including UPenn, University of Chicago Medicine, and Mount Sinai. The company simultaneously released a preprint atlas pooling recordings from 70 patients at 12 medical centers, covering 87,342 microelectrodes and 180+ hours of synchronized neural and behavioral data with demonstrated real-time decoding of movement, speech, and facial expressions.",
+      "result": "100+ clinical procedures at 18 institutions; real-time neural decoding demonstrated",
+      "url": "https://neurotechguide.org/news/precision-neuroscience-nervous-system-atlas/"
     },
     {
-      "title": "South Korea Showcases Medical AI Field Results Across 29 Public Clinics Including Lung Cancer, TB, and Stroke Tools",
-      "source": "New Era Korea / Digital Today (Korea)",
+      "title": "AI Diagnostic Adoption in Dentistry Up 67% in 2026; Dental Practices Report Broad AI Integration",
+      "source": "Healthcare IT Today",
       "category": "AI & Machine Learning",
-      "snippet": "South Korea's Ministry of Science and ICT held a Medical AI Innovation Performance Report in Seoul, presenting validated field-test results from eight government-backed projects. Twelve AI diagnostic assistance solutions covering lung cancer, tuberculosis, and stroke were deployed and tested at 29 regional and public medical institutions, while the DoctorAnswer 3.0 project demonstrated AI prognosis management for 15 diseases including cancer and heart disease, and six hospitals entered a fully integrated AI-specialized hospital pilot.",
-      "result": "12 AI diagnostic tools deployed at 29 public institutions; 6 AI-specialized hospital pilots active",
-      "url": "https://newerakorea.com/en/news/2026/12/msit-853599368e20d3a7"
+      "snippet": "A December 27, 2026, Henry Schein One research report found that AI diagnostic tool adoption grew 67% in the past year among dental practices in the U.S., with 48% of practices now considering or actively using voice AI for clinical notes and 40% using or evaluating AI scheduling. The finding reflects a broader shift in ambulatory care settings where AI is achieving measurable uptake at the point of care, though workflow integration continues to lag behind technology adoption rates.",
+      "result": "67% growth in AI diagnostic tool adoption across dental practices in 2026",
+      "url": "https://healthcareittoday.com/2026/12/27/bonus-features-december-27-2026-use-of-ai-for-diagnostics-in-dentistry-up-67-this-year-plus-13-other-stories"
     },
     {
-      "title": "Patient-Facing Conversational AI Completes 98 Primary Care Visits With Zero Safety Stops in Lancet Prospective Study",
-      "source": "The Lancet / Shattered.io",
-      "category": "Digital Health",
-      "snippet": "A prospective real-world study published October 24, 2026 in The Lancet by Beth Israel Deaconess Medical Center enrolled 114 patients in a conversational AI primary care system, with 98 completing the full workflow; none of the 98 interactions triggered a safety stop under predefined criteria. Clinician evaluators rated the conversations favorably on 87–100% of 17 quality criteria, and patient attitudes toward AI improved after the AI chat and remained higher following the subsequent physician visit.",
-      "result": "0 safety stops in 98 completed primary care AI conversations; 87–100% favorable clinician ratings",
-      "url": "https://shattered.io/patient-facing-ai-primary-care-real-world-study-98-patients-2026/"
+      "title": "Neurent Medical NEUROMARK Demonstrates Superiority Over Sham in 132-Patient Chronic Rhinitis RCT",
+      "source": "MassDevice / PR Newswire",
+      "category": "Drug Delivery & Therapeutics",
+      "snippet": "Published February 24, 2026 in the International Forum of Allergy & Rhinology, the prospective multicenter single-blind superiority RCT randomized 132 participants to either active treatment with the NEUROMARK radiofrequency posterior nasal nerve ablation system or a sham control, meeting its primary endpoint of superiority with meaningful improvements in both nasal symptom scores and quality-of-life measures. The results support minimally invasive office-based nerve ablation as a clinically validated alternative to ongoing pharmacological management for chronic rhinitis patients.",
+      "result": "Superiority vs. sham confirmed; significant improvement in symptoms and QoL",
+      "url": "https://www.massdevice.com/neurent-medical-reports-positive-findings-neuromark/"
     },
     {
-      "title": "Apple Watch AF Screening RCT: 7.3% More New Diagnoses vs. Standard Care, 57% of Detected Episodes Asymptomatic",
-      "source": "micheledpierri.com / AI & Digital Health Quarterly Review Q2 2026",
-      "category": "Wearables & Monitoring",
-      "snippet": "A randomized trial of Apple Watch-based telemonitoring across 437 patients aged 65+ with elevated stroke risk showed an absolute 7.3-percentage-point increase in new atrial fibrillation diagnoses compared to standard care (number needed to screen: 14). Critically, 57.1% of smartwatch-detected AF episodes were asymptomatic — meaning they would have been entirely missed by symptom-triggered care alone — establishing wearable continuous monitoring as a clinically meaningful AF detection pathway.",
-      "result": "+7.3% absolute AF detection rate; 57.1% of detections were asymptomatic",
-      "url": "https://www.micheledpierri.com/2026/07/01/ai-digital-health-quarterly-review-2026q/"
-    },
-    {
-      "title": "Only 3 of 1,614 FDA-Cleared AI Medical Devices Have Ever Been Tested for Patient Outcomes, JMIR Analysis Finds",
-      "source": "Journal of Medical Internet Research (JMIR)",
+      "title": "Only 3 of 1,357 FDA-Cleared AI Medical Devices Tested on Patient Outcomes — PLOS Digital Health Analysis",
+      "source": "News-Medical.Net / PLOS Digital Health",
       "category": "AI & Machine Learning",
-      "snippet": "A JMIR analysis published in late 2026 found that as of October 2026, the FDA has greenlit 1,614 AI-enabled medical devices, yet a PLoS One study found only 3 of 1,357 devices evaluated at the time had assessed any patient outcomes (death, complications, or readmission). The analysis highlights structural gaps: AI devices typically enter the market via the 510(k) non-inferiority pathway without outcome-level evidence, and the Epic Sepsis Model — deployed in over half of US hospitals — failed to identify 67% of actual sepsis cases in independent testing.",
-      "result": "Only 3 of 1,357 cleared AI devices ever tested for patient outcomes",
-      "url": "https://www.jmir.org/2026/1/e115806"
+      "snippet": "A University of Toronto analysis published August 19, 2026 in PLOS Digital Health examined all 1,357 AI-based medical devices authorized by the FDA as of December 2025 and found that only three had been evaluated on patient-centered outcomes such as mortality, stroke, hospitalization rates, or quality of life — meaning FDA clearance, which typically confirms device resemblance to a predicate, provides no guarantee of clinical benefit. The findings have intensified calls for outcome-based post-market surveillance requirements for AI medical software.",
+      "result": "Only 3/1,357 FDA-cleared AI devices tested on actual patient health outcomes",
+      "url": "https://www.news-medical.net/news/20260820/FDA-cleared-medical-AI-rarely-tested-for-real-world-benefits.aspx"
     },
     {
-      "title": "Oura Ring Selected as Sole Wearable for ARPA-H ADVOCATE Heart Failure Detection Program (400 Participants, 30 Sites)",
-      "source": "Healthcare Watch / The CODEW",
-      "category": "Wearables & Monitoring",
-      "snippet": "Oura was selected as the only wearable device for ARPA-H's ADVOCATE program, which will study whether continuous ring-based biometric data can detect heart failure-related fluid congestion in up to 400 participants across 30 sites over 12 months. The selection marks a significant validation milestone for consumer-grade smart rings in a federally funded clinical outcomes study, with deployment underway as of December 2026.",
-      "result": "400 participants, 30 sites; only wearable selected for federal HF detection program",
-      "url": "https://www.thecodew.com/2026/12/healthcare-watch-december-11-2026.html"
+      "title": "Spectral AI Secures First DeepView Commercial Order, Launches TNT Burn Wound AI Clinical Study",
+      "source": "OrthoSpine News / GlobeNewswire",
+      "category": "AI & Machine Learning",
+      "snippet": "On December 23, 2026, Spectral AI (Nasdaq: MDAI) announced its first commercial order for the DeepView AI System for burn wound assessment and commenced the TNT Study — a clinical initiative evaluating whether AI-predictive burn wound assessments can accelerate treatment decision-making, improve surgical planning precision, and reduce hospital length of stay. The company is also planning to complete deployment of up to 30 DeepView systems to U.S. hospitals under a federal contract in 2027, marking its transition from development-stage to commercial medtech company.",
+      "result": "First commercial order secured; TNT clinical trial commenced December 2026",
+      "url": "https://orthospinenews.com/2026/12/23/spectral-ai-reports-first-deepview-commercial-order-outlines-2027-hospital-rollout/"
     }
   ],
-  "generated_at": "2026-12-27T12:46:30.350512+00:00"
+  "generated_at": "2026-12-28T15:44:11.584363+00:00"
 }
