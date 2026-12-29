@@ -1,112 +1,120 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "feature": {
-    "title": "2026's Medtech Year in Review: AI Earns Its Clinical Credentials While Devices Deliver Landmark Trial Results",
-    "summary": "2026 has been a watershed year for medtech evidence generation, with AI tools moving from regulatory clearance to actual NHS deployment, and multiple landmark randomized controlled trials reshaping standard of care in cardiology, diabetes, and ENT. The Dexcom CONNECT trial, published in the New England Journal of Medicine, delivered the strongest CGM evidence in nearly two decades, while the NHS's real-world approval of CaRi-Heart marked one of the most significant AI diagnostic rollouts globally. On the device side, Elixir Medical's DynamX bioadaptor and Abbott's Amulet 360 produced striking multi-year superiority data over entrenched standard-of-care competitors. Meanwhile, a sobering University of Toronto analysis found that only 3 of 1,357 FDA-cleared AI medical devices had been tested on patient-centered outcomes, underscoring how far real-world evidence still needs to travel to match the pace of clearance.",
+    "title": "AI Goes From Pilot to Production: Health Systems Log Measurable Wins as Year-End FDA Actions Reshape the Field",
+    "summary": "The close of 2026 marks a decisive shift in medical technology from proof-of-concept to scaled clinical deployment, with major health systems reporting hard outcome numbers from live AI rollouts. HCA Healthcare is mid-rollout of its fastest-ever technology deployment, OSF HealthCare completed a systemwide AI stroke expansion, and Ochsner Health published a 41% screening capacity lift from an LLM platform across 47 hospitals. On the device front, Abbott's Amulet 360 earned FDA approval backed by a 96.3% closure rate in 458 patients, Median Technologies launched the first FDA-cleared end-to-end AI lung cancer screening tool commercially, and King Faisal Specialist Hospital reported a same-day discharge after robotic rectal cancer surgery — a procedure that typically requires seven days inpatient.",
     "highlights": [
       {
         "label": "Biggest story",
-        "text": "Dexcom G7's CONNECT RCT, published in NEJM, showed a 1.6% A1C reduction in non-insulin type 2 diabetics — the strongest CGM evidence in nearly 20 years — now driving a pivotal CMS coverage decision."
+        "text": "FDA ended all remaining COVID-19 medical device Emergency Use Authorizations on December 28, 2026, requiring all manufacturers to hold standard clearance or approval to continue marketing — a structural reset for the diagnostics industry."
       },
       {
         "label": "Key trend",
-        "text": "AI diagnostic tools are finally crossing from FDA clearance into real hospital deployment, with CaRi-Heart approved for routine NHS use and Median eyonis® LCS entering U.S. lung cancer screening centers."
+        "text": "Health systems are moving AI out of pilots and into enterprise-scale production, with measurable outcome data — reduced scan times, near-zero handoff safety events, and 41% more trial-eligible patients identified — replacing speculative claims."
       },
       {
         "label": "To watch",
-        "text": "J&J's OTTAVA surgical robot, having met its FORTE trial endpoints and filed for FDA De Novo classification, could become Intuitive Surgical's most credible challenger in 2027."
+        "text": "Precision Neuroscience's Layer 7 cortical interface, now used in 100+ procedures across 18 institutions and backed by $250M in Series D funding, is heading toward a long-duration pivotal filing that could define the BCI clinical standard."
       }
     ]
   },
   "articles": [
     {
-      "title": "Landmark Dexcom CONNECT Study Published in NEJM, Redefining Standard of Care for Type 2 Diabetes Not on Insulin",
-      "source": "New England Journal of Medicine / Dexcom Investor Relations",
-      "category": "Wearables & Monitoring",
-      "snippet": "The multicenter CONNECT RCT (N=283) demonstrated that Dexcom G7 CGM use over 26 weeks produced a 1.6% A1C reduction from a mean baseline of 8.8%, versus 0.7% in the routine-care group, with participants spending approximately five additional hours per day in the 70–180 mg/dL target glucose range. The trial, the first of its kind in non-insulin type 2 patients across 22+ U.S. primary care practices, is the first time NEJM has published standalone real-time CGM data in nearly two decades.",
-      "result": "1.6% A1C drop; 5 extra hours/day in glucose target range",
-      "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx"
+      "title": "FDA Ends All Remaining COVID-19 Medical Device Emergency Use Authorizations",
+      "source": "The Bay Area Brief",
+      "category": "Other",
+      "snippet": "The U.S. FDA formally terminated all remaining COVID-19 medical device EUAs on December 28, 2026, following HHS Secretary Kennedy's June 2026 determination. Any manufacturer wishing to continue marketing COVID-19 tests, respirators, or related hardware in the United States must now hold standard FDA clearance or approval, closing a six-year emergency regulatory chapter.",
+      "result": "Hundreds of COVID device EUAs terminated; standard clearance now mandatory",
+      "url": "https://thebayareabrief.com/articles/fda-ends-all-covid-19-medical-device-emergency-use-authorizations-dec-28-2026"
     },
     {
-      "title": "CaRi-Heart AI Tool Approved for Routine NHS Use — Predicts Heart Attacks a Decade in Advance",
-      "source": "British Heart Foundation / Oxford University Hospitals NHS Trust",
+      "title": "HCA Healthcare Rolls Out Google-Built AI Nurse Handoff Tool to 100 Hospitals — Fastest Tech Deployment in Company History",
+      "source": "Becker's Hospital Review",
       "category": "AI & Machine Learning",
-      "snippet": "NICE issued guidance on December 2, 2026, recommending that the Oxford University-developed CaRi-Heart AI be given to all patients in England undergoing a cardiac CT scan following chest pain; an NHS pilot across five hospital trusts (1,600+ participants) found roughly half were prescribed statins for the first time or had dosages increased after AI-driven risk reclassification. Oxford modeling projects the rollout could prevent 7,740 cardiac deaths, 5,760 heart attacks, and 1,320 strokes annually across the 300,000 CCTA scans performed each year in England.",
-      "result": "50% of NHS pilot patients had treatment changed; 12% projected cardiac death reduction",
-      "url": "https://www.ouh.nhs.uk/news/articles/2516/"
+      "snippet": "HCA Healthcare is deploying its AI-powered nurse handoff tool, built with Google's Gemini model, to approximately 100 of its 189 hospitals over two months — the health system's fastest-ever technology rollout. In an eight-hospital beta, nurses rated the tool 99.87% accurate and 99.85% helpful, and handoff-related safety events and near misses at pilot sites 'basically have gone to zero,' according to HCA's Chief Clinical Officer.",
+      "result": "Handoff safety events near zero; 99.87% nurse-rated accuracy in beta",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hca-healthcare-ai-chief-on-rollouts-not-yet-can-be-the-right-call/"
     },
     {
-      "title": "Abbott Amulet 360 Receives FDA Approval Backed by VERITAS Trial Showing 96.3% LAA Closure at One Year",
-      "source": "Cardiac Interventions Today / Abbott Mediaroom",
+      "title": "Abbott's Amulet 360 Receives FDA Approval After VERITAS Trial Shows 96.3% Complete LAA Closure at One Year",
+      "source": "HCPLive / Abbott Media Room",
       "category": "Diagnostics & Imaging",
-      "snippet": "On December 10, 2026, the FDA approved Abbott's Amulet 360 Left Atrial Appendage Occluder for stroke risk reduction in patients with nonvalvular atrial fibrillation, supported by the 458-patient VERITAS pivotal study conducted at 30+ hospitals across the U.S., Canada, and Europe. The trial found complete LAA closure (zero mm leak) in 96.3% of patients at one year, with only a 1.8% rate of ischemic stroke or systemic embolism and 0.4% device-related thrombosis.",
-      "result": "96.3% complete LAA closure; 1.8% ischemic stroke rate at 12 months",
-      "url": "https://citoday.com/news/fda-approves-abbotts-amulet-360-laa-occluder"
+      "snippet": "The FDA approved Abbott's Amulet 360 left atrial appendage occluder for stroke risk reduction in nonvalvular atrial fibrillation, supported by one-year VERITAS pivotal trial data from 458 patients. Complete LAA closure was achieved in 96.3% of evaluated patients with zero residual leak, clinically relevant device-related thrombosis occurred in only 0.4% of patients, and there were no cases of device embolization.",
+      "result": "96.3% complete LAA closure at 1 year; FDA approved December 2026",
+      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
     },
     {
-      "title": "Elixir Medical DynamX Bioadaptor Shows 88% Reduction in Cardiovascular Death vs. Drug-Eluting Stent at Four Years",
-      "source": "Cardiovascular News / MassDevice",
-      "category": "Drug Delivery & Therapeutics",
-      "snippet": "Four-year results from the 445-patient BIOADAPTOR RCT, presented at EuroPCR 2026 in Paris across 34 international centers, showed that Elixir's DynamX coronary bioadaptor achieved a 66% lower target lesion failure rate and 88% reduction in cardiovascular death compared to Medtronic's Resolute Onyx drug-eluting stent (2.8% vs. 7.8% TLF, p=0.020). The DynamX system holds CE Mark approval and received FDA Breakthrough Device Designation for symptomatic ischemic heart disease.",
-      "result": "88% reduction in CV death; 66% lower target lesion failure vs. standard stent",
-      "url": "https://cardiovascularnews.com/europcr-2026-dynamx-bioadaptor-demonstrates-significantly-lower-event-rates-than-drug-eluting-stent/"
+      "title": "OSF HealthCare Expands RapidAI Stroke Platform to All 18 Hospitals After Pilot Showed Improved Treatment Times",
+      "source": "ITN Online / AIM Media House",
+      "category": "AI & Machine Learning",
+      "snippet": "OSF HealthCare expanded RapidAI's clinical imaging platform to all 18 of its hospitals in Illinois and Michigan, including rural critical access facilities, following an initial deployment that produced measurable improvements in stroke treatment times and more consistent identification of intervention candidates. The enterprise rollout integrates the Rapid Enterprise Platform directly with PACS, EHRs, and clinical worklists to support faster stroke imaging and care coordination across the entire OSF network.",
+      "result": "Improved stroke treatment times confirmed; 18-hospital systemwide rollout completed",
+      "url": "https://www.itnonline.com/content/osf-healthcare-rapidai-expand-enterprise-ai-partnership"
     },
     {
-      "title": "J&J OTTAVA Robotic Surgical System Meets Primary Endpoints in Pivotal Gastric Bypass Study, Files for FDA De Novo",
-      "source": "MedTech Dive / J&J MedTech",
+      "title": "Ochsner Health + Paradigm Health AI Platform Delivers 41% Screening Capacity Lift and 75% Reduction in Manual Review Across 47 Hospitals",
+      "source": "AJMC / Ochsner Health",
+      "category": "AI & Machine Learning",
+      "snippet": "Ochsner Health reported that its system-wide deployment of Paradigm Health's LLM-based clinical trial recruitment platform across 47 hospitals and 370 clinics increased clinical trial screening capacity by 41% and reduced manual chart review effort by 75%. The platform also produced a 3.6-fold increase in patients actively followed for future trial eligibility by continuously evaluating EHR data against trial criteria.",
+      "result": "41% screening capacity increase; 75% manual review reduction across 47 hospitals",
+      "url": "https://www.ajmc.com/view/ochsner-health-paradigm-health-partnership-expands-clinical-trial-access-across-the-gulf-south"
+    },
+    {
+      "title": "King Faisal Specialist Hospital Discharges Rectal Cancer Patient 8 Hours After Robotic Surgery — vs. Typical 7-Day Stay",
+      "source": "Arab News",
       "category": "Robotics & Surgery",
-      "snippet": "Johnson & Johnson's FORTE study — a 30-patient, six-site U.S. multicenter trial — demonstrated that the investigational OTTAVA soft-tissue robotic system met all safety and performance endpoints through 30 days in Roux-en-Y gastric bypass procedures, with all procedures completed robotically without conversion and an average 30-pound weight loss at 30 days. The system's novel table-integrated four-arm architecture was successfully deployed in operating rooms as small as 243 sq. ft., including rooms that had never hosted robotic surgery before.",
-      "result": "100% robotic completion; 30-lb avg weight loss at 30 days; no conversions",
-      "url": "https://www.medtechdive.com/news/jjs-ottava-robot-meets-goals-in-gastric-bypass-study/819388/"
+      "snippet": "King Faisal Specialist Hospital and Research Center in Jeddah performed robot-assisted rectal tumor resection and colon reconnection on a 46-year-old patient under a same-day discharge protocol, releasing the patient within eight hours of surgery. Histopathological results confirmed complete tumor removal, and the treating team recommended routine surveillance without further treatment — a dramatic compression of the standard seven-day inpatient pathway.",
+      "result": "Patient discharged 8 hours post-op vs. typical 7-day stay; complete tumor removal confirmed",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-hospital-expands-use-of-robotic-surgery-3018046"
     },
     {
-      "title": "Median Technologies eyonis® LCS — First End-to-End AI Lung Cancer Screening Device — Clears FDA and Enters U.S. Commercial Rollout",
-      "source": "Medscape / BioSpace",
+      "title": "Median Technologies' eyonis LCS — First FDA-Cleared End-to-End AI Lung Cancer Screening Tool — Enters Commercial Deployment",
+      "source": "BioSpace / Median Technologies",
+      "category": "Diagnostics & Imaging",
+      "snippet": "Median Technologies' eyonis LCS, cleared by FDA in February 2026 and CE marked in Europe in July 2026, is now commercially available in both markets as the first and only AI device combining computer-aided detection and diagnosis for lung cancer in a single low-dose CT workflow. In a reference population study of 2,163 patients, the tool demonstrated 93.3% sensitivity and 92.4% specificity — compared with 80.3% sensitivity for unaided radiologists — reducing false positives by 68% and false negatives by 66%.",
+      "result": "93.3% sensitivity vs. 80.3% for unaided radiologists; now commercially deployed in US and EU",
+      "url": "https://www.biospace.com/press-releases/eyonis-inc-a-median-technologies-company-wins-rising-star-digital-health-ai-award-for-eyonis-lcs-lung-cancer-screening"
+    },
+    {
+      "title": "TriHealth Deploys Deep Resolve AI MRI at Scale, Reports Up to 70% Reduction in Scan Times",
+      "source": "AIM Media House",
+      "category": "Diagnostics & Imaging",
+      "snippet": "TriHealth has deployed Siemens Healthineers' Deep Resolve AI-powered MRI reconstruction system in clinical production, reporting scan time reductions of up to 70% for certain exams. Penn State Health's parallel deployment of the same technology at its Golisano Children's Hospital demonstrated scan duration drops of 7–10 minutes per exam, with 90% of pediatric MRI scans now relying on the system and anesthesia eliminated in some cases entirely.",
+      "result": "Up to 70% shorter MRI scans; 90% of pediatric scans at Penn State now use the system",
+      "url": "https://aimmediahouse.com/pharma/trihealth-expands-ai-use-from-hospital-rooms-to-medical-imaging"
+    },
+    {
+      "title": "Precision Neuroscience Layer 7 BCI Completes 100+ Patient Procedures Across 18 Institutions, Publishes Human Neural Atlas",
+      "source": "FierceBiotech",
       "category": "AI & Machine Learning",
-      "snippet": "The FDA granted 510(k) clearance in February 2026 to eyonis® LCS, the first AI-powered software as a medical device to combine both tumor detection and diagnosis in a single lung cancer screening workflow; clinical validation on 1,147 screening patients showed 93.3% sensitivity, 92.4% specificity, and a 99.9% negative predictive value. Median Technologies subsequently launched a phased U.S. commercialization targeting the 14.5 million eligible Americans, partnered with Canon Medical (Olea Medical) for global deployment, and secured reimbursement under the CMS New Tech APC pathway at approximately $650 per screen.",
-      "result": "93.3% sensitivity, 99.9% NPV; reimbursed and commercially launching in U.S.",
-      "url": "https://www.medscape.com/viewarticle/fda-clears-ai-program-lung-cancer-screening-2026a10004a6"
+      "snippet": "Precision Neuroscience has now conducted more than 100 patient procedures using its FDA-cleared Layer 7 Cortical Interface across 18 major medical institutions including University of Pennsylvania, Mount Sinai, and University of Chicago Medicine — the largest clinical footprint in the brain-computer interface space. The company also published a human neural atlas covering 70 patients, 100,000+ electrode deployments, and 180+ hours of synchronized neural and behavioral recordings to support generalizable neural decoding.",
+      "result": "100+ patient procedures at 18 institutions; 180-hour human neural atlas published",
+      "url": "https://www.fiercebiotech.com/medtech/precision-neuroscience-taps-250m-series-d-funding-brain-computer-interface"
     },
     {
-      "title": "Precision Neuroscience Brain-Computer Interface Surpasses 100 Patient Procedures Across 18 Institutions, Publishes Nervous System Atlas",
-      "source": "NeuroTechGuide / NewMarketPitch",
+      "title": "MUSC Health AI Prior Authorization Tool Completes 40% of Auths Autonomously — Health Systems Reassess AI Scaling Criteria",
+      "source": "Becker's Hospital Review / Daily Hospital Operations",
       "category": "Digital Health",
-      "snippet": "By September 2026, Precision Neuroscience's Layer 7 Cortical Interface — an FDA-cleared thin-film surface array — had been used in more than 100 patient procedures across 18 major academic medical institutions including UPenn, University of Chicago Medicine, and Mount Sinai. The company simultaneously released a preprint atlas pooling recordings from 70 patients at 12 medical centers, covering 87,342 microelectrodes and 180+ hours of synchronized neural and behavioral data with demonstrated real-time decoding of movement, speech, and facial expressions.",
-      "result": "100+ clinical procedures at 18 institutions; real-time neural decoding demonstrated",
-      "url": "https://neurotechguide.org/news/precision-neuroscience-nervous-system-atlas/"
+      "snippet": "MUSC Health's AI-powered prior authorization tool completed approximately 40% of authorizations without human intervention, but the remaining 60% created a heavy exception-management burden that led the system to reassess its deployment rather than declare success. MUSC now weighs five factors before scaling any AI tool, including whether total workload falls rather than shifts and whether staff can reliably identify when the AI is wrong — a framework emerging as a real-world governance model for health system AI.",
+      "result": "40% autonomous prior auth completion; 60% exception load triggered strategic reassessment",
+      "url": "https://ebrahimbarkoudahmdmph.substack.com/p/daily-hospital-operations-december-930"
     },
     {
-      "title": "AI Diagnostic Adoption in Dentistry Up 67% in 2026; Dental Practices Report Broad AI Integration",
-      "source": "Healthcare IT Today",
-      "category": "AI & Machine Learning",
-      "snippet": "A December 27, 2026, Henry Schein One research report found that AI diagnostic tool adoption grew 67% in the past year among dental practices in the U.S., with 48% of practices now considering or actively using voice AI for clinical notes and 40% using or evaluating AI scheduling. The finding reflects a broader shift in ambulatory care settings where AI is achieving measurable uptake at the point of care, though workflow integration continues to lag behind technology adoption rates.",
-      "result": "67% growth in AI diagnostic tool adoption across dental practices in 2026",
-      "url": "https://healthcareittoday.com/2026/12/27/bonus-features-december-27-2026-use-of-ai-for-diagnostics-in-dentistry-up-67-this-year-plus-13-other-stories"
-    },
-    {
-      "title": "Neurent Medical NEUROMARK Demonstrates Superiority Over Sham in 132-Patient Chronic Rhinitis RCT",
-      "source": "MassDevice / PR Newswire",
+      "title": "Elixir Medical DynamX Bioadaptor Posts Superior 4-Year Trial Data Over Drug-Eluting Stent in Coronary Artery Disease",
+      "source": "GS MedTech Weekly / Citeline Medtech Insight",
       "category": "Drug Delivery & Therapeutics",
-      "snippet": "Published February 24, 2026 in the International Forum of Allergy & Rhinology, the prospective multicenter single-blind superiority RCT randomized 132 participants to either active treatment with the NEUROMARK radiofrequency posterior nasal nerve ablation system or a sham control, meeting its primary endpoint of superiority with meaningful improvements in both nasal symptom scores and quality-of-life measures. The results support minimally invasive office-based nerve ablation as a clinically validated alternative to ongoing pharmacological management for chronic rhinitis patients.",
-      "result": "Superiority vs. sham confirmed; significant improvement in symptoms and QoL",
-      "url": "https://www.massdevice.com/neurent-medical-reports-positive-findings-neuromark/"
+      "snippet": "Elixir Medical reported four-year trial data showing its DynamX bioadaptor outperformed a drug-eluting stent with lower target lesion failure and cardiovascular death rates in coronary artery disease patients — building on earlier six-month pooled analysis data also presented at TCT 2026. The bioadaptor is designed to restore vessel wall motion and restore normal vasomotion, distinguishing it mechanically from permanent metallic stents.",
+      "result": "Lower target lesion failure and CV death vs. DES at 4 years",
+      "url": "https://insights.citeline.com/medtech-insight/business/r-and-d/clinical-trials/"
     },
     {
-      "title": "Only 3 of 1,357 FDA-Cleared AI Medical Devices Tested on Patient Outcomes — PLOS Digital Health Analysis",
-      "source": "News-Medical.Net / PLOS Digital Health",
-      "category": "AI & Machine Learning",
-      "snippet": "A University of Toronto analysis published August 19, 2026 in PLOS Digital Health examined all 1,357 AI-based medical devices authorized by the FDA as of December 2025 and found that only three had been evaluated on patient-centered outcomes such as mortality, stroke, hospitalization rates, or quality of life — meaning FDA clearance, which typically confirms device resemblance to a predicate, provides no guarantee of clinical benefit. The findings have intensified calls for outcome-based post-market surveillance requirements for AI medical software.",
-      "result": "Only 3/1,357 FDA-cleared AI devices tested on actual patient health outcomes",
-      "url": "https://www.news-medical.net/news/20260820/FDA-cleared-medical-AI-rarely-tested-for-real-world-benefits.aspx"
-    },
-    {
-      "title": "Spectral AI Secures First DeepView Commercial Order, Launches TNT Burn Wound AI Clinical Study",
-      "source": "OrthoSpine News / GlobeNewswire",
-      "category": "AI & Machine Learning",
-      "snippet": "On December 23, 2026, Spectral AI (Nasdaq: MDAI) announced its first commercial order for the DeepView AI System for burn wound assessment and commenced the TNT Study — a clinical initiative evaluating whether AI-predictive burn wound assessments can accelerate treatment decision-making, improve surgical planning precision, and reduce hospital length of stay. The company is also planning to complete deployment of up to 30 DeepView systems to U.S. hospitals under a federal contract in 2027, marking its transition from development-stage to commercial medtech company.",
-      "result": "First commercial order secured; TNT clinical trial commenced December 2026",
-      "url": "https://orthospinenews.com/2026/12/23/spectral-ai-reports-first-deepview-commercial-order-outlines-2027-hospital-rollout/"
+      "title": "Respiree Receives FDA 510(k) Clearance for SpO₂ Wearable Monitor, Adding Oxygen Saturation to RS001 Platform",
+      "source": "PharmaShots Weekly",
+      "category": "Wearables & Monitoring",
+      "snippet": "Respiree received FDA 510(k) clearance for its SpO₂ monitor system, expanding its RS001 wearable solution to include continuous oxygen saturation tracking alongside existing vital sign monitoring capabilities. The clearance was highlighted in the December 28, 2026 MedTech Watch alongside GE HealthCare's 510(k) clearance for the Carestation 850 Anesthesia Delivery System, reflecting a week of regulatory progress in monitoring and delivery technology.",
+      "result": "FDA 510(k) cleared for continuous SpO₂ monitoring on RS001 wearable",
+      "url": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
     }
   ],
-  "generated_at": "2026-12-28T15:44:11.584363+00:00"
+  "generated_at": "2026-12-29T14:39:53.253413+00:00"
 }
